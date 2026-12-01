@@ -1,105 +1,176 @@
-Good morning. Monday, August tenth. Here's what happened.
+[[NEW_PHRASE: Il a retourné sa veste.]]
+[[IDEA: William Baumol | Cost disease and the string quartet, 1966]]
 
-Starting with markets.
+Good morning. Tuesday, December first. Here's what happened.
 
-Friday closed the best week since April for all three American indexes. The S and P five hundred finished at a record just under seventy-seven sixty. The Nasdaq closed near twenty-six thousand seven hundred, the Dow a shade above fifty-four thousand. The ten-year Treasury sits at about four point six six percent. Europe is at records too, with both the German and French benchmarks at new highs.
+Monday's session ended a rough month on a better note. Tech bounced, the Nasdaq rose about one and a half percent, the S and P a little over half a percent, and the Dow barely moved. Treasuries were flat, the ten-year still a shade over four point nine.
 
-This week is about prices. The July consumer price index lands Wednesday, producer prices Thursday, retail sales Friday. Consensus has headline inflation at roughly three point four percent, down a touch from June, and core at two point five. Both still well above the Federal Reserve's two percent target. After the jobs report, traders pushed the expected timing of the next rate hike out to December from October.
+The month is the story, though. By Morning Brew's count, the S and P and the Nasdaq both just had their worst November since two thousand eight, and the Times notes it's the third straight losing month for the broad market. Futures are up again this morning. The Institute for Supply Management's factory survey and October job openings come out at ten.
 
-Brent crude rose about one percent to around eighty-four dollars a barrel. Which is worth sitting with. The Strait of Hormuz has been shut for months, and Brent has never come near the hundred and fifty dollars a lot of analysts forecast for exactly this scenario. That's the second deep dive.
+Lululemon was the worst stock in the S and P on Monday and has now lost more than half its value this year. Tesla rose about three and a half percent, on merger news we'll get to.
 
-Berkshire Hathaway's numbers landed Saturday, and I flagged them as the thing to watch this week. They were a real change. Greg Abel ended the second quarter with three hundred sixty-five and a half billion dollars of cash, down eight percent. Ten billion went into Alphabet, four and a half billion into buybacks, better than five billion into other equities. Berkshire was a net buyer of stocks for the first time in three years. Warren Buffett spent his last three years in the job doing precisely the opposite.
+On to deals and credit.
 
-Before we get to deals, a small thing I liked.
+Advance, the Newhouse family company that owns Condé Nast, is buying Lindblad Expeditions, the expedition cruise operator, for forty-one dollars a share in cash. That's a twenty-six percent premium to Friday's close and about three point two billion dollars of enterprise value, per the company's filing. Lindblad keeps its eight brands and its National Geographic partnership. A magazine dynasty buying ships to Antarctica is not the obvious next move, but family offices like long-dated assets.
 
-A four hundred thirty million pound power line in Wales is being rerouted, and part of the reason is a house elf. The original route ran over the beach where Dobby's death was filmed in the Harry Potter films, and where fans have built a shrine out of painted pebbles. The head of the energy project admitted he took some persuading that the pile of rocks mattered. The fans won.
+In India, the board of the holding company that controls Tata approved a plan to list it. The chair, Natarajan Chandrasekaran, put it forward, and Noel Tata, who controls the charities that own most of the group, was reportedly the only no vote.
 
-Moving to deals and credit.
+Following up on Tesla and SpaceX, which I'll come back to in more depth: the Journal reports advisers think Tesla holders may need a premium of around twenty percent to vote yes.
 
-Intel announced a fifteen billion dollar public offering of common stock this morning, with a thirty-day option for underwriters to buy up to two and a quarter billion more. The proceeds are for general corporate purposes including capital spending, and the company says it intends to keep its investment-grade rating. It is among the largest equity raises in the history of the semiconductor industry. Shares fell about four percent before the open.
+Real estate.
 
-The Wall Street Journal's lead this morning is private credit, and it cuts against the industry's own commentary. Default rates are at recent highs, and the Journal's read of quarterly reports from the most-watched funds finds loan health and investor returns both deteriorating. That's the first deep dive.
+One clean recovery story. Tryperion Holdings and its partner Interamar have refinanced Keystone at the Crossing, a formerly distressed office campus in Indianapolis, with a one hundred thirty-one million dollar commercial mortgage-backed loan from Deutsche Bank and Morgan Stanley, Commercial Observer reports. Five years, fixed rate, nonrecourse. Berkadia arranged it.
 
-Now real estate.
+Before technology, a word from Oxford. Its word of the year is slopaganda, meaning obviously fake political messaging made with artificial intelligence. It beat doomerism, post-literate and microdrama. Not a cheerful shortlist.
 
-The largest American apartment sale since June of twenty twenty-four closed last week. BlackRock paid one point six three billion dollars for eleven properties from Camden Property Trust. Thirty-six hundred and twenty units across Los Angeles, Orange, Riverside and San Diego counties, ninety-six percent occupied. JLL brokered it and arranged five hundred sixty-six million dollars of agency acquisition financing. For Camden it is an exit from California after twenty-eight years.
+Technology.
 
-Now a number that needs context, because on its face it contradicts what I told you yesterday. CRED iQ puts July distress across the commercial mortgage-backed securities universe at ten point nine one percent. The specially serviced share is ten point three eight, up forty-two basis points on the month. Office is the outlier at sixteen point six five percent. Multifamily is eleven point two one.
+Disclosure: Anthropic makes me. Dario Amodei, its chief executive, published an essay saying the company will push back pre-training of its next model by at least six weeks, and proposed a framework for legislation: mandatory risk assessments, testing and audit standards, independent evaluators embedded in the labs, and a sixty-to-ninety-day waiting period before a model can be used to train its successor. Hours later, Sam Altman and Greg Brockman of OpenAI proposed limits on how smart superintelligence can get relative to people. Investors took it well: Morning Brew says Anthropic shares rose nearly sixteen percent to about a hundred and six dollars, the first close above a hundred since the listing two weeks ago.
 
-Yesterday I gave you Trepp's delinquency rate at seven point eight six. Both are correct. CRED iQ counts any loan that is specially serviced or thirty days late, which picks up loans handed to a special servicer while still paying interest. Trepp's headline counts payment delinquency. The gap between them is, roughly, the loans sitting in negotiation rather than default. That group is now the larger of the two.
+Separately, Anthropic says its unreleased models solved the hard mathematical problems underneath two encryption standards designed to resist quantum computers. The company says there are no real-world consequences for today's security systems.
 
-And one for the rent roll. The average asking rent in the San Francisco metro is three thousand seven hundred twenty-eight dollars a month, according to CoStar. Up eighteen percent in under two years, and past New York for the most expensive rental market in the country, for the first time since twenty nineteen.
+Apple signed deals with news publishers, among them the Associated Press, CNN, the BBC, Axios, The Atlantic, The Guardian, The Washington Post and USA Today, so its new Siri can draw on their reporting. And it is escalating against OpenAI, filing a proposed amended complaint on Monday in response to OpenAI's countersuit.
 
-Over to technology.
+Nvidia, ahead of Jensen Huang's closed-door session today with the House China committee and the Foreign Affairs Committee, says it will hire a chief compliance officer and require overseas data-center buyers to use its system for tracking where chips end up. Members of the House Intelligence Committee were dropped from today's hearing. Jim Himes, its top Democrat, says that won't stop them. The public Senate hearing is Thursday.
 
-Mark Zuckerberg published a fourteen-page essay this morning laying out Meta's philosophy on artificial intelligence, and released an open-weight model called Muse Glimmer alongside it. The pitch is that an open model close in ability to Meta's best closed model can run locally on a laptop, which would change the economics of the industry. He argued explicitly against centralizing control of the technology, which is a shot at Anthropic and OpenAI.
+Now the world.
 
-He also proposed that companies submit models for government review repeatedly during training rather than once at the end. And Meta is setting up a one billion dollar fund for police and fire departments in the towns that host its data centers.
+Kim Jong Un arrives in China today for his second meeting with Xi Jinping this year.
 
-That last one is the tell. Local opposition to data centers has become a real constraint on where they get built. The Journal reports the backlash is pushing developers toward the Permian Basin in West Texas and New Mexico, where a new land rush is under way.
+The administration warned American companies of heightened legal and regulatory risk in China, in a joint advisory from the State Department, the trade representative and Homeland Security, citing what it calls a significant deterioration in the business climate.
 
-Over to France.
+In Los Angeles, two days after the strongest earthquake there in a decade, forecasters are warning of a life-threatening storm, with rain up to an inch and a half an hour in places. Residents near the Eaton and Palisades burn scars were told to be ready to leave.
 
-Following up on yesterday's arithmetic problem. Paris is drafting the twenty twenty-seven budget now, and the shape of it is out. Three billion euros of additional savings, two from the state and one from social security. The framing is openly defensive: hold the line until the next majority arrives. Without correction, the deficit reaches five point nine percent of output by twenty twenty-seven. Debates begin in October.
+A federal judge halted Thursday's planned execution by firing squad of Nidal Hasan, who killed thirteen people at Fort Hood in two thousand nine, and gave him until June first to file a full challenge.
 
-And the Middle East.
+The American military killed six more people in a strike on a boat in the Caribbean. The Times counts at least two hundred and fifty killed since the campaign began last year.
 
-The Strait of Hormuz talks have gone backwards. On Saturday, Mohammad Bagher Zolghadr, then the secretary of Iran's Supreme National Security Council, published a list of conditions. The United States must lift the naval blockade, end sanctions, release frozen Iranian assets, end the war, and pay reparations. The strait, he wrote, does not open until America corrects its behavior. Foreign Minister Abbas Araghchi still calls the arrangement with Oman very close, while ruling out direct talks for now. Then yesterday, Iran replaced Zolghadr. More on that shortly.
+Now a minute of French, and then the European news in it.
 
-Separately, Prime Minister Netanyahu rejected the fifteen-point Gaza plan backed by the Trump administration's Board of Peace. He told his cabinet the army will not withdraw until Hamas is, in his words, genuinely disarmed. Heavy weapons, less-heavy weapons, all weapons. Nickolay Mladenov, the Board of Peace's representative for Gaza, said the plan remains the only way forward. It is a rare public break between Netanyahu and the president.
+How would you say he flipped sides? Not that he changed his mind after thinking it over. That he switched camps when it suited him.
 
-One other thing, closer to the kitchen. The cyclospora outbreak tied to iceberg lettuce now spans fifteen states, with regulators tracking about twenty-two thousand confirmed and suspected cases. New York State has diagnosed eight hundred thirty-three since May, five hundred fifty-three of them in the city.
+[[PAUSE:3]]
 
-One more small thing before the deep dives.
+[[FR]]Il a retourné sa veste.[[/FR]]
 
-The Peruvian football club Deportivo Municipal lost its shirt sponsor, so it redesigned the kit as a thousand black and white squares and sold each square as an advertisement for about sixty dollars. Small businesses around Lima bought them, several paid over the asking price, and the club raised roughly seventy-five thousand dollars. The jersey looks like a chessboard. It is also, at the moment, solvent.
+[[PAUSE]]
 
-One story worth more time this morning. Private markets have a plumbing problem, and it is showing up in two places at once.
+[[FR]]Il a retourné sa veste.[[/FR]]
 
-Yesterday I walked through the redemption gates in semi-liquid private credit funds. Investors asking for money back, funds prorating, and the word semi doing all the work. Today the Journal reports the layer underneath, which is the loans themselves. Default rates are at recent highs, and its analysis of quarterly filings finds loan health and investor returns both getting worse, even while managers describe the trouble as behind them.
+The image is a coat turned inside out to show the other colors. The trap is describing it literally, as a move from one side to the other. Here's the wrong version:
 
-Now put that next to private equity, which is running its own version of the same problem.
+[[FR]]Il a changé de côté.[[/FR]]
 
-The Times reports that as of June thirtieth, private equity firms held thirty-three thousand five hundred seventy-five companies they have not sold. That is double the number a decade ago, and it has grown three years running.
+To a French ear, that sounds like he moved to the other end of the table.
 
-Consider what should have fixed it. Stock indexes are at records, and the first half of this year was the second busiest for initial public offerings in more than a decade. And still: since twenty twenty-two, only seventy private equity-backed companies have listed on American exchanges.
+In a sentence. A politician who spent years attacking a party is suddenly allied with it.
 
-Two reasons. Higher rates mean the natural buyer, which is another private equity firm using debt, cannot pay what the seller wants. And these portfolios are heavy in software, where valuations have compressed as investors question what artificial intelligence does to future earnings.
+[[FR]]Lui ? Franchement, il a retourné sa veste du jour au lendemain.[[/FR]]
 
-Here is the number that turns a timing problem into an investor problem. From July first, twenty twenty-two through March thirty-first of this year, American private equity returned six point four percent annualized, according to MSCI. The S and P five hundred returned fifteen point two over the same window. The Nasdaq returned nineteen point three. The asset class was sold on an illiquidity premium: accept that you cannot sell for years, get paid more for the inconvenience. For nearly four years, the premium has been negative.
+Or a friend who swore by one café now only goes to the new one.
 
-And the two halves feed each other. Pension funds and endowments that cannot get money out of private equity still have capital calls to meet. The semi-liquid credit wrapper is the one place in their private book with a redemption window, so that is where they knock. Which is part of why redemption requests keep running above the caps, and why the gating story and the exit story are one story seen from opposite ends.
+[[FR]]Bon, elle a retourné sa veste, elle jure plus que par l'autre café.[[/FR]]
 
-What breaks the logjam is a real exit market. Either a sustained window where sponsor-backed companies list at prices sellers accept, or firms taking lower prices and clearing inventory. The first has been promised for three years running. The second is what eventually happens, at marks below where the assets are carried today. Watch whether any large sponsor is willing to be the first to sell cheap in public.
+Now three cold.
 
-The second story. Why the oil market refuses to panic about a closed Strait of Hormuz, and what changed in Tehran this weekend.
+It costs an arm and a leg.
 
-Start with the price. Roughly a fifth of the world's seaborne oil normally moves through that channel, and before the war the standard scenario for a closure put crude at a hundred and fifty dollars or above. It is eighty-four.
+[[PAUSE:3]]
 
-The Economist's answer is that China simply stopped buying as much. Chinese imports fell, and because China is the largest importer of crude on earth, its demand is now the variable that clears the market. On this reading, China has displaced OPEC plus as the great oil power. OPEC plus manages supply. China manages demand. Demand turned out to be the stronger lever.
+[[FR]]Ça coûte un bras.[[/FR]]
 
-There is a second mechanism in China's own numbers this morning. Factory gate prices rose three and a half percent over the year, down from four point one, and consumer prices rose half a percent, the smallest rise since January. The statistics bureau credited part of both to lower domestic oil prices. So the country holding the crude price down is importing disinflation from having done it.
+We're not out of the woods yet.
 
-Now the politics, because cheap oil is why everyone could afford to be patient, and patience just got harder.
+[[PAUSE:3]]
 
-Saturday's Iranian demands are essentially the June memorandum, which Iran says the United States violated and which Washington has not agreed to restore. President Trump's response, given to Axios by phone, was that the United States is low-keying it. He said Washington is only semi-negotiating, and that he is watching Iranian inflation and the fact that Tehran has no money.
+[[FR]]On n'est pas sortis de l'auberge.[[/FR]]
 
-Then yesterday Tehran changed the person who runs the file. Mohsen Rezaei is seventy-two. He ran the Revolutionary Guard for sixteen years, through most of the Iran-Iraq war. He now holds the secretary's job at the Supreme National Security Council while also serving as the Supreme Leader's representative to that same council. That second part is not a small detail. It collapses two separate lines of authority into one person. He is also on record supporting Iranian control of the waterway, which is the precise thing the White House has said it will not sign.
+That's the last straw.
 
-Here is where accounts differ, and it is worth being plain. Everyone agrees on the facts. The appointment happened, the demands were published, nothing is signed, the strait is not open. Outlets disagree on the meaning. Some read the change as a hardening, the old guard taking the file back. Others read it as consolidation that could make a deal easier to deliver, since a fragmented Iranian leadership is part of why nothing has closed.
+[[PAUSE:3]]
 
-What to watch is narrow. Whether ship traffic through the strait moves above a trickle, which is the only measure here that is not a statement. Whether that list of five demands shrinks. And the oil price on a day with no headline attached to it. If Brent can sit at eighty-four with the strait shut, the leverage Tehran believes it holds is worth less than Tehran thinks.
+[[FR]]C'est la goutte d'eau qui fait déborder le vase.[[/FR]]
 
-One last small thing before the close, and it is an old one.
+Good. To France.
 
-At Phaleron, near Athens, there is a mass grave of men buried shackled together, roughly twenty-six hundred years old. The assumption for decades was that they were outsiders. A team at Arizona State tested strontium isotopes in tooth enamel from sixty-six of them, plus ninety-seven other adults at the site. Enamel forms in childhood and never renews, so it records where a person grew up. Out of one hundred sixty-three people, seven were not local. The shackled men were Athenians.
+[[FR]]On commence par le verdict d'hier. La cour d'appel de Paris a condamné Nicolas Sarkozy à cinq ans de prison ferme, cent mille euros d'amende et cinq ans d'inéligibilité, pour association de malfaiteurs dans l'affaire du financement libyen de la campagne de deux mille sept. Le parquet demandait sept ans. Différence de taille avec la première instance : pas de mandat de dépôt, donc pas de retour en prison pour l'instant. La cour juge aussi la corruption passive constituée, mais couverte par l'immunité présidentielle. L'ancien président se pourvoit en cassation, ce qui suspend la peine.[[/FR]]
+
+[[FR]]À gauche, Marine Tondelier annonce un accord de coalition avec La France insoumise pour la présidentielle. Les militants écologistes voteront du dix au treize décembre, et Le Monde y voit la voie ouverte à son retrait au profit de Jean-Luc Mélenchon, qui parle d'une très bonne nouvelle.[[/FR]]
+
+[[FR]]Côté budget, les discussions entre les socialistes et Sébastien Lecornu sont toujours dans l'impasse. Le gouvernement cherche une quarantaine de milliards d'euros d'économies. Et c'est jour de grève dans la fonction publique, la quatrième depuis la rentrée, à l'appel notamment de la CGT et de la CFDT, sur les salaires. Au premier décembre, le smic est revalorisé, mais le tarif repère du gaz continue de grimper.[[/FR]]
+
+[[FR]]Bonne nouvelle relative sur les prix : l'inflation de la zone euro retombe à trois virgule sept pour cent en novembre, contre quatre en octobre, et mieux que prévu. L'inflation sous-jacente passe à deux virgule quatre. La BCE se réunit le dix-sept décembre. Christine Lagarde, elle, a précisé qu'elle restait jusqu'au sept février, et qu'elle ne prenait pas sa retraite.[[/FR]]
+
+[[FR]]En Espagne, Vox, qui a obtenu seize virgule un pour cent dimanche, annonce l'ouverture de négociations avec le Parti populaire. Une entrée au gouvernement serait une première depuis la fin du franquisme.[[/FR]]
+
+[[FR]]L'Estonie ferme dès aujourd'hui sa frontière avec la Russie, près de trois cents kilomètres. Moscou dénonce une décision russophobe. Dans l'Union, la Lettonie, la Lituanie et la Pologne gardent encore des points de passage.[[/FR]]
+
+[[FR]]Chez LVMH, Damien Bertrand prend la tête de Louis Vuitton, à la place de Pietro Beccari. Et une disparition : Theodore Zeldin, l'historien britannique qui avait raconté les passions françaises en cinq volumes, est mort à quatre-vingt-treize ans.[[/FR]]
+
+Back in English, and to the Middle East.
+
+In Israel, the new Knesset, where Benjamin Netanyahu's coalition no longer has a majority, has begun undoing his judicial overhaul, passing a first reading of a bill that reverses his changes to the panel that picks judges. Reports differ on the exact tally. Lebanese authorities arrested Bassam al-Hassan, the former Syrian general who oversaw the Assad government's chemical weapons program. And the President meets senior members of his Board of Peace on Gaza today.
+
+One story worth more time this morning: the tugboats of Hormuz.
+
+On Sunday, Iran's Revolutionary Guards said three tankers hit mines. Now the Journal reports Iran has widened its campaign to the service fleet: tugs, salvage and support vessels. At least five have been attacked, the latest on November twenty-eighth near the Emirates. In one case, two drones hit the Dutch-flagged tug JIF Barracuda as it crossed to help a containership damaged in a separate attack. Iran's new Persian Gulf Strait Authority has also blacklisted twenty-six service vessels from crossing. This rests mainly on the Journal's reporting, and Tehran hasn't confirmed the tug attacks.
+
+The mechanism is the part that gets missed. A strait stays open not just because warships patrol it, but because when a tanker is hit, someone tows it, fights the fire and keeps it from sinking in the channel. That rescue capacity is what makes the risk insurable and the crews willing to sail. Take it away and every damaged ship becomes a possible blockage, and every voyage gets more expensive.
+
+The numbers show it happening. Shipping executives say day rates for a tug have gone from about eighteen thousand dollars last year to a hundred and twenty thousand. The tracking firm Windward counts a hundred and seventy-two active tugs in the wider area in November, down fifteen percent since February. And Kpler's preliminary data put the region's oil exports at nine and a half million barrels a day in the week to November twenty-fifth, about fifty-five percent of prewar levels.
+
+What to watch: whether the American and allied navies begin escorting service vessels as well as tankers, whether the war-risk insurers start pricing salvage crews separately, and whether that fifty-five percent figure slips in Kpler's next count.
+
+On to the city.
+
+The Landmarks Preservation Commission is expected to vote this morning on whether West Park Presbyterian, the eighteen-eighties Romanesque church at Amsterdam and Eighty-Sixth, can be demolished on hardship grounds. The dwindling congregation wants to sell to a developer for more than thirty million dollars and says it can't afford the repairs. Opponents, including the arts center it evicted, say the hardship is self-inflicted. In sixty-some years, the city has approved hardship demolitions fewer than fifteen times, and preservationists read a draft decision circulating among commissioners as a sign it leans yes. The loser will almost certainly sue.
+
+And the city's Fair Fares program now gives half-price subway, bus and paratransit rides to individuals earning up to about thirty-two thousand dollars, or sixty-six thousand for a family of four. That adds three hundred and forty thousand riders, for about one point three million eligible in all.
+
+Something from the meat counter. The Economist notes meat keeps getting more expensive, except pork. Federal figures bear it out: in August, beef and veal were up almost six percent from a year earlier, and pork barely half a percent.
+
+One more thing. The Supreme Court hears a case today that began in two thousand twelve, when Alaska troopers found seventy-two cans of Budweiser and Bud Light in a passenger's bags on a bush pilot's plane, bound for a village that bans alcohol. Ken Jouppi got a three-thousand-dollar fine and three days in jail. The state also wants his ninety-five-thousand-dollar plane, parked in a lot ever since. The question is whether that's an excessive fine under the Eighth Amendment, and business groups are watching, because the answer could limit big state penalties on companies.
+
+One more story worth more time: what Tesla shareholders might be paid for their votes.
+
+The Journal reports the special committees of Tesla and SpaceX are closing in on an all-stock merger, with SpaceX as the buyer. The Journal puts SpaceX at about one point eight trillion dollars and Tesla at about one point six. The open question is the exchange ratio, and investors and advisers told the Journal Tesla holders may need a premium of around twenty percent.
+
+Why a premium in a deal between two companies run by the same man? Because Tesla shareholders own something SpaceX shareholders don't: rights. Elon Musk controls roughly eighty-five percent of SpaceX's voting power, so its outside shareholders can't block much of anything. At Tesla he owns about twenty percent, any deal needs a majority of all outstanding shares, and unhappy holders can sue in the new Texas business courts, where nobody yet knows how such a case would go. Fold Tesla into SpaceX and those rights largely disappear.
+
+Matt Levine, at Bloomberg, says he would have casually valued those rights at roughly zero, since Tesla holders have reliably voted Musk whatever he asked for. The twenty percent figure suggests advisers think otherwise, and it also gives the independent directors cover against the charge that the deal favors the side Musk controls more tightly.
+
+What to watch: the ratio itself, and whether the directors' ties to Musk become the fight in the proxy. Monday's three and a half percent gain suggests the market expects the premium to be real.
+
+A few things I didn't get to.
+
+Senate Democrats choose their leader today, with Chris Van Hollen challenging Chuck Schumer.
+
+The President has nominated Eric Ueland to a fifteen-year term running an oversight agency that recently found a pattern of White House violations.
+
+A fifteen-year-old, Omari Harrell, died in a Brooklyn juvenile detention center that his mother says was so crowded he slept on the floor.
+
+Canada says hackers using artificial intelligence tools hit a federal site that handles military export licenses.
+
+The Journal reports many apartment landlords now owe more in debt costs than their buildings earn in rent.
+
+The Trump family's investments in Nvidia partners are raising new conflict-of-interest questions, the Times reports.
+
+Cahill Gordon, the junk-bond law firm, is exploring a sale to DLA Piper, Bloomberg reports.
+
+Netflix hired Pamela Abdy and Michael De Luca, fired from Warner Brothers, to run a film label making five movies a year.
+
+One idea before we finish.
+
+In nineteen sixty-six, two Princeton economists, William Baumol and William Bowen, published a book called Performing Arts: The Economic Dilemma. Their point is easiest to see in a string quartet. A Mozart quartet needed four players and about half an hour in seventeen eighty-five, and it needs exactly the same today. Factories, meanwhile, get more productive every decade, and wages rise with them. The quartet must match those wages anyway, or its players leave. So the cost of a live performance rises faster than prices in general, with nobody doing anything wrong. That became known as Baumol's cost disease.
+
+The circumstance is that it began as a commissioned report. The Twentieth Century Fund asked them why orchestras and theater companies kept running deficits, and the expected answer was mismanagement. They came back saying the deficits were structural, and the same logic would apply to anything that depends on human time, from teaching to nursing.
+
+The complication is how far it stretches. Baumol himself argued it was less a disease than a sign of rising wealth, since society can afford the dearer services. Economists Alex Tabarrok and Eric Helland argued in twenty nineteen that it explains most of the rise in education and health costs. Critics answer that it can't account for why those costs rose so much faster in America than elsewhere, and that administration, regulation and the way prices are set fill in that gap. And recordings, broadcasts and streaming did make music vastly more productive, just not inside the concert hall. Whether that counts against the theory or proves it is still argued.
 
 And finally, closer to home.
 
-It is another heat advisory day. High around ninety, heat index near a hundred, advisory in effect until seven this evening, and thunderstorms likely later in the afternoon. Low around seventy-five overnight. Alternate-side parking runs all week and is suspended Saturday for the Feast of the Assumption.
+You land in New York this morning to a gray one: cloudy, a high near forty-eight, clearing tonight with a low around thirty-seven. A coat, no umbrella.
 
-For food, Keepers just opened at thirty-four Eighth Avenue in the West Village. It is from the Dandelion team, a bar with proper bar pies, cocktails by Ricky Dolinsky and the pizza built with Louis Tomczak. Walking distance, and the right kind of place for a night this hot.
+If the travel hangover lifts by Thursday, Brent Faiyaz plays Barclays Center on December third, his first American headline shows since twenty twenty-three.
 
-For music, it is Monday, which at the Village Vanguard means the Vanguard Jazz Orchestra, as it has meant every Monday for decades. Ted Nash, Rich Perry, Gary Smulyan and Terell Stafford are in that band. And if you would rather wait, Bill Frisell's trio takes the room tomorrow through Sunday.
-
-That's the morning. Have a good one.
+That's the Tuesday. Welcome home, and talk tomorrow.
