@@ -1,105 +1,145 @@
-Good morning. Monday, August tenth. Here's what happened.
+[[NEW_PHRASE: Ils campent sur leurs positions.]]
+[[IDEA: Dietrich Braess | Braess's paradox in traffic networks, 1968]]
+Good morning. It's Sunday, December sixth, and this is the long read. Today's subject is baseball, or more exactly the money underneath it. On Wednesday the owners locked out the players, and the fight is about one word, cap. Why is baseball the only major American league without one, and why has that word started two of the sport's worst labor wars? First, the news, kept short.
 
-Starting with markets.
+At Fort Hood in Texas on Saturday, an Army firing squad executed Nidal Hasan, the former Army psychiatrist who killed thirteen people there in two thousand nine. About fifty-five victims and family members, and two reporters, watched over roughly nine minutes, the Times reports. It is the military's first execution since nineteen sixty-one, and its first by firing squad since the end of the Second World War.
 
-Friday closed the best week since April for all three American indexes. The S and P five hundred finished at a record just under seventy-seven sixty. The Nasdaq closed near twenty-six thousand seven hundred, the Dow a shade above fifty-four thousand. The ten-year Treasury sits at about four point six six percent. Europe is at records too, with both the German and French benchmarks at new highs.
+In Israel, Gadi Eisenkot's mandate to form a government runs out at midnight tonight. The latest reporting has him still short of a majority, waiting on the ultra-Orthodox United Torah Judaism and facing pushback inside his own party. He can ask President Isaac Herzog for up to fourteen more days, and he's reportedly weighing exactly that.
 
-This week is about prices. The July consumer price index lands Wednesday, producer prices Thursday, retail sales Friday. Consensus has headline inflation at roughly three point four percent, down a touch from June, and core at two point five. Both still well above the Federal Reserve's two percent target. After the jobs report, traders pushed the expected timing of the next rate hike out to December from October.
+In Russia, an explosion at the country's main nuclear weapons research center, in the closed city of Sarov, killed five people. Officials say a powder charge detonated in a workshop making conventional ammunition and that no radiation escaped. Independent verification is essentially impossible at a site that secretive.
 
-Brent crude rose about one percent to around eighty-four dollars a barrel. Which is worth sitting with. The Strait of Hormuz has been shut for months, and Brent has never come near the hundred and fifty dollars a lot of analysts forecast for exactly this scenario. That's the second deep dive.
+In Lebanon, Hezbollah's leader is now casting his standoff with the government over disarmament as a fight for survival, as protests in Beirut escalate. And a United States official tells the Times that China has tested a space-based weapon. That's on one official's account so far.
 
-Berkshire Hathaway's numbers landed Saturday, and I flagged them as the thing to watch this week. They were a real change. Greg Abel ended the second quarter with three hundred sixty-five and a half billion dollars of cash, down eight percent. Ten billion went into Alphabet, four and a half billion into buybacks, better than five billion into other equities. Berkshire was a net buyer of stocks for the first time in three years. Warren Buffett spent his last three years in the job doing precisely the opposite.
+In Washington, John Bolton, the former national security adviser, was sentenced to six months in prison for mishandling classified information, in a case built around notes for a memoir critical of the President. The President named Mike Waltz, his ambassador to the United Nations, as his new press secretary.
 
-Before we get to deals, a small thing I liked.
+Closer to home, a second child in upstate New York has died of measles. There have been a hundred and fifty-nine confirmed cases in Seneca County, in the Finger Lakes, in recent months.
 
-A four hundred thirty million pound power line in Wales is being rerouted, and part of the reason is a house elf. The original route ran over the beach where Dobby's death was filmed in the Harry Potter films, and where fans have built a shrine out of painted pebbles. The head of the energy project admitted he took some persuading that the pile of rocks mattered. The fans won.
+In business, the Journal reports that some Bank of America investors are privately questioning how long Brian Moynihan should stay. He has run the bank for nearly seventeen years, and its shares are up about seven percent over five years, against something closer to a hundred percent at rivals.
 
-Moving to deals and credit.
+And one from the season. Santa schools are graduating thousands of Kris Kringles a year, with improv classes and sign language for talking with deaf children. The oldest, the Charles W. Howard school in Michigan, opened in nineteen thirty-seven. A working Santa can earn as much as seventy thousand dollars a season, according to a Denver Santa-school operator, which is a better hourly rate than most of finance in December.
 
-Intel announced a fifteen billion dollar public offering of common stock this morning, with a thirty-day option for underwriters to buy up to two and a quarter billion more. The proceeds are for general corporate purposes including capital spending, and the company says it intends to keep its investment-grade rating. It is among the largest equity raises in the history of the semiconductor industry. Shares fell about four percent before the open.
+Now the year to date, Friday's close against the last day of twenty twenty-five.
 
-The Wall Street Journal's lead this morning is private credit, and it cuts against the industry's own commentary. Default rates are at recent highs, and the Journal's read of quarterly reports from the most-watched funds finds loan health and investor returns both deteriorating. That's the first deep dive.
+The S and P five hundred, at about seventy-three hundred, is up nearly seven percent on the year. The Nasdaq, around twenty-four thousand two hundred, is up only about three and a half, after Friday's two point four percent drop. The Dow, near fifty thousand eight hundred, is up roughly five.
 
-Now real estate.
+The ten-year Treasury began the year near four point one seven percent and ended the week at about five point oh two, up roughly eighty-five basis points. Brent started the year near sixty-one dollars and spent this week between ninety-three and ninety-six, up about half. And Bitcoin, around forty-six thousand dollars on Friday evening, is down roughly half on the year.
 
-The largest American apartment sale since June of twenty twenty-four closed last week. BlackRock paid one point six three billion dollars for eleven properties from Camden Property Trust. Thirty-six hundred and twenty units across Los Angeles, Orange, Riverside and San Diego counties, ninety-six percent occupied. JLL brokered it and arranged five hundred sixty-six million dollars of agency acquisition financing. For Camden it is an exit from California after twenty-eight years.
+Which brings us to baseball.
 
-Now a number that needs context, because on its face it contradicts what I told you yesterday. CRED iQ puts July distress across the commercial mortgage-backed securities universe at ten point nine one percent. The specially serviced share is ten point three eight, up forty-two basis points on the month. Office is the outlier at sixteen point six five percent. Multifamily is eleven point two one.
+At one minute past midnight on Wednesday, December second, Major League Baseball's collective bargaining agreement expired and the thirty owners locked out the players. Every transaction is frozen. No trades, no free-agent signings, in the busiest stretch of the offseason. Commissioner Rob Manfred says the clubs are, in his words, a hundred percent unanimous.
 
-Yesterday I gave you Trepp's delinquency rate at seven point eight six. Both are correct. CRED iQ counts any loan that is specially serviced or thirty days late, which picks up loans handed to a special servicer while still paying interest. Trepp's headline counts payment delinquency. The gap between them is, roughly, the loans sitting in negotiation rather than default. That group is now the larger of the two.
+What they want is a hard salary cap. Their latest proposal, from November, would start in twenty twenty-eight, with a ceiling on team payrolls of about two hundred fifty-eight million dollars and a floor of about a hundred eighty million. It would also pool the local television money each club now keeps for itself, and an earlier offer would have limited most free-agent contracts to five years and fifteen percent of the cap. The players say they will never accept a cap. Their counter is a tax of a hundred and fifty million dollars that would work, in effect, as a floor without a ceiling.
 
-And one for the rent roll. The average asking rent in the San Francisco metro is three thousand seven hundred twenty-eight dollars a month, according to CoStar. Up eighteen percent in under two years, and past New York for the most expensive rental market in the country, for the first time since twenty nineteen.
+To understand why that one word is so radioactive, you have to go back a hundred years.
 
-Over to technology.
+In nineteen twenty-two, the Supreme Court, in an opinion by Oliver Wendell Holmes, decided that baseball games weren't interstate commerce, and so the sport was outside federal antitrust law. Every other professional league is subject to it. Baseball, uniquely, is not, and the Court declined to change that in nineteen fifty-three and again in nineteen seventy-two.
 
-Mark Zuckerberg published a fourteen-page essay this morning laying out Meta's philosophy on artificial intelligence, and released an open-weight model called Muse Glimmer alongside it. The pitch is that an open model close in ability to Meta's best closed model can run locally on a laptop, which would change the economics of the industry. He argued explicitly against centralizing control of the technology, which is a shot at Anthropic and OpenAI.
+That exemption protected the reserve clause. Every player contract let the club renew him for another year, and the clubs read that as forever. A player could be traded or released, but he could never choose his employer. When the St. Louis Cardinals traded the outfielder Curt Flood to Philadelphia in nineteen sixty-nine, he refused to go, writing to the commissioner that he did not feel he was a piece of property to be bought and sold. He took it to the Supreme Court and lost, five to three.
 
-He also proposed that companies submit models for government review repeatedly during training rather than once at the end. And Meta is setting up a one billion dollar fund for police and fire departments in the towns that host its data centers.
+The players won anyway, by a different door. Marvin Miller, an economist from the steelworkers' union who took over the players' association in nineteen sixty-six, had negotiated something the owners didn't think mattered, the right to take grievances to a neutral arbitrator. In December nineteen seventy-five, two pitchers, Andy Messersmith and Dave McNally, played a season without signing and argued they were now free. The arbitrator, Peter Seitz, agreed. The renewal ran one year, not forever. The owners fired him, and lost in court. Free agency arrived the next year.
 
-That last one is the tell. Local opposition to data centers has become a real constraint on where they get built. The Journal reports the backlash is pushing developers toward the Permian Basin in West Texas and New Mexico, where a new land rush is under way.
+That history is the key to everything since. The players won their market from an arbitrator and a contract, not from Congress, and they have treated any limit on it as an attempt to take it back.
 
-Over to France.
+The owners have tried, more than once. In the mid nineteen-eighties they secretly agreed not to bid for each other's free agents. Arbitrators found that was collusion, and the clubs eventually paid two hundred eighty million dollars in damages. Then, in nineteen ninety-four, they proposed a salary cap. The players struck in August. The World Series was cancelled for the first time in ninety years. The strike lasted two hundred thirty-two days and ended only when a federal judge in New York, Sonia Sotomayor, later of the Supreme Court, issued an injunction stopping the owners from imposing their terms.
 
-Following up on yesterday's arithmetic problem. Paris is drafting the twenty twenty-seven budget now, and the shape of it is out. Three billion euros of additional savings, two from the state and one from social security. The framing is openly defensive: hold the line until the next majority arrives. Without correction, the deficit reaches five point nine percent of output by twenty twenty-seven. Debates begin in October.
+What came out of that was a compromise that still defines the sport. No cap. Instead, a luxury tax, now formally the competitive balance tax, on payrolls above a threshold, plus revenue sharing, under which clubs pool a large share of their local revenue and redistribute it. A club can spend as much as it likes. It just pays more for every dollar past the line, at rising rates for repeat offenders.
 
-And the Middle East.
+Compare the other leagues. Football has had a hard cap since nineteen ninety-four, a ceiling no team can cross. Hockey got one by cancelling an entire season, in two thousand four and five. Basketball runs a soft cap, with exceptions that let teams exceed it to keep their own players, and a punishing tax on top. Baseball is the only one where the limit is a price rather than a wall.
 
-The Strait of Hormuz talks have gone backwards. On Saturday, Mohammad Bagher Zolghadr, then the secretary of Iran's Supreme National Security Council, published a list of conditions. The United States must lift the naval blockade, end sanctions, release frozen Iranian assets, end the war, and pay reparations. The strait, he wrote, does not open until America corrects its behavior. Foreign Minister Abbas Araghchi still calls the arrangement with Oman very close, while ruling out direct talks for now. Then yesterday, Iran replaced Zolghadr. More on that shortly.
+So what broke the truce? Mostly, the Dodgers. Los Angeles has treated the tax as a cost of doing business, and its tax bill for twenty twenty-five alone was reported at around a hundred and seventy million dollars, more than the entire payroll of several clubs. The Mets, under Steve Cohen, did the same, signing Juan Soto in twenty twenty-four for fifteen years and seven hundred sixty-five million dollars. For small-market owners, the tax stopped looking like a deterrent and started looking like a menu price.
 
-Separately, Prime Minister Netanyahu rejected the fifteen-point Gaza plan backed by the Trump administration's Board of Peace. He told his cabinet the army will not withdraw until Hamas is, in his words, genuinely disarmed. Heavy weapons, less-heavy weapons, all weapons. Nickolay Mladenov, the Board of Peace's representative for Gaza, said the plan remains the only way forward. It is a rare public break between Netanyahu and the president.
+That's one reason the owners' unity is shakier than it sounds. Peter Coy, writing in DealBook, describes the proposal as a delicate contraption. Big-market clubs like the cap because they spend the most. Small-market clubs dislike the floor, which forces them to spend, but accept it in return for a bigger share of television money. Big-market clubs dislike sharing that money, but accept it to help the small ones reach the floor. Under the cap, by DealBook's numbers, the Dodgers would save about a hundred seventy-six million dollars in payroll and the Mets about a hundred and eight. The union is already trying to pry the coalition apart, offering equal sharing of local media money as long as there's no cap. That suits a club in Pittsburgh and is poison in Queens. Ratifying any deal takes twenty-three of thirty votes, so eight clubs can block one.
 
-One other thing, closer to the kitchen. The cyclospora outbreak tied to iceberg lettuce now spans fifteen states, with regulators tracking about twenty-two thousand confirmed and suspected cases. New York State has diagnosed eight hundred thirty-three since May, five hundred fifty-three of them in the city.
+Then there's the new money. Since twenty nineteen, baseball has let investment funds buy passive minority stakes in teams. Arctos Partners, now owned by KKR, holds stakes in the Dodgers, Cubs, Red Sox and Padres, all spending above the proposed cap, and in the Giants and Astros. In August the Yankees announced a two point six billion dollar investment deal with Apollo, which The Athletic reported valued the club at close to ten billion. A cap appeals to that kind of investor because it makes the biggest cost predictable. One owner told The Athletic that bankers had warned them that until the cap is in, valuations can't rise the way they have in football and basketball. A Congressional Research Service report last month noted that passive investors may still exert informal pressure. KKR declined to comment to the Times.
 
-One more small thing before the deep dives.
+Now the honest counterargument, and it cuts both ways.
 
-The Peruvian football club Deportivo Municipal lost its shirt sponsor, so it redesigned the kit as a thousand black and white squares and sold each square as an advertisement for about sixty dollars. Small businesses around Lima bought them, several paid over the asking price, and the club raised roughly seventy-five thousand dollars. The jersey looks like a chessboard. It is also, at the moment, solvent.
+The owners' case is competitive balance. When one club can outspend another by three to one, the argument goes, fans in small markets are watching a team that can't keep its own stars. That's a real complaint, and anyone who has watched a mid-market club trade away a homegrown player in his last cheap year has felt it.
 
-One story worth more time this morning. Private markets have a plumbing problem, and it is showing up in two places at once.
+The trouble is the evidence. In the twenty-five seasons from two thousand through twenty twenty-four, baseball crowned sixteen different champions. Football, with its hard cap, crowned thirteen. Basketball, with its soft one, eleven, the Raptors among them. The uncapped league had the most variety at the top.
 
-Yesterday I walked through the redemption gates in semi-liquid private credit funds. Investors asking for money back, funds prorating, and the word semi doing all the work. Today the Journal reports the layer underneath, which is the loans themselves. Default rates are at recent highs, and its analysis of quarterly filings finds loan health and investor returns both getting worse, even while managers describe the trouble as behind them.
+The owners have a reply to that, and it's fair. Baseball's playoffs are close to a coin toss. A short series between good teams is decided by a few pitches, so the list of champions mostly measures luck. Payroll shows up more clearly in who makes the playoffs year after year than in who wins the last game.
 
-Now put that next to private equity, which is running its own version of the same problem.
+And there's an older argument the players lean on. In nineteen fifty-six, the economist Simon Rottenberg wrote that restrictions on players' movement don't really change where talent ends up. A great player will drift to the club that values him most, whether by free agency or by trade. What the restrictions change is who pockets the difference, the player or the owner. By that logic, a cap is less a tool for balance than a transfer of money from players to owners, and then to whoever buys the owners' equity. Economists still argue about how far the logic stretches, but it explains why the union hears the word cap and thinks of nineteen seventy-five.
 
-The Times reports that as of June thirtieth, private equity firms held thirty-three thousand five hundred seventy-five companies they have not sold. That is double the number a decade ago, and it has grown three years running.
+So what happens next? The two sides are far apart and both have stories they can't walk back. The owners went public with the demand. The union's whole identity was built on beating the last one. A long lockout costs nothing until spring training in February. After that, every lost game costs both sides money.
 
-Consider what should have fixed it. Stock indexes are at records, and the first half of this year was the second busiest for initial public offerings in more than a decade. And still: since twenty twenty-two, only seventy private equity-backed companies have listed on American exchanges.
+There is one more lever worth knowing. Since nineteen ninety-eight, a federal law has given major league players the same antitrust rights other athletes have, for labor matters. In principle, if the union dissolved itself, players could sue the owners under antitrust law, which is what football players did in twenty eleven. It's a drastic step, and nobody is threatening it yet. But it's the shadow over every long negotiation.
 
-Two reasons. Higher rates mean the natural buyer, which is another private equity firm using debt, cannot pay what the seller wants. And these portfolios are heavy in software, where valuations have compressed as investors question what artificial intelligence does to future earnings.
+What to watch. Whether the owners' coalition holds once the calendar turns, and how many small-market clubs take the union's offer seriously. Whether the word cap survives, or gets dressed up as something softer, a payroll range, a higher tax, an earlier path to free agency, which is where several labor lawyers think a deal could land. And whether the first spring training dates slip. In nineteen ninety-four nobody believed the World Series would go. It went.
 
-Here is the number that turns a timing problem into an investor problem. From July first, twenty twenty-two through March thirty-first of this year, American private equity returned six point four percent annualized, according to MSCI. The S and P five hundred returned fifteen point two over the same window. The Nasdaq returned nineteen point three. The asset class was sold on an illiquidity premium: accept that you cannot sell for years, get paid more for the inconvenience. For nearly four years, the premium has been negative.
+That's the long read. Now a minute of French, and then the European news in it.
 
-And the two halves feed each other. Pension funds and endowments that cannot get money out of private equity still have capital calls to meet. The semi-liquid credit wrapper is the one place in their private book with a redemption window, so that is where they knock. Which is part of why redemption requests keep running above the caps, and why the gating story and the exit story are one story seen from opposite ends.
+Staying with baseball. How would you say both sides are digging in their heels? Nobody's budging.
 
-What breaks the logjam is a real exit market. Either a sustained window where sponsor-backed companies list at prices sellers accept, or firms taking lower prices and clearing inventory. The first has been promised for three years running. The second is what eventually happens, at marks below where the assets are carried today. Watch whether any large sponsor is willing to be the first to sell cheap in public.
+[[PAUSE:3]]
 
-The second story. Why the oil market refuses to panic about a closed Strait of Hormuz, and what changed in Tehran this weekend.
+[[FR]]Ils campent sur leurs positions.[[/FR]]
 
-Start with the price. Roughly a fifth of the world's seaborne oil normally moves through that channel, and before the war the standard scenario for a closure put crude at a hundred and fifty dollars or above. It is eighty-four.
+[[PAUSE]]
 
-The Economist's answer is that China simply stopped buying as much. Chinese imports fell, and because China is the largest importer of crude on earth, its demand is now the variable that clears the market. On this reading, China has displaced OPEC plus as the great oil power. OPEC plus manages supply. China manages demand. Demand turned out to be the stronger lever.
+[[FR]]Ils campent sur leurs positions.[[/FR]]
 
-There is a second mechanism in China's own numbers this morning. Factory gate prices rose three and a half percent over the year, down from four point one, and consumer prices rose half a percent, the smallest rise since January. The statistics bureau credited part of both to lower domestic oil prices. So the country holding the crude price down is importing disinflation from having done it.
+The verb is camping, as in pitching a tent on your ground and refusing to leave. The trap is the English image. Here's the wrong version:
 
-Now the politics, because cheap oil is why everyone could afford to be patient, and patience just got harder.
+[[FR]]Ils creusent leurs talons.[[/FR]]
 
-Saturday's Iranian demands are essentially the June memorandum, which Iran says the United States violated and which Washington has not agreed to restore. President Trump's response, given to Axios by phone, was that the United States is low-keying it. He said Washington is only semi-negotiating, and that he is watching Iranian inflation and the fact that Tehran has no money.
+To a French ear, that's two people literally digging into their own heels, and it sounds painful.
 
-Then yesterday Tehran changed the person who runs the file. Mohsen Rezaei is seventy-two. He ran the Revolutionary Guard for sixteen years, through most of the Iran-Iraq war. He now holds the secretary's job at the Supreme National Security Council while also serving as the Supreme Leader's representative to that same council. That second part is not a small detail. It collapses two separate lines of authority into one person. He is also on record supporting Iranian control of the waterway, which is the precise thing the White House has said it will not sign.
+In a sentence. A friend asks how the negotiations at work are going.
 
-Here is where accounts differ, and it is worth being plain. Everyone agrees on the facts. The appointment happened, the demands were published, nothing is signed, the strait is not open. Outlets disagree on the meaning. Some read the change as a hardening, the old guard taking the file back. Others read it as consolidation that could make a deal easier to deliver, since a fragmented Iranian leadership is part of why nothing has closed.
+[[FR]]Bof, chacun campe sur ses positions, ça va durer des semaines.[[/FR]]
 
-What to watch is narrow. Whether ship traffic through the strait moves above a trickle, which is the only measure here that is not a statement. Whether that list of five demands shrinks. And the oil price on a day with no headline attached to it. If Brent can sit at eighty-four with the strait shut, the leverage Tehran believes it holds is worth less than Tehran thinks.
+Or your landlord won't move on the rent.
 
-One last small thing before the close, and it is an old one.
+[[FR]]J'ai essayé de négocier, mais franchement, il campe sur ses positions.[[/FR]]
 
-At Phaleron, near Athens, there is a mass grave of men buried shackled together, roughly twenty-six hundred years old. The assumption for decades was that they were outsiders. A team at Arizona State tested strontium isotopes in tooth enamel from sixty-six of them, plus ninety-seven other adults at the site. Enamel forms in childhood and never renews, so it records where a person grew up. Out of one hundred sixty-three people, seven were not local. The shackled men were Athenians.
+Now three cold.
+
+We're not out of the woods yet.
+
+[[PAUSE:3]]
+
+[[FR]]On n'est pas sortis de l'auberge.[[/FR]]
+
+Here we go again.
+
+[[PAUSE:3]]
+
+[[FR]]C'est reparti pour un tour.[[/FR]]
+
+A lot of good that does me.
+
+[[PAUSE:3]]
+
+[[FR]]Ça me fait une belle jambe.[[/FR]]
+
+Good. To France.
+
+[[FR]]On commence par une enquête du Monde. Selon le journal, Marine Le Pen réfléchit à la manière de passer outre au Conseil constitutionnel. Elle veut organiser un référendum sur l'immigration au titre de l'article onze, et elle a commandé des notes sur la possibilité de contourner un avis négatif, voire une annulation du référendum par les Sages. C'est pour l'instant une enquête, pas une annonce.[[/FR]]
+
+[[FR]]Ce dimanche, justement, Marine Le Pen est attendue en Italie, aux côtés de Giorgia Meloni, à Atreju, la fête de son parti. Pendant ce temps, la campagne continue en France. Samedi au Havre, Jean-Luc Mélenchon s'en est pris à ce qu'il appelle l'ultralibéralisme du duo David Lisnard et Marine Le Pen. Raphaël Glucksmann tient meeting à Paris aujourd'hui.[[/FR]]
+
+[[FR]]À Vannes, le banquet du Canon français a réuni trois mille convives, face à un millier de manifestants et six cent cinquante policiers. Vingt-six organisations l'accusaient d'être un cheval de Troie de l'extrême droite. La journée a été tendue, mais sans incident grave, une semaine après les affrontements de Biarritz.[[/FR]]
+
+[[FR]]Et le Téléthon, pour sa quarantième édition, a récolté près de quatre-vingt-quatre millions d'euros de promesses de dons, à peu près comme l'an dernier.[[/FR]]
+
+[[FR]]Ailleurs en Europe, le Royaume-Uni envisage de soutenir l'appel de la Pologne, qui veut que l'OTAN abatte les missiles et les drones russes au-dessus de l'Ukraine.[[/FR]]
+
+Back in English, and one idea before we finish.
+
+In nineteen sixty-eight, a young German mathematician named Dietrich Braess, at the University of Münster, published a short paper with a result that sounds like a mistake. In a road network where every driver picks the fastest route for themselves, adding a new road can make everyone's trip slower. Not some drivers. Everyone.
+
+The mechanism is selfishness in equilibrium. Picture two routes into a city, each with one stretch that clogs as traffic grows and one stretch that doesn't. Drivers split evenly. Now build a fast shortcut linking the two clogging stretches. Each driver, acting alone, does better by taking it, so everyone does, and both clogging stretches fill up. When the traffic settles, every commute is longer than before the shortcut existed, and no single driver can do better by switching back.
+
+The circumstance is that Braess was doing applied mathematics for traffic planning, at a time when West Germany was building roads as fast as it could, and the paradox fell out of the arithmetic rather than out of any observation of real cars. It drew little attention outside the field for years.
+
+The complication is whether it actually happens on real streets. The famous case is Manhattan. On Earth Day in nineteen ninety, the city closed Forty-Second Street, and traffic got no worse, which the Times wrote up that Christmas as Braess in action. Seoul tore down an elevated highway over the Cheonggyecheon stream in the early two thousands, and the city didn't seize up. But skeptics point out that those cases have a simpler explanation. When a road disappears, some people just stop making the trip, or go at another hour, which is a different effect altogether. Proving the paradox itself, rather than drivers simply changing their plans, has turned out to be very hard, and transport economists still disagree about how often it really bites.
 
 And finally, closer to home.
 
-It is another heat advisory day. High around ninety, heat index near a hundred, advisory in effect until seven this evening, and thunderstorms likely later in the afternoon. Low around seventy-five overnight. Alternate-side parking runs all week and is suspended Saturday for the Feast of the Assumption.
+You're in New York, and it's a gray one. Clouds thicken through the day, a high near fifty-eight, with an east wind. Rain arrives this evening and could be heavy after ten, with gusts in the thirties overnight. Monday starts wet and strangely warm, near sixty-eight first thing, then the wind turns and temperatures fall through the day. Umbrella tonight, a sturdy one.
 
-For food, Keepers just opened at thirty-four Eighth Avenue in the West Village. It is from the Dandelion team, a bar with proper bar pies, cocktails by Ricky Dolinsky and the pizza built with Louis Tomczak. Walking distance, and the right kind of place for a night this hot.
+The Knicks, losers of four straight, are home to Washington at six, if you'd rather watch that than the rain.
 
-For music, it is Monday, which at the Village Vanguard means the Vanguard Jazz Orchestra, as it has meant every Monday for decades. Ted Nash, Rich Perry, Gary Smulyan and Terell Stafford are in that band. And if you would rather wait, Bill Frisell's trio takes the room tomorrow through Sunday.
-
-That's the morning. Have a good one.
+That's the long read. Talk tomorrow.

@@ -1,0 +1,159 @@
+Good morning. Saturday, December fifth. This is the week in review. No new news this morning, just a look back at what moved, what didn't, and where I got it wrong.
+
+Start with the strangest fact of the week. The S and P five hundred closed Friday less than half a point from where it closed the Friday before. A bond selloff, the death of the most famous investor alive, a chief executive under oath, a crypto crash and a negative jobs number, and the index ended exactly where it started.
+
+The biggest thread was Jensen Huang, and it ran in three stages.
+
+On Tuesday he spent more than eleven hours with House committees behind closed doors, and acknowledged for the first time a relationship with Alice Huang, whom American officials consider a Chinese intelligence asset. The Times now reports that in that session he said I do not recall a hundred and thirty-eight times.
+
+On Thursday came the public Senate Banking hearing, where he conceded under oath that Nvidia chips have been smuggled into China, after previously denying it. Republicans were as harsh as Democrats.
+
+On Friday the company itself spoke. Nvidia said it can't file its quarterly report on time, because it has identified material weaknesses in its internal controls over financial reporting tied to the scandal, and that it is investigating Huang's relationships with employees, and a former senior sales executive's relationship with a former executive at Super Micro Computer. The shares fell almost eight percent on Friday, to about a hundred and thirty-nine dollars.
+
+The President told the Times he could very easily change his mind about Huang, then on Friday said he saw nothing criminal in the testimony. I'll come back to what that filing means.
+
+The second thread was rates, and a jobs report that went the wrong way.
+
+The week opened with the bond market getting ready for a Fed hike. On Tuesday, October job openings came in near seven point seven million, the most in about two and a half years, and the ten-year jumped thirteen basis points to just over five percent. A quarter-point increase at Wednesday's meeting was described everywhere as widely expected.
+
+Then came Friday. Payrolls fell by about six thousand in November, against a consensus of roughly eighty-six to ninety thousand. It was the first loss since July, and September and October were revised lower. Leisure and hospitality lost thirty-one thousand jobs. Health care, usually the reliable one, added only seventeen thousand. And yet the unemployment rate fell, to four percent from four point one.
+
+Those two facts fit together through Wednesday's Brookings and American Enterprise Institute estimate that net migration this year is negative. With a shrinking labor force, it takes fewer new jobs to hold unemployment steady. The Times and Le Monde both made that point on Friday. Wages are up about three percent from a year ago, per the Journal, against consumer prices up about four.
+
+Treasuries rallied on the number, the ten-year down about six basis points on the day. The readings I found still have a quarter-point hike as the base case for Wednesday, one of them at about ninety-four percent.
+
+The third thread was the encryption scare, and what it did to crypto.
+
+Disclosure: Anthropic makes me. On Monday, Anthropic said its unreleased models had found weaknesses in the mathematics underneath two encryption standards designed to resist quantum computers. On Wednesday the National Security Agency told owners of national security systems to speed up the move to post-quantum cryptography, and the big technology companies backed it jointly. By Friday evening, Bitcoin was around forty-five thousand eight hundred dollars, against about sixty thousand four hundred a week earlier. That's down nearly a quarter in five sessions. Deutsche Bank's Jim Reid noted that Bitcoin is about where it was five years ago. His words: not great for something that doesn't pay a coupon or dividend.
+
+On top of that came the Journal's report, on unnamed sources, that OpenAI's annualized revenue was about fifty billion dollars at the end of November, roughly twenty percent below its own target and about where it stood two months earlier. That, plus Huang, is why the Nasdaq fell two point four percent on Friday, the one session move this week big enough to say out loud.
+
+Fourth, the Gulf. Over the week, Hormuz went from a story about mines to a story about missiles. Last Sunday, Iran's Revolutionary Guards said three tankers hit mines. By Thursday, the Times was describing Iranian drones and missiles hitting at least fifteen commercial ships in two weeks, most under American escort. On Friday, Le Monde reported that the mines simply haven't been found. Also on Friday, an American F-16 crashed into the strait. The pilot was rescued within the hour, and officials say it's unclear whether an Iranian missile hit it. Saudi Arabia's finance ministry now expects its economy to shrink two point one percent this year.
+
+Fifth, Israel. Gadi Eisenkot's mandate runs out tomorrow night, at eleven fifty-nine Israel time. Rotation talks with Netanyahu went nowhere, and he has deals with Naftali Bennett and Yair Lapid, but he's still short of sixty-one seats. The swing is United Torah Judaism's thirteen, and the Jerusalem Post reports the party raised its price to retroactively clear about a hundred thousand draft evaders. He can ask for two more weeks.
+
+Sixth, deals, and it was a busy one. Targa agreed to buy Kinetik for about thirteen point three billion dollars including debt, at a discount to the last close. Clariant is buying Ashland for about four point seven billion. Advance, the Condé Nast owner, is buying Lindblad for about three point two billion. Going the other way, the Federal Trade Commission sued to block Cintas's five point five billion dollar purchase of UniFirst.
+
+On Tesla and SpaceX, Monday's story was that the committees were closing in. By Thursday, CNBC was saying a deal could come before Christmas, while Robyn Denholm, Tesla's chair, told the annual meeting that same day there was no agreement yet and she couldn't guarantee one.
+
+And on Tuesday, Warren Buffett died at ninety-six.
+
+In real estate, the number of the week was Trepp's. Commercial mortgage-backed delinquency fell to seven point seven three percent. Office improved, down forty-six basis points to eleven point eight seven. Multifamily rose to eight point two five, roughly double its level two years ago. Netflix bought Radford Studio Center for about a fifth of what Hackman Capital paid, and a Chicago tower at five-forty West Madison was reappraised at about a third of its value when the loan was made.
+
+France now, and the week there, in French.
+
+En France, la semaine a commencé par un verdict. En appel, Nicolas Sarkozy a été condamné à cinq ans de prison ferme dans l'affaire libyenne, mais sans mandat de dépôt. Il s'est pourvu en cassation, ce qui suspend la peine.
+
+Ensuite, un mot que le gouvernement évitait. Dans le Figaro, Sébastien Lecornu a reconnu que la France était entrée en récession. Jeudi, il a demandé au Conseil des ministres l'autorisation de recourir au quarante-neuf trois, et il a saisi le Conseil d'État d'une loi spéciale, au cas où aucun budget ne serait voté au premier janvier.
+
+Côté présidentielle, les Écologistes ont signé un accord avec La France insoumise, et Karim Bouamrane s'est rallié à Raphaël Glucksmann. Ce week-end, Mélenchon est au Havre et Glucksmann à la Villette. Et vendredi, comme prévu, Christine Lagarde a été choisie pour diriger le Forum économique mondial. Elle devrait commencer en mars.
+
+Now the numbers, week over week, Friday close against Friday close.
+
+The S and P five hundred finished at about seventy-two hundred ninety-seven, down less than half a point on the week. The Nasdaq ended near twenty-four thousand one hundred ninety, up about a quarter of a percent. The Dow closed around fifty thousand seven hundred sixty, essentially flat. Stocks rose early in the week, drifted midweek, and Friday's drop took back the gains.
+
+The ten-year Treasury ended at about five point oh two percent, up roughly nine basis points from four point nine four a week earlier. The two-year ended near four point eight, up about eight basis points, on one source for last Friday's level. So the move was close to parallel, with no real change in the shape of the curve.
+
+Brent spent the week between roughly ninety-three and ninety-six dollars. I couldn't find a clean Friday settlement, so I won't give you a weekly change I can't stand behind.
+
+And Bitcoin, as I said, was down about twenty-four percent.
+
+Now, what I got wrong.
+
+On Monday I told you Eisenkot's deadline was Friday. It's Sunday night. I corrected that on Wednesday without saying it was a correction, which I should have done.
+
+On Wednesday I said Eisenkot had struck coalition agreements and that a transfer of power could come within days. The framing ran ahead of the facts. By Thursday he was still short of a majority, and he still is.
+
+On Monday and Tuesday I led the Hormuz story with Tehran's claim that tankers hit mines. I attributed it, but I let it frame the story. Wednesday I flagged it as unverified. The reporting since points to drones and missiles. A claim from a party to the war shouldn't have been the lede two days running.
+
+On Tuesday I said Anthropic's models had solved the hard mathematical problems underneath two encryption standards. That was stronger than it should have been. The next day, outside researchers pointed out the attack needed impossible computing power. The plainer version was that it found weaknesses worth taking seriously, not that it broke anything.
+
+And on jobs, I let Tuesday's strong openings number stand for the whole labor market. Friday showed it didn't.
+
+One story worth more time: what Nvidia's late filing actually means.
+
+The rules behind it come from the Sarbanes-Oxley Act of two thousand two, written after Enron and WorldCom. Management has to vouch for its internal controls over financial reporting, and large companies' auditors have to test them. A material weakness is a defined term. It means a control gap serious enough that there's a reasonable possibility a material error in the accounts wouldn't be caught in time.
+
+That's different from saying the numbers are wrong. Nvidia's filing, as reported, describes failures of controls and communication. From what I've seen, it doesn't say any reported figure is misstated. The investigation exists to answer that question.
+
+Then the clock. A company that can't file on time submits a short notice and gets five extra calendar days for a quarterly report. Miss that, and it becomes a delinquent filer. Nasdaq then sends a deficiency notice, and a company typically gets sixty days to submit a plan, with the exchange able to allow up to about six months from the original due date. A late filer also loses, for a year, the fast-track shelf registration large companies use to sell securities quickly. Bond indentures usually require timely reports too, but a missed filing normally triggers a notice and a cure period, not an instant default.
+
+The players. The board's audit committee runs the investigation and needs the auditor to sign off. On the Hill, Senator Tim Scott, who chairs Banking, says the committee is discussing a subpoena for Nvidia's board, and Senator John Kennedy says Huang will need to testify again. The committee also voted to subpoena Commerce Secretary Howard Lutnick, at Senator Thom Tillis's push, over how export controls were policed.
+
+What would make this matter more: the report missing the extension, an auditor qualifying its view, or the investigation finding numbers that need restating. What would make it matter less: a clean filing inside the five days. Huang has a classified House Intelligence hearing on Thursday, and Lutnick testifies on the seventeenth.
+
+Loose ends going into next week.
+
+Eisenkot's mandate expires tomorrow night, unless he asks for an extension.
+
+The Fed decides Wednesday, with a hike still the base case after a negative payrolls print.
+
+Nidal Hasan's execution by firing squad is scheduled for today, after the Supreme Court declined to halt it. It would be the military's first execution since nineteen sixty-one.
+
+Federal funding runs out on the eleventh.
+
+Tesla and SpaceX still have no agreement.
+
+Lecornu's budget and the forty-nine three, with a special law as the backstop.
+
+The baseball lockout is still on, with free agency frozen.
+
+And the European Central Bank meets on the seventeenth.
+
+Now some French. Saturday is review only: six from the last few weeks, cold.
+
+He got chewed out by the boss.
+
+
+
+Il s'est fait remonter les bretelles.
+
+It's over, the outcome is settled.
+
+
+
+Les carottes sont cuites.
+
+He's dodging the question, talking around it.
+
+
+
+Il noie le poisson.
+
+Don't count your chickens before they hatch.
+
+
+
+Faut pas vendre la peau de l'ours avant de l'avoir tué.
+
+He's well connected, he can pull strings.
+
+
+
+Il a le bras long.
+
+It completely slipped my mind.
+
+
+
+Ça m'est sorti de la tête.
+
+Good. That's the French.
+
+One idea before we finish.
+
+In nineteen twenty-two, the English physicist Lewis Fry Richardson published a book called Weather Prediction by Numerical Process. His proposal was that weather could be calculated, not guessed. You would divide the atmosphere into a grid, take measurements, and solve the equations of fluid motion forward in time. To prove it, he worked one forecast entirely by hand: six hours ahead, for two points over central Europe, starting from observations taken on the twentieth of May, nineteen ten.
+
+The circumstance is the remarkable part. Richardson was a Quaker and a conscientious objector, and he spent the First World War driving for the Friends' Ambulance Unit, attached to a French infantry division. He did the arithmetic at the front, in his own words with a heap of hay in a cold rest billet for an office. The manuscript went missing during the battle of Champagne and turned up months later under a heap of coal.
+
+The forecast was absurd. He predicted surface pressure would rise by a hundred and forty-five hectopascals in six hours, a change that doesn't happen on Earth. Real pressure barely moved. He published it anyway, along with a vision of a forecast factory: some sixty-four thousand human computers in a vast hall, directed by a conductor signalling with coloured lights.
+
+The complication is how to judge him. In the two thousands, Peter Lynch at University College Dublin rebuilt the calculation and showed the method was sound. The trouble was the starting data, which held small imbalances that the equations blew up. Smooth those out and the forecast comes out reasonable. But the first successful computer forecast, on ENIAC in nineteen fifty, worked by using simplified equations that avoided exactly what Richardson attempted, and models only returned to his fuller approach decades later. So was he right too early, or did his failure show the field which shortcut to take? Meteorologists still tell it both ways.
+
+And finally, closer to home.
+
+An odd one for December. A few showers clear out early, then it turns mostly sunny and warm, a high near sixty-eight, with a gusty west wind up to about twenty-five miles an hour. It drops to about forty-six tonight, so a layer for later. Tomorrow is cooler, near fifty-eight, with rain arriving Sunday night.
+
+The Knicks, losers of four straight, are home to Washington tomorrow at six. And looking ahead, LCD Soundsystem moves to Knockdown Center in Queens for four nights starting Thursday, with DJ sets after.
+
+That's the week. Talk tomorrow.
