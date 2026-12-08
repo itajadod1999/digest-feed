@@ -1,105 +1,184 @@
-Good morning. Monday, August tenth. Here's what happened.
+[[NEW_PHRASE: Il s'en est fallu d'un cheveu.]]
+[[IDEA: Charles Perrow | Normal Accidents and Three Mile Island, 1984]]
 
-Starting with markets.
+Good morning. Tuesday, December eighth. Here's what happened.
 
-Friday closed the best week since April for all three American indexes. The S and P five hundred finished at a record just under seventy-seven sixty. The Nasdaq closed near twenty-six thousand seven hundred, the Dow a shade above fifty-four thousand. The ten-year Treasury sits at about four point six six percent. Europe is at records too, with both the German and French benchmarks at new highs.
+Monday was the first full day of the new round-the-clock stock market, and nobody celebrated. In the regular session, the S and P fell about one percent, the Nasdaq about one and a half, and the Dow a bit less than that. Nvidia and Tesla did most of the damage, for reasons we'll get to. The ten-year Treasury edged down a couple of basis points, still sitting right around five percent. Bitcoin, which spent the weekend at a near three-year low, bounced about four percent.
 
-This week is about prices. The July consumer price index lands Wednesday, producer prices Thursday, retail sales Friday. Consensus has headline inflation at roughly three point four percent, down a touch from June, and core at two point five. Both still well above the Federal Reserve's two percent target. After the jobs report, traders pushed the expected timing of the next rate hike out to December from October.
+This morning Europe is a little higher and Japan is flat.
 
-Brent crude rose about one percent to around eighty-four dollars a barrel. Which is worth sitting with. The Strait of Hormuz has been shut for months, and Brent has never come near the hundred and fifty dollars a lot of analysts forecast for exactly this scenario. That's the second deep dive.
+The Fed decides tomorrow, and a quarter-point hike remains the expectation.
 
-Berkshire Hathaway's numbers landed Saturday, and I flagged them as the thing to watch this week. They were a real change. Greg Abel ended the second quarter with three hundred sixty-five and a half billion dollars of cash, down eight percent. Ten billion went into Alphabet, four and a half billion into buybacks, better than five billion into other equities. Berkshire was a net buyer of stocks for the first time in three years. Warren Buffett spent his last three years in the job doing precisely the opposite.
+On the new hours, the Journal reports big institutions plan to sit out the night session for now and leave it to retail.
 
-Before we get to deals, a small thing I liked.
+On to deals, and the biggest one of the week is the one that didn't happen.
 
-A four hundred thirty million pound power line in Wales is being rerouted, and part of the reason is a house elf. The original route ran over the beach where Dobby's death was filmed in the Harry Potter films, and where fans have built a shrine out of painted pebbles. The head of the energy project admitted he took some persuading that the pile of rocks mattered. The fans won.
+Following up on Friday, when CNBC said a Tesla and SpaceX merger could land by Christmas. Instead, on Monday morning, both companies said in filings that they couldn't agree on terms, valuation among them. Both special committees have been dissolved and their advisers dismissed. Tesla fell about ten percent, SpaceX about three. I'll come back to why this one broke.
 
-Moving to deals and credit.
+Blue Origin, Jeff Bezos's rocket company, has raised more than ten billion dollars at a valuation of roughly a hundred and forty billion, its first round with outside investors. Backers include Amazon, Goldman Sachs, JPMorgan, Nvidia and OpenAI.
 
-Intel announced a fifteen billion dollar public offering of common stock this morning, with a thirty-day option for underwriters to buy up to two and a quarter billion more. The proceeds are for general corporate purposes including capital spending, and the company says it intends to keep its investment-grade rating. It is among the largest equity raises in the history of the semiconductor industry. Shares fell about four percent before the open.
+Eli Lilly announced a buyback of up to thirty billion dollars and a fifteen percent increase in its quarterly dividend. Same day, it said its experimental weight-loss drug, retatrutide, beat its own blockbuster, Zepbound, in a late-stage trial.
 
-The Wall Street Journal's lead this morning is private credit, and it cuts against the industry's own commentary. Default rates are at recent highs, and the Journal's read of quarterly reports from the most-watched funds finds loan health and investor returns both deteriorating. That's the first deep dive.
+The New York Times Company is buying Letterboxd, the social network for film obsessives, for three hundred thirty million dollars, from a Canadian private equity firm. Morning Brew puts that at about twenty-two times this year's earnings. It's the Times's biggest purchase since The Athletic in twenty twenty-two.
 
-Now real estate.
+And A24, the film studio, raised four hundred million dollars at a valuation of about five billion.
 
-The largest American apartment sale since June of twenty twenty-four closed last week. BlackRock paid one point six three billion dollars for eleven properties from Camden Property Trust. Thirty-six hundred and twenty units across Los Angeles, Orange, Riverside and San Diego counties, ninety-six percent occupied. JLL brokered it and arranged five hundred sixty-six million dollars of agency acquisition financing. For Camden it is an exit from California after twenty-eight years.
+Real estate.
 
-Now a number that needs context, because on its face it contradicts what I told you yesterday. CRED iQ puts July distress across the commercial mortgage-backed securities universe at ten point nine one percent. The specially serviced share is ten point three eight, up forty-two basis points on the month. Office is the outlier at sixteen point six five percent. Multifamily is eleven point two one.
+The notable Manhattan refinancing of the past few days is Hudson Commons, at Ninth Avenue and Thirty-Fifth Street. Wells Fargo and Deutsche Bank originated a four hundred fifty million dollar, five-year, fixed-rate single-asset commercial mortgage-backed loan for the owners, a joint venture of CommonWealth Partners and the California Public Employees' Retirement System. It replaces a five hundred seven million dollar loan from about five years ago, so the new loan is about fifty-seven million dollars smaller. The tower is about seven hundred thousand square feet, nearly fully leased, anchored by Peloton and Lyft, with close to eight years of lease term left, per Commercial Observer.
 
-Yesterday I gave you Trepp's delinquency rate at seven point eight six. Both are correct. CRED iQ counts any loan that is specially serviced or thirty days late, which picks up loans handed to a special servicer while still paying interest. Trepp's headline counts payment delinquency. The gap between them is, roughly, the loans sitting in negotiation rather than default. That group is now the larger of the two.
+Separately, the Times reports that budget cuts at the Federal Housing Finance Agency under its director, Bill Pulte, have forced the agency's watchdog to close about a hundred and fifty mortgage fraud investigations. That's according to the agency's own inspector general.
 
-And one for the rent roll. The average asking rent in the San Francisco metro is three thousand seven hundred twenty-eight dollars a month, according to CoStar. Up eighteen percent in under two years, and past New York for the most expensive rental market in the country, for the first time since twenty nineteen.
+Something from Abu Dhabi before technology. Michael Jackson's red Thriller jacket sold on Monday night for more than thirteen million dollars, according to the Times. The last time it went under the hammer, in twenty eleven, it fetched one point eight million and set a world record for a jacket. That works out to roughly fourteen percent a year, compounded, which beats most of the bond market.
 
-Over to technology.
+Technology, and Nvidia again.
 
-Mark Zuckerberg published a fourteen-page essay this morning laying out Meta's philosophy on artificial intelligence, and released an open-weight model called Muse Glimmer alongside it. The pitch is that an open model close in ability to Meta's best closed model can run locally on a laptop, which would change the economics of the industry. He argued explicitly against centralizing control of the technology, which is a shot at Anthropic and OpenAI.
+A newly released transcript of closed-door testimony from Tim Teter, Nvidia's general counsel, adds two things. First, he told lawmakers he no longer knows whether Jensen Huang's affair with Alice Huang, a woman American officials link to Chinese intelligence, colored his decisions as chief executive. Second, he said the administration had expressed what he called an intent or expectation that Nvidia would pay it fifteen percent of sales of the H twenty, the chip built for China. L'Express reads part of his testimony as contradicting Huang under oath, on when Huang was told to halt sales to Megaspeed, the Singapore company Alice Huang worked for.
 
-He also proposed that companies submit models for government review repeatedly during training rather than once at the end. And Meta is setting up a one billion dollar fund for police and fire departments in the towns that host its data centers.
+The stock fell almost six percent on Monday, and Citigroup cut its price target by a fifth. Vice President JD Vance defended Huang. The overdue quarterly report is due by tomorrow.
 
-That last one is the tell. Local opposition to data centers has become a real constraint on where they get built. The Journal reports the backlash is pushing developers toward the Permian Basin in West Texas and New Mexico, where a new land rush is under way.
+On the encryption scare, Anthropic and OpenAI said on Saturday they're pulling forward new cryptography standards designed to resist artificial intelligence attacks, to the first half of next year from what had been several years out. Disclosure, Anthropic makes me.
 
-Over to France.
+And Meta says it will stop requiring nondisclosure agreements for its data center projects, joining Amazon and Microsoft, after a local backlash.
 
-Following up on yesterday's arithmetic problem. Paris is drafting the twenty twenty-seven budget now, and the shape of it is out. Three billion euros of additional savings, two from the state and one from social security. The framing is openly defensive: hold the line until the next majority arrives. Without correction, the deficit reaches five point nine percent of output by twenty twenty-seven. Debates begin in October.
+The world.
 
-And the Middle East.
+The Times reports, based on internal communications it reviewed, that the United States has drafted plans to remove Canada's military from several key American-led exercises. That's single-sourced so far, and it lands while the two countries negotiate over a trade war that restarted with new tariffs in August. If there's no interim deal, the President has threatened to double tariffs on some Canadian vehicles and parts to fifty percent in January.
 
-The Strait of Hormuz talks have gone backwards. On Saturday, Mohammad Bagher Zolghadr, then the secretary of Iran's Supreme National Security Council, published a list of conditions. The United States must lift the naval blockade, end sanctions, release frozen Iranian assets, end the war, and pay reparations. The strait, he wrote, does not open until America corrects its behavior. Foreign Minister Abbas Araghchi still calls the arrangement with Oman very close, while ruling out direct talks for now. Then yesterday, Iran replaced Zolghadr. More on that shortly.
+In Ukraine, Le Monde reports the administration is threatening to suspend American aid if the federal government shuts down. Funding runs out on Friday.
 
-Separately, Prime Minister Netanyahu rejected the fifteen-point Gaza plan backed by the Trump administration's Board of Peace. He told his cabinet the army will not withdraw until Hamas is, in his words, genuinely disarmed. Heavy weapons, less-heavy weapons, all weapons. Nickolay Mladenov, the Board of Peace's representative for Gaza, said the plan remains the only way forward. It is a rare public break between Netanyahu and the president.
+In Arkansas, a tornado tore through Siloam Springs on Sunday night. More than thirty people were hurt and dozens displaced.
 
-One other thing, closer to the kitchen. The cyclospora outbreak tied to iceberg lettuce now spans fifteen states, with regulators tracking about twenty-two thousand confirmed and suspected cases. New York State has diagnosed eight hundred thirty-three since May, five hundred fifty-three of them in the city.
+Now a minute of French, and then the European news in it.
 
-One more small thing before the deep dives.
+Staying with Germany, where the far right came within a single vote of power this morning. How would you say it came this close? Not that it was close, generally. That specific, it nearly happened, by a whisker.
 
-The Peruvian football club Deportivo Municipal lost its shirt sponsor, so it redesigned the kit as a thousand black and white squares and sold each square as an advertisement for about sixty dollars. Small businesses around Lima bought them, several paid over the asking price, and the club raised roughly seventy-five thousand dollars. The jersey looks like a chessboard. It is also, at the moment, solvent.
+[[PAUSE:3]]
 
-One story worth more time this morning. Private markets have a plumbing problem, and it is showing up in two places at once.
+[[FR]]Il s'en est fallu d'un cheveu.[[/FR]]
 
-Yesterday I walked through the redemption gates in semi-liquid private credit funds. Investors asking for money back, funds prorating, and the word semi doing all the work. Today the Journal reports the layer underneath, which is the loans themselves. Default rates are at recent highs, and its analysis of quarterly filings finds loan health and investor returns both getting worse, even while managers describe the trouble as behind them.
+[[PAUSE]]
 
-Now put that next to private equity, which is running its own version of the same problem.
+[[FR]]Il s'en est fallu d'un cheveu.[[/FR]]
 
-The Times reports that as of June thirtieth, private equity firms held thirty-three thousand five hundred seventy-five companies they have not sold. That is double the number a decade ago, and it has grown three years running.
+The image is a single hair. The trap is the English phrase close call. Here's the version you'd reach for, and shouldn't:
 
-Consider what should have fixed it. Stock indexes are at records, and the first half of this year was the second busiest for initial public offerings in more than a decade. And still: since twenty twenty-two, only seventy private equity-backed companies have listed on American exchanges.
+[[FR]]C'était un appel proche.[[/FR]]
 
-Two reasons. Higher rates mean the natural buyer, which is another private equity firm using debt, cannot pay what the seller wants. And these portfolios are heavy in software, where valuations have compressed as investors question what artificial intelligence does to future earnings.
+To a French ear, that's a phone call from somewhere nearby.
 
-Here is the number that turns a timing problem into an investor problem. From July first, twenty twenty-two through March thirty-first of this year, American private equity returned six point four percent annualized, according to MSCI. The S and P five hundred returned fifteen point two over the same window. The Nasdaq returned nineteen point three. The asset class was sold on an illiquidity premium: accept that you cannot sell for years, get paid more for the inconvenience. For nearly four years, the premium has been negative.
+In a sentence. You nearly missed the last train home.
 
-And the two halves feed each other. Pension funds and endowments that cannot get money out of private equity still have capital calls to meet. The semi-liquid credit wrapper is the one place in their private book with a redemption window, so that is where they knock. Which is part of why redemption requests keep running above the caps, and why the gating story and the exit story are one story seen from opposite ends.
+[[FR]]J'ai eu le dernier métro, mais franchement, il s'en est fallu d'un cheveu.[[/FR]]
 
-What breaks the logjam is a real exit market. Either a sustained window where sponsor-backed companies list at prices sellers accept, or firms taking lower prices and clearing inventory. The first has been promised for three years running. The second is what eventually happens, at marks below where the assets are carried today. Watch whether any large sponsor is willing to be the first to sell cheap in public.
+Or a friend asks how the match went, and your team almost blew it.
 
-The second story. Why the oil market refuses to panic about a closed Strait of Hormuz, and what changed in Tehran this weekend.
+[[FR]]On a gagné, mais il s'en est fallu d'un cheveu, hein.[[/FR]]
 
-Start with the price. Roughly a fifth of the world's seaborne oil normally moves through that channel, and before the war the standard scenario for a closure put crude at a hundred and fifty dollars or above. It is eighty-four.
+Now three cold.
 
-The Economist's answer is that China simply stopped buying as much. Chinese imports fell, and because China is the largest importer of crude on earth, its demand is now the variable that clears the market. On this reading, China has displaced OPEC plus as the great oil power. OPEC plus manages supply. China manages demand. Demand turned out to be the stronger lever.
+That works out nicely, it suits me.
 
-There is a second mechanism in China's own numbers this morning. Factory gate prices rose three and a half percent over the year, down from four point one, and consumer prices rose half a percent, the smallest rise since January. The statistics bureau credited part of both to lower domestic oil prices. So the country holding the crude price down is importing disinflation from having done it.
+[[PAUSE:3]]
 
-Now the politics, because cheap oil is why everyone could afford to be patient, and patience just got harder.
+[[FR]]Ça m'arrange.[[/FR]]
 
-Saturday's Iranian demands are essentially the June memorandum, which Iran says the United States violated and which Washington has not agreed to restore. President Trump's response, given to Axios by phone, was that the United States is low-keying it. He said Washington is only semi-negotiating, and that he is watching Iranian inflation and the fact that Tehran has no money.
+It gets on my nerves.
 
-Then yesterday Tehran changed the person who runs the file. Mohsen Rezaei is seventy-two. He ran the Revolutionary Guard for sixteen years, through most of the Iran-Iraq war. He now holds the secretary's job at the Supreme National Security Council while also serving as the Supreme Leader's representative to that same council. That second part is not a small detail. It collapses two separate lines of authority into one person. He is also on record supporting Iranian control of the waterway, which is the precise thing the White House has said it will not sign.
+[[PAUSE:3]]
 
-Here is where accounts differ, and it is worth being plain. Everyone agrees on the facts. The appointment happened, the demands were published, nothing is signed, the strait is not open. Outlets disagree on the meaning. Some read the change as a hardening, the old guard taking the file back. Others read it as consolidation that could make a deal easier to deliver, since a fragmented Iranian leadership is part of why nothing has closed.
+[[FR]]Ça me saoule.[[/FR]]
 
-What to watch is narrow. Whether ship traffic through the strait moves above a trickle, which is the only measure here that is not a statement. Whether that list of five demands shrinks. And the oil price on a day with no headline attached to it. If Brent can sit at eighty-four with the strait shut, the leverage Tehran believes it holds is worth less than Tehran thinks.
+It's far from a sure thing.
 
-One last small thing before the close, and it is an old one.
+[[PAUSE:3]]
 
-At Phaleron, near Athens, there is a mass grave of men buried shackled together, roughly twenty-six hundred years old. The assumption for decades was that they were outsiders. A team at Arizona State tested strontium isotopes in tooth enamel from sixty-six of them, plus ninety-seven other adults at the site. Enamel forms in childhood and never renews, so it records where a person grew up. Out of one hundred sixty-three people, seven were not local. The shackled men were Athenians.
+[[FR]]C'est pas gagné.[[/FR]]
+
+Good. To Europe.
+
+[[FR]]Commençons par l'Allemagne, justement. Ce matin, à Magdebourg, le Parlement de Saxe-Anhalt a voté pour élire son ministre-président. Le candidat de l'AfD, Ulrich Siegmund, trente-six ans, a obtenu quarante et une voix. Il lui en fallait quarante-deux. Il s'en est donc fallu d'un cheveu.[[/FR]]
+
+[[FR]]Le calcul est simple. L'AfD a trente-neuf sièges sur quatre-vingt-trois. Au moins deux députés d'autres partis ont donc voté pour lui, à bulletin secret. Lundi soir, le SPD et les Verts s'étaient ralliés à la candidate de la CDU, Tamara Zieschang, qui a obtenu vingt-six voix. Un deuxième tour était prévu en début d'après-midi. Si aucun candidat n'est élu, de nouvelles élections devront être organisées.[[/FR]]
+
+[[FR]]En France, Sébastien Lecornu devrait engager cet après-midi la responsabilité de son gouvernement sur le budget de la Sécurité sociale. Ce serait le premier quarante-neuf trois d'une longue série, puisque chaque partie du budget est adoptée séparément. Selon Le Monde, le Rassemblement national se dit prêt à ne pas censurer, pour éviter une crise. Le Parti socialiste, lui, reste bien plus réservé.[[/FR]]
+
+[[FR]]Pour calmer la colère lycéenne et étudiante, qui dure depuis la mi-septembre, le Premier ministre a aussi présenté un plan de deux milliards d'euros. Au programme : soixante mille places de plus dans le supérieur sur trois ans, des bourses élargies aux classes moyennes, vingt-huit élèves maximum en seconde, et un projet de loi en janvier pour remplacer Parcoursup.[[/FR]]
+
+[[FR]]Côté énergie, Emmanuel Macron réunit aujourd'hui son dernier Conseil de politique nucléaire du quinquennat, et doit acter huit réacteurs EPR deux supplémentaires. Selon Le Monde, Bruxelles s'apprête par ailleurs à valider l'aide publique aux six premiers, de l'ordre de soixante-dix milliards d'euros. Jamais l'Union n'aura autorisé une aide d'un tel montant pour une seule entreprise. L'Express note que certains industriels restent perplexes.[[/FR]]
+
+[[FR]]Dans la campagne, Raphaël Glucksmann promet d'instaurer la proportionnelle, pour rompre avec ce qu'il appelle la pratique jupitérienne du pouvoir.[[/FR]]
+
+[[FR]]Et en Allemagne encore, les salariés de Mercedes-Benz ont accepté de travailler deux heures et demie de plus par semaine, sans être payés, pour maintenir les usines ouvertes. C'est la fin de leur semaine de trente-cinq heures.[[/FR]]
+
+Back in English, and to the Middle East.
+
+Following up on yesterday's look at Gadi Eisenkot's minority government. The Times's Jerusalem bureau chief, David Halbfinger, says Eisenkot now aims to have his coalition in place by the end of the week, but warns it's not done. The ultra-Orthodox still haven't said what they'll do, and a handful of religious nationalists in his own party could bolt if he ends up relying on an Arab party. The cautionary tale he cites is Shimon Peres in nineteen ninety, who waited, dressed for the occasion, for a swearing-in that never came.
+
+In the Gulf, Qatar says a Qatari gas tanker was struck on Monday night, with no crew hurt, and blamed Iran. Iran's foreign minister, Abbas Araghchi, landed in Abu Dhabi this morning, his first visit to the Emirates since the war began. More on the standoff in a moment.
+
+In Yemen, Saudi-led air strikes hit a gas plant at Ras Isa and positions around Mocha, while Al Jazeera reports nearly four hundred thousand people displaced in Taiz.
+
+City planning, and money for the city.
+
+Governor Kathy Hochul wants to fund free child care with two targeted tax increases. For people earning at least two million dollars a year, the credit pass-through business owners can claim against state tax would be cut to ninety percent of its value. And the corporate rate would rise a point, to eight and a quarter percent, for businesses with at least ten million dollars of taxable income. Together, more than three billion dollars.
+
+That sets up tonight. Mayor Zohran Mamdani is holding a rally to call for something larger: three points more on the city's top income tax rate and two points on its top corporate rate, which the Economist says could raise up to eight billion a year. The Times describes the governor as trying to deliver child care without broad increases on people's incomes, while the mayor's allies keep pushing for more. Both plans need Albany.
+
+And a new director underground. Raymond Codrington, who ran the Weeksville Heritage Center in Brooklyn for five years, will lead the New York Transit Museum, which lives in a decommissioned subway station in Downtown Brooklyn and began in nineteen seventy-six as a temporary Bicentennial project.
+
+A detour to Stockholm. The Times visited Cafe Uven, a bar that only admits customers over fifty-five, with gentle lighting, low volume and no music. There are often lines out the door. One regular's review: it's nice when it's not all thump-thump-thump.
+
+One story worth more time this morning. Why Tesla and SpaceX couldn't agree to merge.
+
+On paper this was easy. Elon Musk runs both, says they belong together, and they already share a chipmaking project. Both stocks trade every day, so the market prices their relative value in real time.
+
+The trouble is that Musk sits on both sides. He controls SpaceX, but owns only about a fifth of Tesla. So each company formed a special committee of independent directors to negotiate without him, and Tesla's deal would have needed its shareholders to approve.
+
+The fight was over the exchange ratio, the number of SpaceX shares each Tesla share converts into. Tesla holders were expected to want a premium of twenty percent or more. And the market moved the target. Merger hopes took Tesla from about three hundred forty-five dollars on November twentieth to about four twenty-four on December first. Analysts at Yorkville Ives estimated a deal needed Tesla valued around four hundred seventy-five. Every dollar Tesla rose made SpaceX's offer look smaller.
+
+Matt Levine offers the less obvious incentive. A committee that agrees to a conflicted deal gets sued, almost certainly. A committee that walks away gets sued over nothing, because doing nothing is protected business judgment. The only cost is an annoyed Elon.
+
+On Monday, Tesla closed near three sixty-eight. What would make this matter again: a new approach with a real premium, or Musk going around the committees directly to shareholders. Yorkville Ives says the merger is dead for now, but could happen at some point.
+
+One more story worth more time. The blockade around Iran, and who's squeezing whom.
+
+The United States reimposed a naval blockade on Iranian ports in July. Central Command says it has redirected a hundred thirty-three vessels and disabled seven. Treasury Secretary Scott Bessent says the blockade will take Iran's oil revenue to zero by the end of the year, and the director of the Central Intelligence Agency, John Ratcliffe, has said much the same.
+
+Iran's answer is to make the waterway itself unaffordable. It mined the Strait of Hormuz and says it stays closed until its demands are met, seven of them by Al Jazeera's count, including an end to the blockade and sanctions and the release of frozen assets. The International Maritime Organization has confirmed at least a hundred fifty incidents involving commercial ships. On Monday night came the hit on the Qatari gas carrier, the Um Salal, and the Revolutionary Guards said another tanker struck a mine off Oman.
+
+Inside Iran, the government declared tomorrow a public holiday to save energy, after Israeli strikes in March cut gas production. One member of parliament, Esmaeil Kowsari, says Tehran has studied cutting the undersea fiber-optic cables that run through the strait.
+
+Hamidreza Azizi, of the International Crisis Group, describes Tehran's aim as making the blockade unsustainable for Washington without tipping into full-scale war. Trita Parsi, of the Quincy Institute, says the President wants the appearance of success to end the war.
+
+Much of this rests on Al Jazeera's live reporting and on statements from both governments, so weigh it accordingly. What would move it: Araghchi's visits to Abu Dhabi today and Baghdad tomorrow producing a channel to Washington, or an attack on the cables, which would turn a shipping crisis into a communications one.
+
+A few things I didn't get to.
+
+A Times investigation finds Jensen Huang avoided taxes on tens of billions of dollars.
+
+The Trump political operation raised more than two hundred fifty million dollars from undisclosed donors in its first year, the Times reports.
+
+China's Politburo promised proactive macroeconomic policy and new models for real estate development.
+
+A seventeen-year-old was indicted for murder in the fatal subway beating of Liang Jiecai.
+
+Cleveland Guardians pitcher Emmanuel Clase was convicted of rigging pitches for gamblers.
+
+NASA's Roman telescope released its first images, and a Chinese probe scooped up pieces of an asteroid.
+
+Stonehenge will host weddings next year, four dates, about sixteen thousand dollars each.
+
+One idea before we finish.
+
+In nineteen eighty-four, the Yale sociologist Charles Perrow published a book called Normal Accidents. His claim was that in certain systems, catastrophic accidents aren't failures of care. They're a property of the design. When a system is interactively complex, meaning parts can affect each other in ways nobody planned, and tightly coupled, meaning there's no slack or time to intervene, small failures will eventually combine into big ones. Inevitably. That's what he meant by normal.
+
+The circumstance was Three Mile Island. After the partial meltdown in Pennsylvania in March nineteen seventy-nine, Perrow was asked to write a paper for the presidential commission investigating it. The official story was operator error. A relief valve had stuck open, but the control panel light only showed that the valve had been told to close, not whether it had. Operators, trained to fear overfilling the reactor, throttled back emergency cooling. Perrow's point was that each step made sense given what the operators could see.
+
+The complication came from Berkeley. A group of researchers, among them Todd La Porte, Gene Rochlin and Karlene Roberts, studied aircraft carriers and air traffic control, which are complex and tightly coupled, yet run for long stretches without disaster. They called them high-reliability organizations, and argued that culture, training and redundancy can beat the structure Perrow described. In nineteen ninety-three, Scott Sagan tested both theories against the American nuclear weapons system, and found a string of near misses that leaned Perrow's way. The two schools still haven't agreed whether the near miss is evidence that the system works, or that it doesn't.
 
 And finally, closer to home.
 
-It is another heat advisory day. High around ninety, heat index near a hundred, advisory in effect until seven this evening, and thunderstorms likely later in the afternoon. Low around seventy-five overnight. Alternate-side parking runs all week and is suspended Saturday for the Feast of the Assumption.
+You're in New York, and after yesterday's whiplash it's a plain one. Sunny, with a high near forty-eight, then clouds tonight and a low around thirty-nine. A real coat, but no umbrella.
 
-For food, Keepers just opened at thirty-four Eighth Avenue in the West Village. It is from the Dandelion team, a bar with proper bar pies, cocktails by Ricky Dolinsky and the pizza built with Louis Tomczak. Walking distance, and the right kind of place for a night this hot.
-
-For music, it is Monday, which at the Village Vanguard means the Vanguard Jazz Orchestra, as it has meant every Monday for decades. Ted Nash, Rich Perry, Gary Smulyan and Terell Stafford are in that band. And if you would rather wait, Bill Frisell's trio takes the room tomorrow through Sunday.
-
-That's the morning. Have a good one.
+That's the day. Talk tomorrow.
