@@ -1,0 +1,177 @@
+Good morning. Thursday, December tenth. Here's what happened.
+
+Following up on yesterday's preview: the Fed did what everyone expected, and then said more than anyone expected. Officials voted unanimously for a quarter-point increase, taking the target range to four to four and a quarter percent. The part that moved markets was the outlook. The Economist counts all but one official who gave a forecast expecting rates to rise again next year, and eight of them penciling in another three-quarters of a point. Chair Kevin Warsh said two more hikes was the likely path.
+
+In Wednesday's session, stocks dipped on the projections, then clawed it back to close essentially flat. Treasuries rallied, the ten-year down about seven basis points, which puts it back under five percent. Bitcoin jumped about six percent after Google researchers published a paper playing down the threat to encryption.
+
+The odd couple of the day was Chewy, up twenty-eight percent on its results, and Petco, down twenty-four on the same afternoon. Petco leans on toys, Chewy on food, and owners are cutting the toys.
+
+This morning the mood is sourer. S and P futures are down more than half a percent, Nasdaq futures nearly one percent, ahead of November's consumer prices at eight thirty.
+
+On to deals.
+
+Broadcom reported after the bell and guided to thirty-eight point seven billion dollars of revenue for the quarter ending in January, above forecasts, with twenty-six billion of that from artificial intelligence chips. Its custom chips, including Google's tensor processing units, which Google sells to Anthropic among others, are the main alternative to Nvidia's. Disclosure: Anthropic makes me.
+
+Tencent is putting four hundred forty-eight million euros, about four hundred eighty-eight million dollars, into Ubisoft to stave off a debt crunch at the French game publisher, which owes six hundred seventy-five million euros by November of next year. The money comes through convertible bonds plus equity and bonds in Vantage Studios, the unit behind Assassin's Creed, where Tencent already owns twenty-six percent.
+
+Real estate.
+
+The housing market hit a number nobody has seen in a while. Sales of existing homes fell six point two percent in November from October, to an annualized three point four nine million, the lowest since July twenty ten, per the National Association of Realtors. They're down nearly fifteen percent from a year ago. The Journal notes the pace has otherwise not been this low since the nineteen nineties.
+
+On the commercial side, December is a heavy month for loans that have run out of road. Trepp counts four point eight eight billion dollars of private-label commercial mortgage-backed loans hitting hard maturity this month, a hundred twenty-four loans with no extensions left. Almost all are current on payments, but sixty-two percent of the balance is already with a special servicer. Sized at today's rates, forty-seven of those loans, holding about two point nine billion dollars, can't refinance at their current size. Closing that gap takes roughly eight hundred thirty million of fresh equity. Office is the biggest piece at one point three three billion, three-quarters of it in special servicing.
+
+Here's a country with the opposite problem. Denmark has run so many budget surpluses that it barely needs to borrow, which threatens to leave its government bond market too small to trade. So, Bloomberg reports, the state has been borrowing on behalf of towns, social housing and state companies, swapping their pricier debt for its cheaper bonds. Denmark's central bank says that will save three point four billion kroner a year, about four hundred ninety million dollars. Too creditworthy for its own good.
+
+Technology.
+
+Following up on Nvidia: the overdue quarterly report landed on Wednesday. The risk section is more than twice as long as last time and dwells on Jensen Huang's personal conduct. The company warns that the material weakness that delayed the filing could lead to a misstatement of its finances, and discloses that the Securities and Exchange Commission, the Justice Department and the Commerce Department are all looking at its dealings with Megaspeed and other customers and at export controls.
+
+It also set Huang's salary at one dollar a year, with no cash incentives or new stock awards through fiscal twenty twenty-eight. He forfeited a hundred eighty-nine million dollars in equity awards when he briefly stepped aside. Huang is back before the House Intelligence Committee behind closed doors today.
+
+Nscale, the Nvidia-backed data center builder, says it is pausing work on a project meant to supply computing power to Anthropic while it secures financing, per the Journal.
+
+The world.
+
+In Washington, the House passed a bill to fund the government through March. The Senate is still pushing its own version, with a larger year-end policy package attached, and funding lapses at midnight tomorrow. The House also passed a ban on sales of Chinese cars, which now goes to the Senate.
+
+At the Supreme Court, the justices heard the challenge to sending deported immigrants to third countries, places that are neither their homeland nor named in their removal orders. The Economist cites a tally of twenty-nine thousand people sent to thirty-one countries since January of last year. The government says it is removing the worst of the worst; opponents say many get no real chance to object. Morning Brew's read of the argument is that the justices questioned the process but seemed inclined to let the removals continue in some form.
+
+In Colombia, the president says he was targeted by a drone armed with explosives while flying by helicopter into a city in the southwest.
+
+And the Times reports that in November, for the first time, Earth's temperature for the month exceeded two degrees Celsius above the preindustrial average.
+
+Now a minute of French, and then the European news in it.
+
+Marine Le Pen spent the week trying to keep everyone happy at once, which brings us to today's phrase. How would you say someone is trying to please both sides, careful not to upset either camp?
+
+
+
+Elle ménage la chèvre et le chou.
+
+
+
+Elle ménage la chèvre et le chou.
+
+Literally, she spares the goat and the cabbage, which is hard to do when one eats the other. The trap is reaching for the English fence. Here's the version you'd be tempted by, and shouldn't use:
+
+Elle est assise sur la clôture.
+
+To a French ear, that's just someone perched on a garden fence, probably waiting for the neighbor.
+
+In a sentence. Your manager won't take sides between two teams.
+
+Franchement, il ménage la chèvre et le chou, du coup personne sait ce qu'il pense.
+
+Or a friend trying to plan one birthday for two groups who don't get along.
+
+Bon, elle essaie de ménager la chèvre et le chou, mais ça va pas tenir.
+
+Now three cold.
+
+He has friends in high places. Long arm.
+
+
+
+Il a le bras long.
+
+It was a close shave. By a hair.
+
+
+
+Il s'en est fallu d'un cheveu.
+
+It's all going sideways, spinning out.
+
+
+
+Ça part en vrille.
+
+Good. Over to Europe.
+
+On commence par la France, et par le budget. La motion de censure déposée par La France insoumise arrive en séance, et Sébastien Lecornu n'a rien lâché au Rassemblement national. Selon L'Express, il refuse de revenir sur l'abaissement du plafond de l'abattement fiscal de dix pour cent des retraités, que le parti réclamait.
+
+Le calcul du Rassemblement national n'est pas simple. Marine Le Pen pourrait arriver à l'Élysée dans cinq mois. Faire tomber le gouvernement maintenant, c'est aggraver la situation budgétaire dont elle hériterait. Bref, elle ménage la chèvre et le chou. Pendant ce temps, Le Monde raconte que Matignon peaufine la version finale du projet de loi de finances, avec une prévision de croissance divisée par deux. Tenir le déficit à cinq pour cent du produit intérieur brut s'annonce difficile.
+
+Toujours au Rassemblement national, l'affaire Bardella prend un tour judiciaire. Mediapart et Le Monde ont publié en novembre de nouveaux éléments attribuant à Jordan Bardella des messages antisémites écrits en deux mille treize. Lui parle de faux et a porté plainte. Mais selon Le Monde, une enquête est désormais ouverte pour faux, et peu d'élus du parti reprennent sa thèse du complot. Un élu résume, je cite : s'il a tort, c'est très grave et il s'est suicidé. Mediapart accuse aussi Jean-Luc Mélenchon d'avoir relayé des messages antisémites sur Facebook. Son équipe parle d'erreurs.
+
+Côté affaires, le groupe TF1 ouvre des négociations exclusives pour racheter M6, quatre ans après l'échec d'un premier projet de fusion, rapporte Le Monde.
+
+Et une disparition. Ginette Kolinka, survivante d'Auschwitz-Birkenau, est morte mercredi à Paris, à cent un ans. Déportée en mille neuf cent quarante-quatre, elle s'était tue pendant cinquante ans, avant de passer des décennies à témoigner dans les écoles. C'est Emmanuel Macron qui a annoncé sa mort.
+
+Passons à l'Allemagne. L'Express s'intéresse à une conséquence moins visible de l'élection d'Ulrich Siegmund en Saxe-Anhalt : comme tout gouvernement régional, le sien a désormais accès à certaines informations des services de renseignement. Des informations qui peuvent concerner le Kremlin, dont l'AfD est proche. À Berlin, les autorités fédérales s'inquiètent.
+
+Enfin, à Bruxelles, deux annonces. Un accord provisoire sur la mobilité militaire, qui donnerait la priorité aux convois de l'armée sur les routes et les rails en cas de crise. Et un nouvel outil commercial visant la Chine : une sorte d'interrupteur d'urgence permettant d'imposer rapidement des droits de douane et des restrictions à l'export contre les pays qui riposteraient aux règles européennes.
+
+Back in English, and to the Middle East.
+
+Israel's parliament votes this afternoon on Gadi Eisenkot's government. Following up on yesterday: he signed his deal with United Torah Judaism, which brings seven seats and, the Times says, gives him a majority of Jewish lawmakers. Le Monde describes a cabinet of clean breaks with the Netanyahu era, and L'Express says he's also counting on the forbearance of the Arab parties.
+
+The Times has a secret message from the commander of American forces in the Middle East, sent days before the war on Iran, warning the President's advisers that they needed clearer goals for the aftermath. Otherwise, he wrote, we risk being left in a position that could be ugly.
+
+Inside Iran, the government declared a one-day national shutdown to save fuel and fight a major flu outbreak. The Times describes a medical system, once among the region's best, now reeling.
+
+In Lebanon, Hezbollah supporters blocked roads as their standoff with the government entered a second week.
+
+City planning, and a deal on the streets.
+
+Mayor Mamdani and Council Speaker Julie Menin reached a deal on the bill regulating Amazon's delivery operations in the city. The Journal calls it a landmark that stands to upend Amazon's delivery business. The Times frames it as a compromise, aimed at improving conditions for delivery workers, that answers Menin's concerns about job losses. Amazon has warned it threatens more than five thousand local jobs.
+
+The mayor also committed twenty-five million dollars to outreach during Code Blue cold, when the temperature drops below freezing. That means up to twenty warming buses, and encampment complaints to three-one-one going to the Department of Homeless Services instead of the police. Twenty people froze to death last winter.
+
+On subway crime, Attorney General Todd Blanche wrote to the mayor that a surge of federal agents is, in his words, the only path forward. The mayor, meanwhile, told Asian American leaders his first response to last month's killing of Liang Jiecai was inadequate.
+
+And from the Cretaceous. Paleontologists have described a new crocodile relative from southeast Idaho, about three feet long on tall, lanky legs, which skittered around a hundred million years ago chasing snails and baby dinosaurs. They named it Florencechampsa bobsimoni, after a favorite band.
+
+One story worth more time this morning. What the Fed actually told us.
+
+A hike was priced in. The new information was the path. Eight officials now see three more quarter-point increases next year, and the Economist counts just one forecaster who doesn't expect any.
+
+The backdrop is a strange one. The President's aide Natalie Harp emailed the Fed's governors before the vote urging a giant cut. Warsh told reporters he didn't receive one, and that those who did didn't see them as consequential. The President's response was to accuse the central bank of trying to kill the economy. The vote was still unanimous.
+
+Two other signals. Warsh said he wasn't terribly focused on the equity markets, which matters when an index of large chipmakers' shares has fallen by almost a third since October. And he said, I expect there to be changes in communications in twenty twenty-seven, which the Economist reads as the dot plot, the chart of officials' rate projections, being on its way out. A chair who prefers to say less, removing the chart that says the most.
+
+What would change the picture: this morning's consumer prices. Last month Fed governor Christopher Waller said a monthly core reading of three-tenths or more should put a half-point move on the table. October's came in at exactly three-tenths, and the committee still chose a quarter.
+
+One more story worth time. The brokerage the Securities and Exchange Commission says wasn't buying the stock.
+
+Freedom Holding is a Nasdaq-listed company worth about eleven billion dollars, run by Timur Turlov, who is also president of chess's world governing body. Last Friday the commission charged both with fraud. The allegation is that, from at least twenty nineteen, Freedom's overseas brokerages told customers they were buying shares in hot American initial public offerings, and ordinary listed stocks, and often weren't.
+
+The mechanism, as Matt Levine walks through it, is the old bucket shop. Customers' trades appear on a screen, but no shares are bought. What they hold instead is a promise from the firm. The commission says Freedom's account of where those new-issue shares came from ran through a company called W-Empirical, whose registered office was an apartment in Brooklyn occupied by tenants on federal housing vouchers.
+
+The commission says the value of American shares Freedom owes customers grew from roughly four hundred million dollars in twenty twenty to almost four billion this year. A bucket shop works when customers lose; when they hold stocks that rise, the hole grows.
+
+Freedom says the allegations lack merit and that no customer was harmed. Turlov said on Monday he sees a good chance of settling. What to watch is whether customers start asking for their shares, and what the auditor, Deloitte, says next.
+
+A few things I didn't get to.
+
+The Education Department stripped the American Bar Association of its power to accredit law schools.
+
+The Journal reports Chinese tech companies are trying to reach Nvidia chips inside America to skirt export controls.
+
+The Times found dozens of records missing from the Epstein files.
+
+Republican Senator Joni Ernst said Pete Hegseth has done generational damage to the Pentagon's top ranks.
+
+JetBlue says rumors about its finances are unfounded, as the Journal reports it has weighed merger options.
+
+Woolworths, Australia's largest supermarket chain, shut its online operations after a major cyberattack.
+
+Daniel Pinto leaves JPMorgan on December thirty-first with a retention bonus now worth about a hundred fifteen million dollars.
+
+One idea before we finish.
+
+In December of nineteen thirty-two, a twenty-seven-year-old mathematician in Warsaw named Marian Rejewski worked out the internal wiring of the German military's Enigma machine without ever having seen one. He did it with permutation theory, the algebra of rearrangements, which almost no codebreaker at the time thought had anything to do with the job.
+
+The circumstance is the good part. Poland's Cipher Bureau had recruited young mathematicians from Poznań, many of whom had grown up speaking German. The Germans had a habit that Rejewski exploited: each message began with its three-letter key typed twice. That repetition leaked structure, and he turned it into equations. In July of nineteen thirty-nine, five weeks before the invasion, the Poles handed copies of the machine and their methods to British and French officers in a forest near Warsaw.
+
+The complication is about credit, and Rejewski raised it himself. He also had documents from French intelligence, bought from a German spy, Hans-Thilo Schmidt, including keys for two months of nineteen thirty-two. Rejewski later wrote that without them he might never have solved the wiring. So was it mathematics or espionage? And Bletchley Park, which built on the Polish work but solved the harder problem after the Germans dropped the doubled key in nineteen forty, kept the story secret until the nineteen seventies. Rejewski died in Warsaw in nineteen eighty, having spent the postwar decades in modest office jobs.
+
+And finally, closer to home.
+
+You're in New York, and it's mild for December. Partly sunny, a high near fifty-two, then clouds and rain moving in tonight with a low around forty-three. An umbrella for the walk home.
+
+Close to home, literally: the Times reviewed Bar à Part, a tiny French wine bar in the West Village with what it calls big-time cooking.
+
+And the Knicks host the Hornets at the Garden tonight.
+
+That's the day. Talk tomorrow.
