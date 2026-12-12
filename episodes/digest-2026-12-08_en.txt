@@ -1,0 +1,181 @@
+Good morning. Tuesday, December eighth. Here's what happened.
+
+Monday was the first full day of the new round-the-clock stock market, and nobody celebrated. In the regular session, the S and P fell about one percent, the Nasdaq about one and a half, and the Dow a bit less than that. Nvidia and Tesla did most of the damage, for reasons we'll get to. The ten-year Treasury edged down a couple of basis points, still sitting right around five percent. Bitcoin, which spent the weekend at a near three-year low, bounced about four percent.
+
+This morning Europe is a little higher and Japan is flat.
+
+The Fed decides tomorrow, and a quarter-point hike remains the expectation.
+
+On the new hours, the Journal reports big institutions plan to sit out the night session for now and leave it to retail.
+
+On to deals, and the biggest one of the week is the one that didn't happen.
+
+Following up on Friday, when CNBC said a Tesla and SpaceX merger could land by Christmas. Instead, on Monday morning, both companies said in filings that they couldn't agree on terms, valuation among them. Both special committees have been dissolved and their advisers dismissed. Tesla fell about ten percent, SpaceX about three. I'll come back to why this one broke.
+
+Blue Origin, Jeff Bezos's rocket company, has raised more than ten billion dollars at a valuation of roughly a hundred and forty billion, its first round with outside investors. Backers include Amazon, Goldman Sachs, JPMorgan, Nvidia and OpenAI.
+
+Eli Lilly announced a buyback of up to thirty billion dollars and a fifteen percent increase in its quarterly dividend. Same day, it said its experimental weight-loss drug, retatrutide, beat its own blockbuster, Zepbound, in a late-stage trial.
+
+The New York Times Company is buying Letterboxd, the social network for film obsessives, for three hundred thirty million dollars, from a Canadian private equity firm. Morning Brew puts that at about twenty-two times this year's earnings. It's the Times's biggest purchase since The Athletic in twenty twenty-two.
+
+And A24, the film studio, raised four hundred million dollars at a valuation of about five billion.
+
+Real estate.
+
+The notable Manhattan refinancing of the past few days is Hudson Commons, at Ninth Avenue and Thirty-Fifth Street. Wells Fargo and Deutsche Bank originated a four hundred fifty million dollar, five-year, fixed-rate single-asset commercial mortgage-backed loan for the owners, a joint venture of CommonWealth Partners and the California Public Employees' Retirement System. It replaces a five hundred seven million dollar loan from about five years ago, so the new loan is about fifty-seven million dollars smaller. The tower is about seven hundred thousand square feet, nearly fully leased, anchored by Peloton and Lyft, with close to eight years of lease term left, per Commercial Observer.
+
+Separately, the Times reports that budget cuts at the Federal Housing Finance Agency under its director, Bill Pulte, have forced the agency's watchdog to close about a hundred and fifty mortgage fraud investigations. That's according to the agency's own inspector general.
+
+Something from Abu Dhabi before technology. Michael Jackson's red Thriller jacket sold on Monday night for more than thirteen million dollars, according to the Times. The last time it went under the hammer, in twenty eleven, it fetched one point eight million and set a world record for a jacket. That works out to roughly fourteen percent a year, compounded, which beats most of the bond market.
+
+Technology, and Nvidia again.
+
+A newly released transcript of closed-door testimony from Tim Teter, Nvidia's general counsel, adds two things. First, he told lawmakers he no longer knows whether Jensen Huang's affair with Alice Huang, a woman American officials link to Chinese intelligence, colored his decisions as chief executive. Second, he said the administration had expressed what he called an intent or expectation that Nvidia would pay it fifteen percent of sales of the H twenty, the chip built for China. L'Express reads part of his testimony as contradicting Huang under oath, on when Huang was told to halt sales to Megaspeed, the Singapore company Alice Huang worked for.
+
+The stock fell almost six percent on Monday, and Citigroup cut its price target by a fifth. Vice President JD Vance defended Huang. The overdue quarterly report is due by tomorrow.
+
+On the encryption scare, Anthropic and OpenAI said on Saturday they're pulling forward new cryptography standards designed to resist artificial intelligence attacks, to the first half of next year from what had been several years out. Disclosure, Anthropic makes me.
+
+And Meta says it will stop requiring nondisclosure agreements for its data center projects, joining Amazon and Microsoft, after a local backlash.
+
+The world.
+
+The Times reports, based on internal communications it reviewed, that the United States has drafted plans to remove Canada's military from several key American-led exercises. That's single-sourced so far, and it lands while the two countries negotiate over a trade war that restarted with new tariffs in August. If there's no interim deal, the President has threatened to double tariffs on some Canadian vehicles and parts to fifty percent in January.
+
+In Ukraine, Le Monde reports the administration is threatening to suspend American aid if the federal government shuts down. Funding runs out on Friday.
+
+In Arkansas, a tornado tore through Siloam Springs on Sunday night. More than thirty people were hurt and dozens displaced.
+
+Now a minute of French, and then the European news in it.
+
+Staying with Germany, where the far right came within a single vote of power this morning. How would you say it came this close? Not that it was close, generally. That specific, it nearly happened, by a whisker.
+
+
+
+Il s'en est fallu d'un cheveu.
+
+
+
+Il s'en est fallu d'un cheveu.
+
+The image is a single hair. The trap is the English phrase close call. Here's the version you'd reach for, and shouldn't:
+
+C'était un appel proche.
+
+To a French ear, that's a phone call from somewhere nearby.
+
+In a sentence. You nearly missed the last train home.
+
+J'ai eu le dernier métro, mais franchement, il s'en est fallu d'un cheveu.
+
+Or a friend asks how the match went, and your team almost blew it.
+
+On a gagné, mais il s'en est fallu d'un cheveu, hein.
+
+Now three cold.
+
+That works out nicely, it suits me.
+
+
+
+Ça m'arrange.
+
+It gets on my nerves.
+
+
+
+Ça me saoule.
+
+It's far from a sure thing.
+
+
+
+C'est pas gagné.
+
+Good. To Europe.
+
+Commençons par l'Allemagne, justement. Ce matin, à Magdebourg, le Parlement de Saxe-Anhalt a voté pour élire son ministre-président. Le candidat de l'AfD, Ulrich Siegmund, trente-six ans, a obtenu quarante et une voix. Il lui en fallait quarante-deux. Il s'en est donc fallu d'un cheveu.
+
+Le calcul est simple. L'AfD a trente-neuf sièges sur quatre-vingt-trois. Au moins deux députés d'autres partis ont donc voté pour lui, à bulletin secret. Lundi soir, le SPD et les Verts s'étaient ralliés à la candidate de la CDU, Tamara Zieschang, qui a obtenu vingt-six voix. Un deuxième tour était prévu en début d'après-midi. Si aucun candidat n'est élu, de nouvelles élections devront être organisées.
+
+En France, Sébastien Lecornu devrait engager cet après-midi la responsabilité de son gouvernement sur le budget de la Sécurité sociale. Ce serait le premier quarante-neuf trois d'une longue série, puisque chaque partie du budget est adoptée séparément. Selon Le Monde, le Rassemblement national se dit prêt à ne pas censurer, pour éviter une crise. Le Parti socialiste, lui, reste bien plus réservé.
+
+Pour calmer la colère lycéenne et étudiante, qui dure depuis la mi-septembre, le Premier ministre a aussi présenté un plan de deux milliards d'euros. Au programme : soixante mille places de plus dans le supérieur sur trois ans, des bourses élargies aux classes moyennes, vingt-huit élèves maximum en seconde, et un projet de loi en janvier pour remplacer Parcoursup.
+
+Côté énergie, Emmanuel Macron réunit aujourd'hui son dernier Conseil de politique nucléaire du quinquennat, et doit acter huit réacteurs EPR deux supplémentaires. Selon Le Monde, Bruxelles s'apprête par ailleurs à valider l'aide publique aux six premiers, de l'ordre de soixante-dix milliards d'euros. Jamais l'Union n'aura autorisé une aide d'un tel montant pour une seule entreprise. L'Express note que certains industriels restent perplexes.
+
+Dans la campagne, Raphaël Glucksmann promet d'instaurer la proportionnelle, pour rompre avec ce qu'il appelle la pratique jupitérienne du pouvoir.
+
+Et en Allemagne encore, les salariés de Mercedes-Benz ont accepté de travailler deux heures et demie de plus par semaine, sans être payés, pour maintenir les usines ouvertes. C'est la fin de leur semaine de trente-cinq heures.
+
+Back in English, and to the Middle East.
+
+Following up on yesterday's look at Gadi Eisenkot's minority government. The Times's Jerusalem bureau chief, David Halbfinger, says Eisenkot now aims to have his coalition in place by the end of the week, but warns it's not done. The ultra-Orthodox still haven't said what they'll do, and a handful of religious nationalists in his own party could bolt if he ends up relying on an Arab party. The cautionary tale he cites is Shimon Peres in nineteen ninety, who waited, dressed for the occasion, for a swearing-in that never came.
+
+In the Gulf, Qatar says a Qatari gas tanker was struck on Monday night, with no crew hurt, and blamed Iran. Iran's foreign minister, Abbas Araghchi, landed in Abu Dhabi this morning, his first visit to the Emirates since the war began. More on the standoff in a moment.
+
+In Yemen, Saudi-led air strikes hit a gas plant at Ras Isa and positions around Mocha, while Al Jazeera reports nearly four hundred thousand people displaced in Taiz.
+
+City planning, and money for the city.
+
+Governor Kathy Hochul wants to fund free child care with two targeted tax increases. For people earning at least two million dollars a year, the credit pass-through business owners can claim against state tax would be cut to ninety percent of its value. And the corporate rate would rise a point, to eight and a quarter percent, for businesses with at least ten million dollars of taxable income. Together, more than three billion dollars.
+
+That sets up tonight. Mayor Zohran Mamdani is holding a rally to call for something larger: three points more on the city's top income tax rate and two points on its top corporate rate, which the Economist says could raise up to eight billion a year. The Times describes the governor as trying to deliver child care without broad increases on people's incomes, while the mayor's allies keep pushing for more. Both plans need Albany.
+
+And a new director underground. Raymond Codrington, who ran the Weeksville Heritage Center in Brooklyn for five years, will lead the New York Transit Museum, which lives in a decommissioned subway station in Downtown Brooklyn and began in nineteen seventy-six as a temporary Bicentennial project.
+
+A detour to Stockholm. The Times visited Cafe Uven, a bar that only admits customers over fifty-five, with gentle lighting, low volume and no music. There are often lines out the door. One regular's review: it's nice when it's not all thump-thump-thump.
+
+One story worth more time this morning. Why Tesla and SpaceX couldn't agree to merge.
+
+On paper this was easy. Elon Musk runs both, says they belong together, and they already share a chipmaking project. Both stocks trade every day, so the market prices their relative value in real time.
+
+The trouble is that Musk sits on both sides. He controls SpaceX, but owns only about a fifth of Tesla. So each company formed a special committee of independent directors to negotiate without him, and Tesla's deal would have needed its shareholders to approve.
+
+The fight was over the exchange ratio, the number of SpaceX shares each Tesla share converts into. Tesla holders were expected to want a premium of twenty percent or more. And the market moved the target. Merger hopes took Tesla from about three hundred forty-five dollars on November twentieth to about four twenty-four on December first. Analysts at Yorkville Ives estimated a deal needed Tesla valued around four hundred seventy-five. Every dollar Tesla rose made SpaceX's offer look smaller.
+
+Matt Levine offers the less obvious incentive. A committee that agrees to a conflicted deal gets sued, almost certainly. A committee that walks away gets sued over nothing, because doing nothing is protected business judgment. The only cost is an annoyed Elon.
+
+On Monday, Tesla closed near three sixty-eight. What would make this matter again: a new approach with a real premium, or Musk going around the committees directly to shareholders. Yorkville Ives says the merger is dead for now, but could happen at some point.
+
+One more story worth more time. The blockade around Iran, and who's squeezing whom.
+
+The United States reimposed a naval blockade on Iranian ports in July. Central Command says it has redirected a hundred thirty-three vessels and disabled seven. Treasury Secretary Scott Bessent says the blockade will take Iran's oil revenue to zero by the end of the year, and the director of the Central Intelligence Agency, John Ratcliffe, has said much the same.
+
+Iran's answer is to make the waterway itself unaffordable. It mined the Strait of Hormuz and says it stays closed until its demands are met, seven of them by Al Jazeera's count, including an end to the blockade and sanctions and the release of frozen assets. The International Maritime Organization has confirmed at least a hundred fifty incidents involving commercial ships. On Monday night came the hit on the Qatari gas carrier, the Um Salal, and the Revolutionary Guards said another tanker struck a mine off Oman.
+
+Inside Iran, the government declared tomorrow a public holiday to save energy, after Israeli strikes in March cut gas production. One member of parliament, Esmaeil Kowsari, says Tehran has studied cutting the undersea fiber-optic cables that run through the strait.
+
+Hamidreza Azizi, of the International Crisis Group, describes Tehran's aim as making the blockade unsustainable for Washington without tipping into full-scale war. Trita Parsi, of the Quincy Institute, says the President wants the appearance of success to end the war.
+
+Much of this rests on Al Jazeera's live reporting and on statements from both governments, so weigh it accordingly. What would move it: Araghchi's visits to Abu Dhabi today and Baghdad tomorrow producing a channel to Washington, or an attack on the cables, which would turn a shipping crisis into a communications one.
+
+A few things I didn't get to.
+
+A Times investigation finds Jensen Huang avoided taxes on tens of billions of dollars.
+
+The Trump political operation raised more than two hundred fifty million dollars from undisclosed donors in its first year, the Times reports.
+
+China's Politburo promised proactive macroeconomic policy and new models for real estate development.
+
+A seventeen-year-old was indicted for murder in the fatal subway beating of Liang Jiecai.
+
+Cleveland Guardians pitcher Emmanuel Clase was convicted of rigging pitches for gamblers.
+
+NASA's Roman telescope released its first images, and a Chinese probe scooped up pieces of an asteroid.
+
+Stonehenge will host weddings next year, four dates, about sixteen thousand dollars each.
+
+One idea before we finish.
+
+In nineteen eighty-four, the Yale sociologist Charles Perrow published a book called Normal Accidents. His claim was that in certain systems, catastrophic accidents aren't failures of care. They're a property of the design. When a system is interactively complex, meaning parts can affect each other in ways nobody planned, and tightly coupled, meaning there's no slack or time to intervene, small failures will eventually combine into big ones. Inevitably. That's what he meant by normal.
+
+The circumstance was Three Mile Island. After the partial meltdown in Pennsylvania in March nineteen seventy-nine, Perrow was asked to write a paper for the presidential commission investigating it. The official story was operator error. A relief valve had stuck open, but the control panel light only showed that the valve had been told to close, not whether it had. Operators, trained to fear overfilling the reactor, throttled back emergency cooling. Perrow's point was that each step made sense given what the operators could see.
+
+The complication came from Berkeley. A group of researchers, among them Todd La Porte, Gene Rochlin and Karlene Roberts, studied aircraft carriers and air traffic control, which are complex and tightly coupled, yet run for long stretches without disaster. They called them high-reliability organizations, and argued that culture, training and redundancy can beat the structure Perrow described. In nineteen ninety-three, Scott Sagan tested both theories against the American nuclear weapons system, and found a string of near misses that leaned Perrow's way. The two schools still haven't agreed whether the near miss is evidence that the system works, or that it doesn't.
+
+And finally, closer to home.
+
+You're in New York, and after yesterday's whiplash it's a plain one. Sunny, with a high near forty-eight, then clouds tonight and a low around thirty-nine. A real coat, but no umbrella.
+
+That's the day. Talk tomorrow.
