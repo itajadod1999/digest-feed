@@ -1,105 +1,181 @@
-Good morning. Monday, August tenth. Here's what happened.
+[[NEW_PHRASE: Il fait la pluie et le beau temps.]]
+[[IDEA: Eugene Gholz | Rare earths and the 2010 embargo on Japan, 2014]]
+Good morning. Monday, December fourteenth. Here's what happened.
 
-Starting with markets.
+The weekend editions covered Friday's session, so let's start with this morning. American stock futures are up about half a percent. Overnight, Tokyo's Nikkei rose almost two percent after the Bank of Japan's quarterly survey showed big manufacturers more confident than forecast. Europe opened barely changed. Oil is edging back up, less than a percent, after the Houthis claimed strikes on the Saudi port of Jeddah and on the kingdom's East-West pipeline.
 
-Friday closed the best week since April for all three American indexes. The S and P five hundred finished at a record just under seventy-seven sixty. The Nasdaq closed near twenty-six thousand seven hundred, the Dow a shade above fifty-four thousand. The ten-year Treasury sits at about four point six six percent. Europe is at records too, with both the German and French benchmarks at new highs.
+One number from the Journal is worth saying out loud. The Russell one thousand value index is up eighteen percent this year, while its growth twin is down nearly ten. That's the widest gap in value's favor since two thousand.
 
-This week is about prices. The July consumer price index lands Wednesday, producer prices Thursday, retail sales Friday. Consensus has headline inflation at roughly three point four percent, down a touch from June, and core at two point five. Both still well above the Federal Reserve's two percent target. After the jobs report, traders pushed the expected timing of the next rate hike out to December from October.
+It's a heavy week: producer prices tomorrow, retail sales Wednesday, then the European Central Bank and the Bank of England on Thursday and the Bank of Japan Friday, all three possibly raising. Oracle reports after the bell today, its shares down more than sixty percent from their June peak, the Economist notes.
 
-Brent crude rose about one percent to around eighty-four dollars a barrel. Which is worth sitting with. The Strait of Hormuz has been shut for months, and Brent has never come near the hundred and fifty dollars a lot of analysts forecast for exactly this scenario. That's the second deep dive.
+On to deals.
 
-Berkshire Hathaway's numbers landed Saturday, and I flagged them as the thing to watch this week. They were a real change. Greg Abel ended the second quarter with three hundred sixty-five and a half billion dollars of cash, down eight percent. Ten billion went into Alphabet, four and a half billion into buybacks, better than five billion into other equities. Berkshire was a net buyer of stocks for the first time in three years. Warren Buffett spent his last three years in the job doing precisely the opposite.
+AstraZeneca is close to buying Rhythm Pharmaceuticals, which makes obesity drugs, in a deal the Journal says could value it at more than ten and a half billion dollars. The Financial Times reported it first.
 
-Before we get to deals, a small thing I liked.
+In oil services, Expro is buying Baker Hughes's subsea and flexible pipe business for about three and a half billion dollars in cash and stock, leaving Baker Hughes with about forty-seven percent of Expro. A funny kind of sale.
 
-A four hundred thirty million pound power line in Wales is being rerouted, and part of the reason is a house elf. The original route ran over the beach where Dobby's death was filmed in the Harry Potter films, and where fans have built a shrine out of painted pebbles. The head of the energy project admitted he took some persuading that the pile of rocks mattered. The fans won.
+Also from the Economist: BP sold its North Sea oil assets to Serica Energy for two and a half billion dollars, possibly rising to three point six. And Rio Tinto is raising six billion by selling rights to its power infrastructure in Australia and Canada.
 
-Moving to deals and credit.
+And one that's been building. The Journal reports Carl Icahn, at ninety, is fighting to save Icahn Enterprises. That's a story worth more time, and I'll get to it.
 
-Intel announced a fifteen billion dollar public offering of common stock this morning, with a thirty-day option for underwriters to buy up to two and a quarter billion more. The proceeds are for general corporate purposes including capital spending, and the company says it intends to keep its investment-grade rating. It is among the largest equity raises in the history of the semiconductor industry. Shares fell about four percent before the open.
+Real estate.
 
-The Wall Street Journal's lead this morning is private credit, and it cuts against the industry's own commentary. Default rates are at recent highs, and the Journal's read of quarterly reports from the most-watched funds finds loan health and investor returns both deteriorating. That's the first deep dive.
+TPG Real Estate is buying a hundred seventy-nine outpatient medical buildings from Chiron Real Estate, the company formerly called Global Medical REIT, for up to one point two billion dollars. About ninety percent closes in the first quarter. Chiron is using the money to pay down its credit line and pivot into senior housing, Commercial Observer reports.
 
-Now real estate.
+In Brooklyn Heights, Landau Properties has four hundred thirty-two million dollars of construction financing for One Montague Place, a roughly fifty-story tower at two-oh-five Montague Street. Northwind Group provides a three hundred ninety million dollar senior loan, and InterVest Capital Partners adds mezzanine debt and preferred equity. The developer calls it the largest ground-up residential construction loan in city history. That's their claim, but it's a big one.
 
-The largest American apartment sale since June of twenty twenty-four closed last week. BlackRock paid one point six three billion dollars for eleven properties from Camden Property Trust. Thirty-six hundred and twenty units across Los Angeles, Orange, Riverside and San Diego counties, ninety-six percent occupied. JLL brokered it and arranged five hundred sixty-six million dollars of agency acquisition financing. For Camden it is an exit from California after twenty-eight years.
+And from the Journal, a tax quirk. Last year's budget law lets investors write off qualifying equipment immediately, and at a carwash that's nearly everything but the land. So people who've sold apartment buildings and office towers are buying carwashes to shelter the gains. A lot of capital chasing soap.
 
-Now a number that needs context, because on its face it contradicts what I told you yesterday. CRED iQ puts July distress across the commercial mortgage-backed securities universe at ten point nine one percent. The specially serviced share is ten point three eight, up forty-two basis points on the month. Office is the outlier at sixteen point six five percent. Multifamily is eleven point two one.
+Technology.
 
-Yesterday I gave you Trepp's delinquency rate at seven point eight six. Both are correct. CRED iQ counts any loan that is specially serviced or thirty days late, which picks up loans handed to a special servicer while still paying interest. Trepp's headline counts payment delinquency. The gap between them is, roughly, the loans sitting in negotiation rather than default. That group is now the larger of the two.
+The Economist argues the Nvidia scandal may have pushed the company into a better business. Jensen Huang proposed renting systems to foreign cloud providers instead of selling them. That dents revenue at first, since foreign buyers who pay upfront are about a third of sales. But it could make the chips affordable for smaller neoclouds, and replace the circular financing deals that worried investors. On Thursday, senators question Commerce Secretary Howard Lutnick about how eight hundred thousand Nvidia chips reached China on his watch.
 
-And one for the rent roll. The average asking rent in the San Francisco metro is three thousand seven hundred twenty-eight dollars a month, according to CoStar. Up eighteen percent in under two years, and past New York for the most expensive rental market in the country, for the first time since twenty nineteen.
+On Apple, Bloomberg's Mark Gurman says the early twenty twenty-seven lineup, an iPhone eighteen and eighteen e, a new entry iPad, a cheaper MacBook and an M six MacBook Air, holds no significant upgrades. The overhaul is saved for next fall's Pro models.
 
-Over to technology.
+A short one from south London before the world news. A race organizer staged a full marathon inside the Ikea in Croydon. That's thirty-four laps through the showrooms, following the arrows on the floor, for twenty-six point two miles. A hundred twenty people ran it, twenty of them Ikea staff. The store's manager hoped they'd make a mental shopping list on the way round.
 
-Mark Zuckerberg published a fourteen-page essay this morning laying out Meta's philosophy on artificial intelligence, and released an open-weight model called Muse Glimmer alongside it. The pitch is that an open model close in ability to Meta's best closed model can run locally on a laptop, which would change the economics of the industry. He argued explicitly against centralizing control of the technology, which is a shot at Anthropic and OpenAI.
+The world.
 
-He also proposed that companies submit models for government review repeatedly during training rather than once at the end. And Meta is setting up a one billion dollar fund for police and fire departments in the towns that host its data centers.
+The G-twenty opens today at the President's Doral resort outside Miami, the first in America since two thousand nine. South Africa's president was barred, Ukraine wasn't invited, and Vladimir Putin is expected by video. The President is due to sign a trade deal with Vietnam, and dines with Xi Jinping tomorrow, with their truce expiring January tenth. The Times says rare earth shortages raise the stakes: some metals now cost more than a hundred times as much outside China as inside it, and supply problems could threaten Nvidia's advanced chips.
 
-That last one is the tell. Local opposition to data centers has become a real constraint on where they get built. The Journal reports the backlash is pushing developers toward the Permian Basin in West Texas and New Mexico, where a new land rush is under way.
+In northwest China, an earthquake struck Gansu province before dawn on Monday. China puts it at magnitude five point eight; the United States Geological Survey says five point four. At least sixty-one people are dead and more than a hundred injured. Thousands of homes collapsed, and rescuers are working in snow and ice.
 
-Over to France.
+Following up on Serbia. The death toll from the explosions at the arms factory near Belgrade has risen to fourteen, the Times reports, with more than seventeen hundred injured. Investigators are looking at three explanations: technical failure, human error, or sabotage.
 
-Following up on yesterday's arithmetic problem. Paris is drafting the twenty twenty-seven budget now, and the shape of it is out. Three billion euros of additional savings, two from the state and one from social security. The framing is openly defensive: hold the line until the next majority arrives. Without correction, the deficit reaches five point nine percent of output by twenty twenty-seven. Debates begin in October.
+And in Congo, the Times reports the Ebola epidemic has killed more than sixty-five hundred people since May, across an area the size of Britain.
 
-And the Middle East.
+Now a minute of French, and then the European news in it.
 
-The Strait of Hormuz talks have gone backwards. On Saturday, Mohammad Bagher Zolghadr, then the secretary of Iran's Supreme National Security Council, published a list of conditions. The United States must lift the naval blockade, end sanctions, release frozen Iranian assets, end the war, and pay reparations. The strait, he wrote, does not open until America corrects its behavior. Foreign Minister Abbas Araghchi still calls the arrangement with Oman very close, while ruling out direct talks for now. Then yesterday, Iran replaced Zolghadr. More on that shortly.
+How would you say he calls all the shots? Not that he's the boss on paper. That he decides everything, and everyone else adjusts.
 
-Separately, Prime Minister Netanyahu rejected the fifteen-point Gaza plan backed by the Trump administration's Board of Peace. He told his cabinet the army will not withdraw until Hamas is, in his words, genuinely disarmed. Heavy weapons, less-heavy weapons, all weapons. Nickolay Mladenov, the Board of Peace's representative for Gaza, said the plan remains the only way forward. It is a rare public break between Netanyahu and the president.
+[[PAUSE:3]]
 
-One other thing, closer to the kitchen. The cyclospora outbreak tied to iceberg lettuce now spans fifteen states, with regulators tracking about twenty-two thousand confirmed and suspected cases. New York State has diagnosed eight hundred thirty-three since May, five hundred fifty-three of them in the city.
+[[FR]]Il fait la pluie et le beau temps.[[/FR]]
 
-One more small thing before the deep dives.
+[[PAUSE]]
 
-The Peruvian football club Deportivo Municipal lost its shirt sponsor, so it redesigned the kit as a thousand black and white squares and sold each square as an advertisement for about sixty dollars. Small businesses around Lima bought them, several paid over the asking price, and the club raised roughly seventy-five thousand dollars. The jersey looks like a chessboard. It is also, at the moment, solvent.
+[[FR]]Il fait la pluie et le beau temps.[[/FR]]
 
-One story worth more time this morning. Private markets have a plumbing problem, and it is showing up in two places at once.
+The image is controlling the weather itself. The trap is translating the English. Here's the version you'd reach for, and shouldn't:
 
-Yesterday I walked through the redemption gates in semi-liquid private credit funds. Investors asking for money back, funds prorating, and the word semi doing all the work. Today the Journal reports the layer underneath, which is the loans themselves. Default rates are at recent highs, and its analysis of quarterly filings finds loan health and investor returns both getting worse, even while managers describe the trouble as behind them.
+[[FR]]C'est lui qui appelle les tirs.[[/FR]]
 
-Now put that next to private equity, which is running its own version of the same problem.
+To a French ear, that's someone giving orders at a firing range.
 
-The Times reports that as of June thirtieth, private equity firms held thirty-three thousand five hundred seventy-five companies they have not sold. That is double the number a decade ago, and it has grown three years running.
+In a sentence. A friend asks who really runs the group trip.
 
-Consider what should have fixed it. Stock indexes are at records, and the first half of this year was the second busiest for initial public offerings in more than a decade. And still: since twenty twenty-two, only seventy private equity-backed companies have listed on American exchanges.
+[[FR]]Franchement, c'est Julien qui fait la pluie et le beau temps, nous on suit.[[/FR]]
 
-Two reasons. Higher rates mean the natural buyer, which is another private equity firm using debt, cannot pay what the seller wants. And these portfolios are heavy in software, where valuations have compressed as investors question what artificial intelligence does to future earnings.
+Or you're explaining why your landlord never fixes anything.
 
-Here is the number that turns a timing problem into an investor problem. From July first, twenty twenty-two through March thirty-first of this year, American private equity returned six point four percent annualized, according to MSCI. The S and P five hundred returned fifteen point two over the same window. The Nasdaq returned nineteen point three. The asset class was sold on an illiquidity premium: accept that you cannot sell for years, get paid more for the inconvenience. For nearly four years, the premium has been negative.
+[[FR]]Bon, dans l'immeuble, c'est le syndic qui fait la pluie et le beau temps.[[/FR]]
 
-And the two halves feed each other. Pension funds and endowments that cannot get money out of private equity still have capital calls to meet. The semi-liquid credit wrapper is the one place in their private book with a redemption window, so that is where they knock. Which is part of why redemption requests keep running above the caps, and why the gating story and the exit story are one story seen from opposite ends.
+Now three cold.
 
-What breaks the logjam is a real exit market. Either a sustained window where sponsor-backed companies list at prices sellers accept, or firms taking lower prices and clearing inventory. The first has been promised for three years running. The second is what eventually happens, at marks below where the assets are carried today. Watch whether any large sponsor is willing to be the first to sell cheap in public.
+He did a complete about-face, flipped sides.
 
-The second story. Why the oil market refuses to panic about a closed Strait of Hormuz, and what changed in Tehran this weekend.
+[[PAUSE:3]]
 
-Start with the price. Roughly a fifth of the world's seaborne oil normally moves through that channel, and before the war the standard scenario for a closure put crude at a hundred and fifty dollars or above. It is eighty-four.
+[[FR]]Il a retourné sa veste.[[/FR]]
 
-The Economist's answer is that China simply stopped buying as much. Chinese imports fell, and because China is the largest importer of crude on earth, its demand is now the variable that clears the market. On this reading, China has displaced OPEC plus as the great oil power. OPEC plus manages supply. China manages demand. Demand turned out to be the stronger lever.
+A lot of good that does me.
 
-There is a second mechanism in China's own numbers this morning. Factory gate prices rose three and a half percent over the year, down from four point one, and consumer prices rose half a percent, the smallest rise since January. The statistics bureau credited part of both to lower domestic oil prices. So the country holding the crude price down is importing disinflation from having done it.
+[[PAUSE:3]]
 
-Now the politics, because cheap oil is why everyone could afford to be patient, and patience just got harder.
+[[FR]]Ça me fait une belle jambe.[[/FR]]
 
-Saturday's Iranian demands are essentially the June memorandum, which Iran says the United States violated and which Washington has not agreed to restore. President Trump's response, given to Axios by phone, was that the United States is low-keying it. He said Washington is only semi-negotiating, and that he is watching Iranian inflation and the fact that Tehran has no money.
+It came down to a hair, a very close call.
 
-Then yesterday Tehran changed the person who runs the file. Mohsen Rezaei is seventy-two. He ran the Revolutionary Guard for sixteen years, through most of the Iran-Iraq war. He now holds the secretary's job at the Supreme National Security Council while also serving as the Supreme Leader's representative to that same council. That second part is not a small detail. It collapses two separate lines of authority into one person. He is also on record supporting Iranian control of the waterway, which is the precise thing the White House has said it will not sign.
+[[PAUSE:3]]
 
-Here is where accounts differ, and it is worth being plain. Everyone agrees on the facts. The appointment happened, the demands were published, nothing is signed, the strait is not open. Outlets disagree on the meaning. Some read the change as a hardening, the old guard taking the file back. Others read it as consolidation that could make a deal easier to deliver, since a fragmented Iranian leadership is part of why nothing has closed.
+[[FR]]Il s'en est fallu d'un cheveu.[[/FR]]
 
-What to watch is narrow. Whether ship traffic through the strait moves above a trickle, which is the only measure here that is not a statement. Whether that list of five demands shrinks. And the oil price on a day with no headline attached to it. If Brent can sit at eighty-four with the strait shut, the leverage Tehran believes it holds is worth less than Tehran thinks.
+Good. Over to Europe.
 
-One last small thing before the close, and it is an old one.
+[[FR]]On commence par la France, et par David Lisnard. Le maire de Cannes a tenu dimanche à Lyon son premier grand meeting. Quinze mille personnes selon les organisateurs, aucun comptage indépendant. Pendant près de deux heures, il a promis de faire exploser le duel attendu entre Marine Le Pen et Jean-Luc Mélenchon, et il a désigné Mélenchon comme son principal adversaire.[[/FR]]
 
-At Phaleron, near Athens, there is a mass grave of men buried shackled together, roughly twenty-six hundred years old. The assumption for decades was that they were outsiders. A team at Arizona State tested strontium isotopes in tooth enamel from sixty-six of them, plus ninety-seven other adults at the site. Enamel forms in childhood and never renews, so it records where a person grew up. Out of one hundred sixty-three people, seven were not local. The shackled men were Athenians.
+[[FR]]Au programme : la fin des trente-cinq heures rigides, une baisse de la CSG, et la majorité pénale à seize ans. Le Monde le surnomme l'homme de l'automne.[[/FR]]
+
+[[FR]]À gauche, L'Express estime que Mélenchon a tordu le bras à ses alliés. Les écologistes ont validé l'accord avec La France insoumise, Marine Tondelier s'est retirée, et elle reconnaît que c'est un crève-cœur pour certains. Le premier tour, c'est le dix-huit avril.[[/FR]]
+
+[[FR]]À l'Assemblée, Sébastien Lecornu affronte aujourd'hui une nouvelle motion de censure, cette fois sur les recettes du budget de l'État et de la Sécurité sociale. Il devrait survivre, puisque le Rassemblement national ne la votera pas. Le prix, selon L'Express, c'est la réduction du déficit, sacrifiée sur l'autel des retraités.[[/FR]]
+
+[[FR]]Côté Iran, Jean-Noël Barrot annonce que les ministres européens vont sanctionner trois personnes et une entité liées aux Gardiens de la révolution. En cause, la cyberattaque d'octobre contre les systèmes de réfrigération de sept enseignes de distribution françaises.[[/FR]]
+
+[[FR]]En Belgique, le Premier ministre Bart De Wever a démissionné, après l'échec des négociations budgétaires.[[/FR]]
+
+[[FR]]Enfin, la Banque centrale européenne se réunit jeudi. Les marchés donnent plus de quatre-vingt-dix pour cent de chances à une hausse d'un quart de point, ce qui porterait le taux de dépôt à deux virgule soixante-quinze pour cent. Et la BCE dévoile aujourd'hui les dessins de ses futurs billets.[[/FR]]
+
+Back in English, and to the Middle East.
+
+In the Strait of Hormuz, the claims are flying. Iran's navy says four tankers have hit mines and caught fire in the eastern part of the strait since early Monday, and the Revolutionary Guards claim five. American Central Command calls the claims false and says the strait is clear, with forty-five hundred ships crossing under American protection last week. None of it is independently verified. Britain's maritime trade agency says traffic is still about eighty percent below prewar levels.
+
+The Guards also say they destroyed an American drone command center at a Kuwaiti air base on Sunday. Kuwait says it engaged drones, and Saudi Arabia blamed Tehran.
+
+The Journal details an Iranian plot against Royal Air Force Fairford, a British base housing American bombers. Instructions from Iran passed through an intermediary in a New York prison cell to untrained recruits in London. It was haphazard, but it has made Washington rethink how its forces in Europe are protected.
+
+In Israel, the new foreign minister, Yair Lapid, used his first speech to call the suffering of Gaza's people a human tragedy. Former defense minister Israel Katz says Gadi Eisenkot made a strategic mistake by blocking a planned joint strike with America. And Ron Prosor, who favors regime change in Iran, is the new ambassador to Washington.
+
+The Times sees the new government as a chance to reset relations with Washington, perhaps at their worst since nineteen forty-eight. Eisenkot is expected at Mar-a-Lago later this month.
+
+City planning.
+
+Starting today, taxi and Uber and Lyft drivers in the city can park at about thirteen thousand more metered spaces that used to be reserved for commercial vehicles. It's a one-year pilot. The Times notes a meter costs six or seven dollars for the first hour, against a hundred and fifteen dollar ticket. The Transportation Department says it will cut double-parking. Critics say it will add traffic.
+
+The subway gets a spring shake-up at no extra operating cost. The Z train is retired and its cars go to more service on the C, G and J. The G on weeknights and the J on weekends will run without conductors, saving about three million dollars a year. The transit union is fighting it, and a bill requiring conductors is on Governor Hochul's desk until Saturday. She vetoed a similar one last year.
+
+One story worth more time this morning. The White House versus Lisa Cook.
+
+Here are the facts both sides accept. In August of last year, the President tried to fire Cook, a Fed governor, citing mortgage fraud. The allegation is that she listed two different properties as her primary residence on loan applications. She denies wrongdoing, and in fifteen months she hasn't been charged with anything. In June, the Supreme Court blocked that first attempt and ruled that she had to be given a chance to defend herself.
+
+Today's hearing is the administration's answer to that ruling. A committee of the President's own appointees will hear the case at the White House. Her lawyers call it an ambush. The White House hopes it satisfies the requirement the court set.
+
+The law here is the mechanism that matters. Fed governors serve fourteen-year terms and can be removed only for cause. That phrase was meant to cover misconduct, not policy disagreement, and it's what keeps a president from replacing a board that won't cut rates. No president has ever removed a Fed governor this way.
+
+The timing is awkward. Last week the President demanded a giant rate cut, and the committee raised rates unanimously, Cook included. If the panel finds cause and she's fired again, Kevin Warsh has to choose, as Morning Brew puts it, between going along and keeping his predecessor's position that Cook stays while her case runs.
+
+What to watch: the panel's finding, whether she's removed, and how fast her lawyers are back in court.
+
+And one more. Carl Icahn's empire.
+
+Icahn Enterprises is the publicly traded partnership through which Icahn holds most of his businesses, from refining to auto parts to real estate. The Journal reports its units are down nearly sixty percent this year, and a one point four billion dollar debt payment comes due in May. The company itself warns it may struggle to refinance. Two groups of bondholders are preparing for a showdown.
+
+To see how it got here, go back to May twenty twenty-three, when the short seller Hindenburg Research argued the partnership's big distributions were funded by selling new units and borrowing, not by earnings, and that Icahn had pledged his own units for margin loans. The units lost more than half their value within months. Icahn restructured the loans, cut the payout, and settled with the Securities and Exchange Commission in twenty twenty-four over the undisclosed pledges.
+
+The mechanism is unforgiving. A holding company produces no cash itself. It lives on dividends from the businesses underneath, or on selling them. When those stakes fall and rates rise, lenders get less comfortable rolling over the debt at the top, and bondholders split between those who want to be paid out and those who want asset sales.
+
+What would matter: a refinancing before May, which assets Icahn will sell, and whether the two bondholder groups turn on each other first.
+
+A few things I didn't get to.
+
+In Yemen, the Houthis say an airstrike on a prison killed more than fifty people, and blame Saudi Arabia.
+
+Private credit faces about a hundred and seven billion dollars of loans to refinance in twenty twenty-seven, CNBC reports.
+
+Goldman Sachs is weighing a cut of at least ten percent to junior banker hiring, citing artificial intelligence, on Bloomberg's reporting.
+
+Democrats picked Philadelphia for their twenty twenty-eight convention, August seventh to the tenth.
+
+Paul Martin, Canada's prime minister in the mid two-thousands, has died at eighty-eight.
+
+The Lego family's holding company will buy Blackstone and the Canada Pension Plan out of Merlin Entertainments, Bloomberg reports.
+
+The Journal reports cattle rustling is booming, with the American herd at its smallest since nineteen fifty-one and ground beef near seven dollars a pound.
+
+One idea before we finish.
+
+In September of twenty ten, Japan's coast guard detained the captain of a Chinese fishing trawler near the disputed Senkaku islands. Within days, reports said China had quietly stopped shipping rare earths to Japan. Japan made a large share of the world's high-performance magnets and depended on China for nearly all of these metals. Prices of some of them rose many times over in the following year. The episode became the standard proof that China could turn its grip on rare earths into a weapon.
+
+In twenty fourteen, the political scientist Eugene Gholz, then at the University of Texas, went back through the record in a report for the Council on Foreign Relations. He argued the embargo was less than it seemed. Trade data showed shipments continuing in various forms, Beijing never admitted an embargo, and some of the disruption came from a separate crackdown on smuggling and quotas. And the market fought back. Japanese manufacturers stockpiled, recycled and redesigned products to use less, and new mines opened in California and Australia. Within two years prices had collapsed. The threat was real, he concluded, but far weaker than the panic suggested.
+
+The complication is what happened to the adaptation. The California mine's owner, Molycorp, went bankrupt in twenty fifteen, crushed by low prices. When China restricted rare earth exports again in twenty twenty-five, the world was still dependent on it. Gholz's defenders say that's a failure of policy, not of his analysis. His critics say a theory of adaptation that ends with the same chokepoint hasn't really shown that markets solve the problem.
 
 And finally, closer to home.
 
-It is another heat advisory day. High around ninety, heat index near a hundred, advisory in effect until seven this evening, and thunderstorms likely later in the afternoon. Low around seventy-five overnight. Alternate-side parking runs all week and is suspended Saturday for the Feast of the Assumption.
+You're in New York, and today is the wet one. Rain mainly after one, a warm high near sixty-four, then a soaked and windy night that stays around sixty-one, with gusts up to forty-six miles an hour. There's a wind advisory from six tonight to four in the morning, so take a sturdy umbrella, or skip it and wear a hood.
 
-For food, Keepers just opened at thirty-four Eighth Avenue in the West Village. It is from the Dandelion team, a bar with proper bar pies, cocktails by Ricky Dolinsky and the pizza built with Louis Tomczak. Walking distance, and the right kind of place for a night this hot.
+Wednesday you're off to Tampa, then Los Angeles, and into Toronto on Friday.
 
-For music, it is Monday, which at the Village Vanguard means the Vanguard Jazz Orchestra, as it has meant every Monday for decades. Ted Nash, Rich Perry, Gary Smulyan and Terell Stafford are in that band. And if you would rather wait, Bill Frisell's trio takes the room tomorrow through Sunday.
+And three games tonight worth a glance. The Sixers are in Orlando at seven, two nights after the Magic beat them by eighteen. The Raptors play in Charlotte at the same time, on the second night of a back-to-back. And the Knicks are in Houston at eight thirty, against a Rockets team at nineteen and six.
 
-That's the morning. Have a good one.
+That's the day. Have a good Monday.
