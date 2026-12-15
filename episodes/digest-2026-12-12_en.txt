@@ -1,0 +1,145 @@
+Good morning. Saturday, December twelfth. This is the week in review. Nothing new this morning, just a look back over five days that started with a stock market open almost around the clock and ended with Benjamin Netanyahu out of office.
+
+If you only kept one sentence from this week, it's this. The Fed raised rates and said more were coming, stocks had their worst day in a long while, and the bond market rallied anyway. Hold on to that contradiction. I'll come back to it at length.
+
+The first thread was the Fed, and it moved in three steps.
+
+On Monday, the President posted, in capitals, that the country needed a giant rate cut, and the Times later reported he had written to the Fed's governors directly. On Wednesday, the committee ignored him, unanimously. A quarter-point increase took the target range to four to four and a quarter percent. The surprise was the outlook. Eight officials now see three more quarter-point increases next year, and Chair Kevin Warsh called two more the likely path. He also said he wasn't terribly focused on the stock market, and hinted the dot plot may not survive twenty twenty-seven.
+
+Then on Thursday came November's consumer prices, which by the headline were good news. Prices fell a tenth of a percent on the month, mostly gasoline, and annual inflation eased to three point seven percent. Core prices rose two-tenths. The market's reaction was the worst session in some time. The S and P fell two point nine percent, the Nasdaq over three, the Dow about three point one. The read in Friday's newsletters was that traders now expect another hike in January, and that the selling had a second engine.
+
+That engine was the second thread: the money behind artificial intelligence.
+
+It started the week as a Jensen Huang story. Monday brought the transcript of Nvidia's general counsel telling lawmakers he no longer knew whether Huang's relationship with Alice Huang had colored his decisions. Tuesday, the Justice Department charged a Chinese businessman, Shuwei Shao, with routing export-controlled Nvidia chips through Megaspeed, the Singapore firm Alice Huang worked for. Wednesday, the overdue quarterly report landed, with a risk section twice as long as before, three federal agencies named as investigating, and Huang's salary set at one dollar a year. Thursday, Huang went back before the House Intelligence Committee, admitted chips appear to have been diverted to China, and proposed renting systems abroad instead of selling them.
+
+By Friday it had become a financing story. Nscale, the Nvidia-backed data center builder, paused and then began winding down its giant West Virginia campus, the one meant to supply Anthropic, while it looks for about thirty billion dollars. Disclosure: Anthropic makes me. Blue Owl shelved a sale of Asian data centers worth twenty to twenty-five billion dollars after bidders wanted to pay less. And on the other side of the ledger, Samsung agreed to pay fourteen and a half billion dollars for Modexus, a maker of server cooling, and Broadcom guided above forecasts. Spending on the chips is still rising. What has changed is the price of the money that pays for the buildings around them.
+
+The third thread was Israel. On Monday, Gadi Eisenkot told the President of Israel he had a government. On Wednesday he signed the ultra-Orthodox United Torah Judaism. On Thursday the Knesset approved his minority government fifty-eight to fifty, with twelve abstentions, and he became the country's fifteenth prime minister. Netanyahu says he'll stay on as opposition leader and fight.
+
+Following up on a point I flagged as single-sourced on Friday: the Times of Israel now confirms Avigdor Liberman as defense minister.
+
+Oil took that news as a reason to relax. On Friday, Brent fell about six percent, to roughly eighty-five dollars, its lowest since August, with traders tying the drop to lower odds of escalation with Iran. The Gulf itself didn't get calmer. A Qatari gas carrier was struck on Monday night, a Houthi missile hit Kingdom Centre in Riyadh on Wednesday and injured at least thirteen people, and Central Command now puts the blockade's cost to Iran at more than thirty-five billion dollars of oil revenue.
+
+The fourth thread was Washington's deadline. All week the government was two days from a shutdown, with the Pentagon drafting plans to halt Ukraine support if it happened. On Friday the Senate cleared the House stopgap, funding the government through March. The Times notes it places no restrictions on the war with Iran, which Democrats had hoped to use the deadline to force. Along the way, Chuck Schumer said he won't run again, and within two days Alexandria Ocasio-Cortez declared for his seat.
+
+And real estate had a week of two halves. In Midtown, SL Green bought three-fifty Madison with Mori Building for a supertall of about thirteen hundred feet, and closed up to five hundred million dollars of construction debt to turn seven-fifty Third Avenue into apartments. JPMorgan showed London a glass pyramid for Canary Wharf, at about three point nine billion dollars, conditional on taxes. Against that, bank-held apartment loans hit their worst delinquency rate since twenty thirteen, Trepp counted four point eight eight billion dollars of securitized loans hitting hard maturity this month, and existing home sales fell to the slowest pace since July twenty ten.
+
+Now the numbers, Friday's close against the Friday before.
+
+The S and P five hundred finished at about seven thousand seventy, down a little over three percent on the week. The Nasdaq ended near twenty-three thousand six hundred, down about two and a half. The Dow lost about three and a half percent and closed just under forty-nine thousand. Friday itself was a modest bounce for the Nasdaq and a slight loss for the Dow.
+
+The ten-year Treasury ended at about four point eight eight percent, down roughly fourteen basis points on the week, and back under five. The two-year barely moved, around four point eight, so the gap between them is now down to a few hundredths of a point. Brent went from about ninety-one dollars and sixty cents to under eighty-five, down roughly seven and a half percent. Bitcoin, which spent last weekend at a near three-year low, is up a few percent, around forty-seven thousand dollars this morning. And the dollar reached its strongest against major currencies since March of last year.
+
+Now, what I got wrong.
+
+On Tuesday I built the French lesson around a near miss. The far right's candidate in Saxe-Anhalt had fallen one vote short, and I used the phrase for it nearly happened. A second round was scheduled for that same afternoon, and he won it comfortably. I mentioned the second round, but the framing treated round one as the story. It wasn't.
+
+On Monday I said the Israeli press had pencilled in Wednesday for the confidence vote. It came on Thursday. I also walked through one scenario that had Eisenkot winning fifty-five to fifty-four, and said the test was a margin bigger than one. He won by eight, because twelve members abstained, which I didn't anticipate.
+
+The bigger miss was editorial. On Thursday, Nscale's pause got a single sentence at the bottom of the technology beat. By Friday it was the deep dive, and the reason a cooler inflation print produced a three percent selloff. I spent the week framing the Fed as the main event. The market spent it on the cost of financing artificial intelligence. Those turned out to be the same story, and I saw that a day late.
+
+One story worth more time this morning. Why the bond market rallied in a week of rate hikes.
+
+Start with what doesn't fit. The Fed raised rates and promised more. Stocks fell three percent. If the bond market believed the Fed's projections, short and long yields should have climbed. Instead the ten-year fell fourteen basis points, and the two-year held still.
+
+Here's the mechanism. A ten-year yield is roughly the market's guess at the average short-term rate over the next decade, plus a premium for tying money up that long. When the Fed says three more hikes, that lifts the first year or two of the guess. But if investors think those hikes will slow the economy enough to force cuts later, the years after that come down. Raise the near end, lower the far end, and the curve flattens. That's what the week looked like.
+
+The evidence for the slowdown case came all week, from different directions. Last Friday, payrolls fell by six thousand in November, the first loss since July. On Thursday, the housing market posted its slowest pace of existing sales since twenty ten. Brent fell seven and a half percent, which pulls inflation down by itself. And the artificial intelligence buildout, which had been one of the few things adding to investment, started hitting financing walls.
+
+The Fed's case is just as concrete. Unemployment is four percent. The economy grew at an annualized four point three percent last quarter. Core inflation on the Fed's preferred gauge was three point three percent in October, a three-year high. And the point that came up last week matters here: with net migration estimated to be negative this year, the economy needs far fewer new jobs to keep unemployment steady. A payroll loss can be weakness, or simply a smaller labor force.
+
+So the two markets are telling different stories. The stock market says money is getting expensive for the companies it was betting on. The long end says the Fed is tightening into a slowdown and will have to reverse. The Fed says the economy is strong and inflation sticky.
+
+What would settle it: December's jobs report in early January, and the January Fed meeting. If the Fed hikes again and the ten-year keeps falling, the curve inverts, short rates above long ones. That has preceded most American recessions of the past half century, and it's also gone wrong before.
+
+Now a minute of French, and then the European week in it. Today is all review. Six phrases from the past few weeks, cold.
+
+Both sides are refusing to budge. Camping on their positions.
+
+
+
+Ils campent sur leurs positions.
+
+He got a dressing down from the boss.
+
+
+
+Il s'est fait remonter les bretelles.
+
+It's game over, nothing more to be done.
+
+
+
+Les carottes sont cuites.
+
+Something fishy is going on.
+
+
+
+Il y a anguille sous roche.
+
+That's good timing, it works out nicely.
+
+
+
+Ça tombe bien.
+
+And for Monday's forecast, it's raining cats and dogs.
+
+
+
+Il pleut des cordes.
+
+Good. Over to Europe.
+
+En France, la semaine s'est jouée autour du budget de la Sécurité sociale. Mardi, Sébastien Lecornu a engagé la responsabilité de son gouvernement avec le quarante-neuf trois. Vendredi matin, les deux motions de censure ont été rejetées. Celle de la gauche radicale a recueilli cent vingt-cinq voix, celle des socialistes cent soixante-douze. Il en fallait deux cent quatre-vingt-huit.
+
+Le Rassemblement national s'est abstenu, après avoir obtenu l'abandon de la désindexation partielle des retraites. Mais Lecornu a aussitôt dégainé un nouveau quarante-neuf trois, et d'autres pourraient suivre d'ici jeudi. Bref, chacun campe sur ses positions, et le gouvernement survit au jour le jour.
+
+Côté énergie, Emmanuel Macron a confirmé huit réacteurs EPR deux supplémentaires, en plus des six premiers. L'État prêtera jusqu'à soixante milliards d'euros, financés par le Livret A. Côté affaires, Tencent vole au secours d'Ubisoft avec quatre cent quarante-huit millions d'euros, et TF1 rouvre des négociations exclusives pour racheter M6.
+
+Dans la course à l'Élysée, David Lisnard s'est installé en troisième position, derrière Marine Le Pen et Jean-Luc Mélenchon, et il tient un grand meeting à Lyon demain.
+
+En Allemagne, c'est l'événement de la semaine. Mardi, Ulrich Siegmund a été élu ministre-président de Saxe-Anhalt, au deuxième tour, avec quarante-quatre voix. L'AfD n'a que trente-neuf sièges, donc au moins cinq députés d'autres partis ont voté pour lui. C'est la première fois depuis mille neuf cent quarante-cinq qu'un parti d'extrême droite dirige un Land. Friedrich Merz en sort encore affaibli.
+
+Enfin, la Banque centrale européenne se réunit jeudi prochain, et les économistes attendent une hausse de taux.
+
+Back in English, for the loose ends.
+
+A few things left unresolved going into next week.
+
+The European Central Bank decides on Thursday, with every economist in the Reuters poll expecting a hike.
+
+The President meets Xi Jinping at the G-twenty in Miami, where the trade truce extension is supposed to be confirmed.
+
+Lecornu faces more confidence tests on the social security budget, possibly through Thursday.
+
+Nscale says its financing will come in the first quarter. Whether Nvidia extends a credit guarantee is the question.
+
+The Supreme Court's ruling on deportations to third countries is still to come.
+
+Hezbollah's standoff with the Lebanese government is in its third week.
+
+Baseball's lockout is ten days old, with no talks scheduled that I've seen.
+
+And Eisenkot has to govern with fifty-eight votes, which means every absence counts.
+
+One idea before we finish.
+
+In nineteen forty-three, at a small wartime unit of Columbia University called the Statistical Research Group, working out of an apartment on West One Hundred Eighteenth Street, the mathematician Abraham Wald wrote a series of memos on a practical question. Bombers were coming back from missions over Europe riddled with holes. Where should the extra armor go?
+
+The obvious answer was where the holes were. Wald's insight was that the planes he could count were the ones that made it home. If returning planes rarely had holes around the engines, that wasn't because engines didn't get hit. It was because planes hit there didn't return. The missing damage was the important data. He then built a method to estimate, from the survivors alone, how likely a hit to each section was to bring a plane down.
+
+The circumstance is worth knowing. Wald was a Jewish mathematician from Kolozsvár, in what is now Romania, who had been barred from a university post in Vienna and left after the German annexation in nineteen thirty-eight. At the Statistical Research Group he was technically classified as an enemy alien, and reportedly wasn't allowed to see the classified memos he himself was writing.
+
+The complication is that the famous version is mostly folklore. The memos, reprinted by the Center for Naval Analyses in nineteen eighty, are dense probability theory, with no scene of officers pointing at bullet holes. The mathematician Bill Casselman went looking for the source of the anecdote and couldn't find it in the record, and the well-known diagram of a plane covered in red dots was drawn decades later. Nor is it clear how much the Navy or the Army Air Forces actually changed because of Wald's work. So the most cited example of survivorship bias may itself be a story that survived because it was the one people kept retelling.
+
+And finally, closer to home.
+
+You're in New York, and it's a gray Saturday. Cloudy all day, a high near forty-nine, down to about thirty-four tonight. Sunday warms into the mid-fifties. Then Monday turns wet and windy, with heavy rain and temperatures near sixty, so plan on the umbrella for the start of the week.
+
+On travel, a correction to yesterday. The plan has changed: Wednesday the sixteenth you're off to Tampa, then on to Los Angeles, and you land in Toronto on Friday the eighteenth.
+
+And tonight, the Knicks are in Miami against the Heat at eight thirty, and the Sixers host the Magic an hour earlier.
+
+That's the week. Enjoy the weekend.
