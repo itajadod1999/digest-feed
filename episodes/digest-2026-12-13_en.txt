@@ -1,0 +1,151 @@
+Good morning. It's Sunday, December thirteenth, and this is the long read. Today, the biggest power grid in the country, and why its prices have hit the ceiling three times running. It's called PJM, it keeps the lights on for about sixty-five million people from New Jersey to Chicago, and this week it's running another auction that nearly everyone expects to land on the cap. First, the weekend's news, kept short.
+
+In Serbia, a series of explosions at an armaments factory in Barič, on the edge of Belgrade, has killed eleven people, among them a firefighter and a police officer. Close to eighteen hundred were hurt, about a hundred and eighty of them hospitalized. The country is in three days of national mourning. Officials haven't named a cause, and haven't ruled out sabotage.
+
+In Milwaukee, a gunman killed one person and wounded another outside a mosque on Friday. Police say he wore body armor bearing a swastika, and was shot by someone at the scene before dying in hospital. The city's police chief called it a targeted attack on the Muslim community.
+
+Following up on Israel. Two days into Gadi Eisenkot's government, Benjamin Netanyahu has gone straight to the street. Thousands of his supporters rallied in Tel Aviv on Saturday, some clashing with police and chanting anti-Arab slogans, the Times reports, with Eisenkot's supporters out in a rival crowd. And the new defense minister, Avigdor Liberman, says the army will again be allowed to hold violent Jewish settlers in the West Bank under administrative detention, without charge, a power that was dropped for settlers in twenty twenty-four.
+
+On Ukraine, Russia agreed to two three-day ceasefires, over the New Year and over Orthodox Christmas, with American backing. Volodymyr Zelensky said he supports them without yet confirming Ukraine is signed on. The President says a third, from December twenty-fourth to the twenty-sixth, is under discussion, and that Vladimir Putin will join the G-twenty by video.
+
+That summit opens in Miami tomorrow. Xi Jinping arrives in the United States today. And in Ottawa, Mark Carney and Narendra Modi signed what both called a historic free trade agreement between Canada and India.
+
+In Washington, the midterms are finally over. Two Republican state lawmakers, Gabe Firment and Blake Miguez, won Saturday's House runoffs in Louisiana.
+
+Ethel Caterham, the oldest person in the world, has died in England at a hundred and seventeen. She was the last living person born in the reign of Edward the Seventh.
+
+And in San Francisco on Saturday, a dozen people in leather jackets competed in a Jensen Huang look-alike contest, for a prize of a hundred dollars. Given the week Nvidia's chief has had, the winner may have the better job.
+
+Now the year to date, Friday's close against the last day of twenty twenty-five. The picture has changed a lot in a week.
+
+The S and P five hundred, at about seven thousand and seventy, is up only about three and a half percent on the year, after being up nearly seven a week ago. The Nasdaq, near twenty-three thousand six hundred, is up about one percent. The Dow, just under forty-nine thousand, is up roughly one.
+
+The ten-year Treasury started the year near four point one seven percent and finished Friday around four point eight eight, up about seventy basis points. Brent began the year near sixty-one dollars and closed below eighty-five, still up close to forty percent, but well off the war highs. And Bitcoin, around forty-seven thousand, is down nearly half.
+
+Which brings us to the grid.
+
+Here's the number to start with. In the summer of twenty twenty-four, PJM bought next year's insurance on its power supply at twenty-eight dollars and ninety-two cents per megawatt-day. A year later the price was two hundred sixty-nine dollars and ninety-two cents. Nine times as much. Every auction since has cleared at the maximum price regulators allow. The last one, in July, landed at three hundred twenty-five dollars and still left the system about sixty-eight hundred megawatts short of its reliability target.
+
+To understand why, you have to understand what's actually being bought.
+
+Start with the name. In nineteen twenty-seven, three utilities in Philadelphia, New Jersey and Pennsylvania tied their systems together to share power in emergencies. That was the Pennsylvania-New Jersey Interconnection, and Maryland joined the name in nineteen fifty-six. For seventy years it was a utilities' club.
+
+Then came deregulation. In the late nineteen-nineties, several of these states split their utilities in two. The wires stayed a regulated monopoly. The power plants were sold off or spun out to compete. PJM became the independent operator in the middle, running the wholesale market and deciding, minute by minute, which plants run. It spread west into Ohio, Illinois and Virginia, and today covers thirteen states and Washington.
+
+Once the plants were competitive businesses, a question appeared that the old monopoly never had to answer. Who pays for a plant that's only needed a few days a year?
+
+Think of a gas plant that runs only on the hottest and coldest days. It may never earn enough to cover its costs, but if it closes, the grid fails exactly when it matters. Economists call this the missing money problem.
+
+There are two broad answers. Texas picked one. Its grid pays only for energy, and lets the price spike as high as five thousand dollars a megawatt-hour during shortages. A plant earns its whole year in a few brutal days. The politics of that are rough, as Texans found in the freeze of twenty twenty-one.
+
+PJM picked the other answer, in two thousand seven. A capacity market. Separately from buying electricity, it buys a promise. Three years ahead, it forecasts its peak demand, adds a cushion of roughly twenty percent, and holds an auction. Power plants, batteries, and big customers willing to switch off on command offer to be available in that future year. The cheapest offers clear first, at a single price. Every resource that clears gets that price, per megawatt, per day, for the whole year. The bill flows to utilities, and then into every customer's monthly statement.
+
+For most of its life, that system was quietly cheap, because the region had a glut. Shale gas was cheap and demand was flat for a decade.
+
+The system was also reshaped by two cold snaps. In the polar vortex of January twenty fourteen, roughly a fifth of PJM's capacity failed to show up, much of it gas plants whose fuel froze or never arrived. PJM responded with what it called capacity performance. Get paid for the promise, and pay heavy penalties if you don't deliver. Then on Christmas Eve twenty twenty-two, Winter Storm Elliott knocked out more than forty thousand megawatts, and the penalties came to well over a billion dollars. Since then PJM has cut how much credit it gives each kind of plant, based on how it actually performs in an emergency. That alone shrank the supply side on paper.
+
+Then the demand side changed. Northern Virginia is the world's largest cluster of data centers, and the artificial intelligence buildout spread them into Ohio, Pennsylvania and beyond. Its independent market monitor, Monitoring Analytics, estimated last month that existing and forecast data center demand has added twenty-nine point four billion dollars to capacity costs across four auctions.
+
+So, one side of the market shrank, the other side surged, and the price did what a price is supposed to do. Total costs went from about two point two billion dollars to fourteen point seven billion in a single auction.
+
+That's where politics arrived. Some Philadelphia customers were told to expect bills about ten percent higher. At the end of twenty twenty-four, Pennsylvania's governor, Josh Shapiro, filed a complaint with the Federal Energy Regulatory Commission, and threatened to take his state out of PJM. The settlement that followed put a collar on the auction, a floor and a ceiling. The ceiling started around three hundred twenty-five dollars a megawatt-day, and that's the number the market has been banging into ever since.
+
+Look at what the ceiling hides. PJM simulated the July auction without it. The price would have been about five hundred fifty-five dollars across the region, and seven hundred seventy-seven in northern Illinois. Total cost would have been about twenty-nine point seven billion dollars, against the sixteen point four actually charged. For big users it's still a shock. One energy firm told Utility Dive that a ten-megawatt factory paying about six thousand dollars a month in capacity charges in twenty twenty-four should expect about seventy thousand in twenty twenty-eight.
+
+Here's the uncomfortable part. Even the high price isn't producing much new power. The July auction brought in about five hundred twenty-five megawatts of new resources, and some of that was just upgrades to existing plants. The bottleneck is mostly the queue. A new plant waits years for permission to connect, and gas turbines are sold out for years. A price can tell investors to build. It can't make a turbine arrive sooner.
+
+So PJM reached for something outside the auction. A reliability backstop, a one-off procurement to fill the sixty-eight hundred megawatt hole, aimed squarely at the data centers driving it. It was meant to start on September thirtieth. The day before, the federal commission approved only part of it, rejecting pieces on who pays and on collateral, and refusing to let co-ops and municipal utilities opt out. Its chair, Laura Swett, called what PJM sent a mess. PJM refiled at the end of October. Bidding now opens March first, with results in May.
+
+And then the target itself began to move. Utilities including PPL and FirstEnergy cut their near-term large-load forecasts by about six and a half gigawatts in October, according to Jefferies. On that basis, Jefferies says the backstop might need as little as six hundred thirty megawatts. But Charles River Associates, hired by PJM for an independent forecast, still sees a shortfall of around eleven and a half gigawatts by twenty thirty. Same grid, same data centers, and a difference of eighteen to one.
+
+Which is the heart of the fight now. Bidding in the current auction, for the year starting June twenty twenty-nine, opened Wednesday and closes Tuesday. Results are due December twenty-second, under a ceiling of about three hundred thirty-eight dollars. The market monitor and several state consumer advocates asked for it to be delayed until PJM could strip out forecast data center load. Their argument is that some of those projects are cancelled or unlikely, and that customers will pay billions for buildings that never get built. On November twenty-fifth, PJM's board declined, saying only the federal commission can postpone an auction, and that doing it days before the start would disrupt the whole market. The monitor still expects the price to clear at the cap.
+
+That argument has more teeth after last week, when Nscale paused its West Virginia campus. That's the kind of project that can vanish from a forecast.
+
+Now, the honest counterargument, because there's a strong one.
+
+The defenders of the market say nothing is broken. For fifteen years capacity prices were low because the region had too much supply, and now they're high because it has too little. That's the market working. In their view, the damage was done by the cap. A price held below what the auction would set tells investors the upside will be taken away whenever it gets politically awkward. Analysts at Aurora Energy Research told Utility Dive that new plants need prices well above the cap to pencil out. On this reading, the collar protects this year's bills at the cost of the supply that would lower future ones.
+
+The critics have a mirror-image case. A capacity market only works if new supply can respond to the price within the three years the auction looks ahead. If turbines, permits and grid connections take five or more, the price can't call anything into existence in time. It just moves money from customers to whoever already owns plants. Then there's the question of fairness. Households are paying for a shortfall that large new data centers mostly created. The Energy Department told the federal commission this fall that those costs shouldn't be shifted onto existing customers. That's why the newest ideas sound like bring your own power. Big new loads would come with their own generation, or wait in line until there's room, which PJM calls connect and manage.
+
+A third camp points to the Southeast, where regulated utilities simply build gas plants and bill customers. Market defenders reply that customers there carry the forecasting risk too, just less visibly. Nobody escapes the basic problem. Somebody has to bet on how much power buildings that don't exist yet will use in twenty thirty.
+
+What to watch. December twenty-second, and whether the auction clears at the cap a fourth straight time. PJM's new load forecast in January. The backstop in March, and who pays for it. And the collar itself, which governors fought for and the market's defenders want gone.
+
+The grid that started as three utilities helping each other through a bad night has become the place where the cost of the artificial intelligence boom shows up on a household bill. That's the long read.
+
+Now a minute of French, and then the European news in it.
+
+Staying with the grid. How would you say the whole thing is hanging by a thread? Precarious, could go either way.
+
+
+
+Ça ne tient qu'à un fil.
+
+
+
+Ça ne tient qu'à un fil.
+
+The trap is the English image, hanging. Don't say this:
+
+Ça pend par un fil.
+
+A French ear hears an actual object dangling from a string, not a situation that's fragile.
+
+In a sentence. A friend asks how the deal you've been working on is going, and it could collapse Monday.
+
+Franchement, ça tient qu'à un fil, on saura lundi.
+
+Or someone asks if the old radiator in your apartment will make it through winter.
+
+Bon, il marche encore, mais ça tient qu'à un fil.
+
+Now three from the past few weeks, cold.
+
+It's not cancelled, just postponed.
+
+
+
+C'est partie remise.
+
+He's treading very carefully, tiptoeing around it.
+
+
+
+Il marche sur des œufs.
+
+It costs an arm and a leg.
+
+
+
+Ça coûte un bras.
+
+Good. Over to Europe.
+
+En France, la gauche se rassemble derrière Jean-Luc Mélenchon. Ce matin, les adhérents des Écologistes ont approuvé à soixante-sept pour cent l'accord avec La France insoumise, avec une participation de soixante-quinze pour cent. Dans la foulée, Marine Tondelier a annoncé qu'elle quittait la course à l'Élysée. L'accord prévoit une place pour les écologistes au gouvernement en cas de victoire, et quatre-vingt-quinze circonscriptions aux prochaines législatives.
+
+À droite, c'est le grand jour pour David Lisnard. Le maire de Cannes tient aujourd'hui à Lyon son premier grand meeting. Un sondage le donne gagnant face à Marine Le Pen au second tour, cinquante-trois contre quarante-sept. Mais attention, il y a quatre ans à la même époque, Valérie Pécresse était donnée gagnante face à Emmanuel Macron. Elle a fini à moins de cinq pour cent.
+
+En Espagne, Carles Puigdemont est rentré en Catalogne samedi, après neuf ans passés surtout en Belgique. La Cour suprême a levé son mandat d'arrêt le mois dernier, grâce à l'amnistie de Pedro Sánchez. Mais le paysage a changé. Les socialistes gouvernent la Catalogne, et le soutien à l'indépendance est tombé à quarante-trois pour cent.
+
+Enfin, la Banque centrale européenne se réunit jeudi, et les économistes s'attendent à une hausse de taux.
+
+Back in English.
+
+One idea before we finish.
+
+In nineteen twenty-nine, a sociologist named Clarence Perry published an essay called The Neighborhood Unit, as part of the Regional Plan of New York. His proposal was a recipe. Size a neighborhood so it supports exactly one elementary school, so no child walks more than about a quarter mile. Put the school and a park at the center. Push the busy through-roads to the edges, so they form the boundary rather than cutting through. Put the shops at the corners, where those roads meet.
+
+The circumstance is what makes it concrete. Perry lived in Forest Hills Gardens, in Queens, the planned community the Russell Sage Foundation built from nineteen-oh-nine, a few blocks from the tennis stadium. He watched how its curving inner streets and central green actually worked. And he was writing as cars were killing thousands of American children a year on residential streets. The neighborhood unit was, in part, a way to keep through traffic away from where kids walked to school.
+
+The complication is what happened next. The recipe was enormously influential, shaping Radburn in New Jersey, the British new towns, and much of postwar American suburbia, often through federal housing guidance. But the same features that protected a neighborhood also sealed it. In nineteen forty-eight the planner Reginald Isaacs argued that the unit was being used to draw lines around race and class, with arterial roads serving as walls. Defenders replied that a design can't be blamed for the covenants and lending rules laid on top of it. Whether the inward-facing neighborhood was a good idea misused, or a bad idea that worked exactly as built, is still argued over in planning schools.
+
+And finally, closer to home.
+
+You're in New York today, and it's the nice day of the week. Sunny, with a high around fifty-six, and a mild night, down to about forty-eight. Rain arrives in the afternoon, temperatures near sixty-six, and gusts up to thirty-five miles an hour, part of an El Niño storm that's making a warm, wet mess of the whole East Coast. Bring an umbrella that can handle wind.
+
+Tonight is the peak of the Geminids, usually the best meteor shower of the year, and the moon is only about seventeen percent full. In the city you'll only catch the brightest, so find a dark corner of a park.
+
+And a reminder that Wednesday you're off to Tampa, then Los Angeles, landing in Toronto on Friday the eighteenth.
+
+That's the long read. Have a good Sunday.
