@@ -1,0 +1,187 @@
+Good morning. Thursday, December seventeenth. Here's what happened.
+
+Wednesday's session was the bounce after two rough days. The S and P five hundred rose a little over one percent, the Nasdaq about one and a half, and the Dow a more modest four tenths, enough to snap a five-day losing streak. That leaves the S and P barely clinging to a gain for the year.
+
+Nvidia was among the winners, up more than three percent. Worth saying out loud where it started from, though: as of Tuesday, Morning Brew notes, the stock had lost half its value from its October peak.
+
+Treasuries barely moved, with the ten-year sitting near four point nine percent. Oil was the big mover, Brent up about four percent on Wednesday and up again this morning, after new Iranian claims about tankers hitting mines in the Strait of Hormuz. More on that in the Middle East section. Gold slipped more than one and a half percent.
+
+A quieter signal from Finimize: the gap between two-year and ten-year Treasury yields has shrunk to about a tenth of a percentage point, the closest to inverting since twenty twenty-four. The New York Fed still puts recession odds for the next year at only sixteen percent.
+
+And from the Fed's own board, Michelle Bowman warned that artificial intelligence increasingly relies on off-balance-sheet liabilities, circular financing and complex structures, which, in her words, makes it harder for lenders and investors to understand who ultimately bears the risk. Hold that thought; it comes back later.
+
+Overseas markets followed Wall Street up overnight. Today the European Central Bank is widely expected to raise rates, the Bank of England is a closer call, and tomorrow the Bank of Japan is expected to go to one and a half percent, a thirty-one-year high. Micron reports after the close.
+
+On to deals.
+
+Anthropic is in talks to raise seventeen billion dollars to buy chips from Nvidia, according to Bloomberg. Disclosure: Anthropic makes me. If it comes together, it'd be the first deal from the partnership announced in August between Nvidia and six big Wall Street firms, including BlackRock and Goldman Sachs, which hopes to raise five hundred billion dollars for A I infrastructure. More on the financing side in a deep dive.
+
+Following up on Trump Media. Fresh off its merger vote with the fusion company TAE, it says it's exploring a spinoff of Truth Social. Again.
+
+And the strangest governance story of the week comes from Vail Resorts. At Monday's annual meeting, the preliminary count showed management's nine nominees all re-elected, beating a slate from the activist Oasis Management. Then a large shareholder told the company its votes might not have been counted. It had sent them to Broadridge, the tabulator, about twenty minutes before the meeting, by email, which Broadridge says is not the usual secure channel. Counted, those votes put Oasis's nominee, the former Disney chief executive Bob Chapek, on the board. Vail is reviewing it with its lawyers. Matt Levine admits he has no idea which count is right.
+
+Real estate.
+
+Bisnow reports Axonic Capital has raised more than six hundred million dollars for an opportunistic commercial real estate strategy.
+
+In New York, landlords have asked an appeals court to overturn last month's ruling upholding Mayor Mamdani's rent freeze on nearly a million rent-stabilized apartments, the Times reports.
+
+And the housing market, which I'll come back to in detail, has gone from cold to frozen.
+
+Here's one from Morning Brew. The internet's latest obsession is a bucket. It's called the MultiPail, a five-gallon pail that also works as a dustpan and a paint tray, and a demo video from the company's boss, Carter Nelson, blew up on Bluesky over the weekend. By Monday it had sold out on Amazon. Americans buy a hundred million five-gallon buckets a year, apparently, so there's room to grow.
+
+Technology.
+
+Google will pay the Federal Trade Commission one billion dollars and offer schools and parents a version of its search engine with no A I. Regulators said Google built Gemini into search with no off switch for parents, and used it to collect data on minors. The F T C calls it the largest child-privacy fine ever.
+
+Four states, New Mexico, Kentucky, New Hampshire and Rhode Island, have jointly sued the leading A I developers in federal court: Anthropic, OpenAI, Meta, SpaceX and Google, plus four Chinese labs. They aren't seeking fines. They want independent safety oversight and a pause on high-risk models until they're shown to be safe.
+
+At Apple, Morning Brew reports an eight and a half billion dollar deal with Micron for memory chips. Single-sourced so far, and notable because the two spent the summer feuding over Apple's plans to buy memory from Chinese suppliers.
+
+And on Nvidia, Commerce Secretary Howard Lutnick testifies in public today before the Senate Banking Committee on how its chips reached China on his watch. He had first pushed for a closed hearing.
+
+The world.
+
+President Trump vetoed the Epstein Files Transparency Act Two, minutes before it would have become law without his signature. It had passed the House four hundred nineteen to four, and the Senate unanimously. As Le Monde describes it, it would have let Epstein's victims, judges and members of Congress sue the Justice Department if it blocked the release of documents. The administration says it already released millions of pages under the first law. Both chambers plan override votes, and the original margins clear two-thirds easily.
+
+In California, Governor Gavin Newsom says he'll commute a hundred sixty-six death sentences that don't need court approval, after a court setback in his effort to clear death row.
+
+In Syria, the United Nations says Israeli fire killed four peacekeepers in the south and injured many others. Israel's army calls it an error, and Prime Minister Gadi Eisenkot ordered an inquiry.
+
+In Haiti, about thirty thousand people have fled an offensive against gangs in the city of Carrefour by Haitian forces and soldiers sent by El Salvador's Nayib Bukele. The Times reports residents were trapped for days without food or water, with gangs using them as human shields.
+
+Now a minute of French, and then the European news in it.
+
+How would you say that's all I needed, when you mean the exact opposite? Something else just went wrong, on top of everything.
+
+
+
+Il ne manquait plus que ça.
+
+
+
+Il ne manquait plus que ça.
+
+Literally, the only thing missing was that. The trap is building it from the English. Here's the wrong version, so don't say this:
+
+C'est tout ce dont j'avais besoin.
+
+A French ear hears that sincerely, as if you're delighted. The sarcasm doesn't survive the trip.
+
+In a sentence. The subway's down, you're walking, and it starts to rain.
+
+Le métro est en panne, et maintenant il pleut. Il manquait plus que ça.
+
+Or your flight's already late, and they announce a connection.
+
+Bon, on a deux heures de retard, et là ils nous rajoutent une escale. Il manquait plus que ça.
+
+Now three cold.
+
+It's not that big a deal, it's not the end of the world.
+
+
+
+C'est pas la mer à boire.
+
+It was a foregone conclusion.
+
+
+
+C'était couru d'avance.
+
+It's been ages.
+
+
+
+Ça fait un bail.
+
+Good. Over to Europe.
+
+On commence aux Invalides, où la France rend aujourd'hui un hommage national à Ginette Kolinka, l'une des dernières survivantes françaises d'Auschwitz-Birkenau, décédée la semaine dernière à cent un ans. La cérémonie est présidée par Emmanuel Macron.
+
+Côté présidentielle, Marine Le Pen sera bien jugée en cassation le quatre mars. La Cour de cassation a refusé de transmettre au Conseil constitutionnel les onze questions prioritaires de constitutionnalité déposées par sa défense et par des députés européens du Rassemblement national. Elles auraient pu repousser l'audience après l'élection. Et ça tombe au moment où David Lisnard, le maire de Cannes, s'impose comme le troisième homme de la campagne.
+
+En affaires, L'Oréal et EssilorLuxottica entrent au capital d'Armani.
+
+À Bruxelles, au lendemain du G20, les Vingt-Sept ont tenu un sommet express pour faire bloc derrière Volodymyr Zelensky, et ont décidé de permettre à l'Ukraine d'avancer dans ses négociations d'adhésion. La veille, à l'Élysée, Emmanuel Macron avait annoncé un premier essai, début deux mille vingt-sept, de l'intercepteur antibalistique développé avec une dizaine de pays européens.
+
+À Francfort, c'est officiel : l'Espagnol Pablo Hernández de Cos, aujourd'hui à la tête de la Banque des règlements internationaux, succédera à Christine Lagarde le huit février prochain. Et la BCE annonce sa décision cet après-midi, avec une hausse de vingt-cinq points de base largement attendue.
+
+Dans le Vercors, le village de Pont-en-Royans va sacrifier tout un quartier. Les chutes de pierres du mont Baret, aggravées par le changement climatique, sont devenues trop fréquentes, et les maisons construites à flanc de montagne seront détruites au printemps.
+
+Enfin, les derniers pandas géants de France sont partis. Les jumelles Yuandudu et Huanlili, nées en deux mille vingt-et-un au zoo de Beauval, ont quitté le zoo tôt ce matin pour le centre de conservation de Chengdu.
+
+Back in English, and to the Middle East.
+
+The Strait of Hormuz claims escalated again. Iran's army says a tanker struck a mine and caught fire east of the strait on Wednesday, after entering a prohibited area with its tracking switched off. The Revolutionary Guards claim more ships are burning. None of it is independently verified, and Reuters couldn't confirm the Guards' count. Iran's army now says ship owners must coordinate with its forces and get permission from its own Gulf waterway authority to pass. At least thirty-one civilian sailors have been killed around the strait since the war began, per the Times.
+
+In Canada, the head of the intelligence service says the shootings at Jewish sites in Toronto bear the hallmarks of Iranian operations, per Iran International.
+
+In Gaza, the Times reports Hamas is reasserting control, shaking down businessmen and threatening people who work for the Palestinian Authority. Many officials, the Times reports, blame Benjamin Netanyahu's refusal to test the disarmament plan. Eisenkot, who says Hamas won't rule Gaza within eighteen months, meets President Trump in Florida on Tuesday.
+
+A small investing curiosity, via the Journal and Matt Levine. Tuttle Capital has filed for an exchange-traded fund that overweights unglamorous chief executives. The ticker is D O R K. The index scores bosses on physical attractiveness, judged by A I, plus Wikipedia page views, pay, and how often they say I.
+
+City planning.
+
+The City Council votes today on rules that would make Amazon responsible for delivery workers employed by its subcontractors. Amazon says it will add five dollars to every delivery. Lawmakers dispute that.
+
+Governor Hochul wants to narrow the state's ban on surveillance pricing, meaning prices set from a shopper's personal data, so it covers goods like groceries but not ride-hailing or hotels, and exempts banks and insurers.
+
+Following up on the subway. After the killing of Liang Jiecai, the Police Department will add two hundred transit officers next week, and federal prosecutors have stepped in on two subway attacks. The Times counts eight people killed on the subway this year, double last year.
+
+And in Harlem, the Apollo Theater is wrapping up an eighty million dollar renovation by Beyer Blinder Belle, with new seats, new sound and L E D lookalikes replacing the neon sign. A community celebration is Saturday, with shows in the spring.
+
+Two stories worth more time this morning.
+
+The first is housing, which isn't so much slowing as seizing up. Builder confidence fell to twenty-four this month on the National Association of Home Builders index, down from thirty-nine a year ago and the lowest since twenty eleven. Existing-home sales are at their slowest in more than sixteen years, and the Realtors' Lawrence Yun says this will be the weakest year for sales since nineteen ninety-five.
+
+Then Lennar reported last night. Net earnings for its fiscal fourth quarter were fourteen million dollars, six cents a share. New orders fell twenty percent from a year ago, and deliveries sixteen. Gross margin on homes was twelve point two percent, after a hundred sixty-three million dollars of inventory writedowns. Guidance is for an average price near three hundred fifty thousand dollars next quarter, and margins near eleven. Stuart Miller, the chief executive, said the market continued to materially deteriorate.
+
+The mechanism is mortgage rates. The Iran war pushed inflation up, the Fed hiked, and thirty-year rates have sat above seven percent since September. The Mortgage Bankers Association expects them to stay there for two years. So you get a strange picture. Redfin counts seventy-three percent more sellers than buyers, the widest gap in its data, back to twenty thirteen. On paper that's a buyer's market. In practice buyers can't afford the financing, and builders are cutting prices to move homes.
+
+What would change it is rates, and with markets pricing more hikes next year, nobody's forecasting that soon.
+
+The second story is how the A I buildout is being paid for, and it's a read across several things from the past few days. Disclosure again: Anthropic makes me.
+
+TeraWulf, a data center developer, raised five and a quarter billion dollars in bonds to build a facility for Anthropic, and had to pay eleven percent. That's three point seven percentage points more than the average junk bond. And per the Economist, Anthropic took the unusual step of offering to pay part of the interest, leaving TeraWulf's effective rate around eight point six. Finimize reports some banks are hesitant to expand OpenAI's five point two billion dollar revolving credit line, citing cash burn. And yesterday we had the report that Nvidia gave Amazon up to three hundred sixty-four days to pay for chips.
+
+Put those together and you see the financing getting more creative: tenants subsidizing their landlords' coupons, suppliers extending a year of credit to customers, and partnerships between chipmakers and asset managers. That's the pattern Michelle Bowman was describing, where the risk sits in places that are hard to see from any single balance sheet.
+
+None of it is a default or a loss, and demand for compute hasn't flagged. What would make it matter is a test: a tenant walking from a lease, a revolver not renewed, a vendor-financed customer that can't pay. Until then, the price of the money is the signal, and it's rising.
+
+A few things I didn't get to.
+
+The Energy Department will lend up to four point three billion dollars for Fervo Energy's enhanced geothermal plant in Utah.
+
+The Supreme Court will hear the President's appeal of the eighty-three million dollar E. Jean Carroll defamation verdict.
+
+A House ethics panel found Representative Henry Cuellar improperly accepted six hundred thousand dollars from foreign interests, a matter in which the President had pardoned him.
+
+Brazil's top court ended its long-running fake-news inquiry amid a widening corruption scandal.
+
+Kourtney Kardashian sold her gummy brand, Lemme, for a reported billion dollars.
+
+The House rejected the annual defense policy bill.
+
+Resy, the restaurant booking platform, went offline over suspicious activity and is gradually coming back.
+
+Jimmy Kimmel has signed on with ABC through May twenty twenty-eight.
+
+One idea before we finish.
+
+In August two thousand seven, the economist Edward Leamer of U C L A stood up at the Federal Reserve's Jackson Hole conference, which that year was devoted to housing, and presented a paper whose title was its argument: Housing Is the Business Cycle. Looking back over the postwar era, he found that residential investment, not factories or business spending, was the most reliable early warning of recession. By his count, eight of the ten postwar recessions were preceded by serious trouble in housing.
+
+The timing is the interesting part. He delivered it in the last days of August, a couple of weeks after BNP Paribas froze three funds because it couldn't value their subprime mortgage holdings. The audience knew something was breaking. He argued the Fed should watch housing starts when setting rates, and faulted it for holding rates too low in the early two thousands.
+
+The complication is causation. Critics pointed out that housing is simply the most rate-sensitive part of the economy, so when the Fed tightens, housing falls first. On that reading it's a messenger, not a cause, and steering by it just means steering by the Fed's own past decisions. The record has exceptions, too. Housing slumped in the mid-sixties without a recession, and the two thousand one downturn came from business investment. Whether housing drives the cycle or just shows it first was never settled.
+
+And finally, closer to home.
+
+You're still in Los Angeles today, and it's a beauty. Sunny, with a high near seventy-six, light wind, and a clear night down to about fifty-one.
+
+Tomorrow you head to Toronto, by way of Minneapolis, so enjoy the warmth while it lasts.
+
+And tonight the Sixers host Dallas at seven Eastern, which is four in the afternoon where you are. The Knicks, Nets and Raptors are off.
+
+That's the day. Have a good Thursday.
