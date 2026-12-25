@@ -1,105 +1,153 @@
-Good morning. Monday, August tenth. Here's what happened.
+[[IDEA: Alfred Wegener | Continental drift and the Christmas atlas, 1910]]
 
-Starting with markets.
+Good morning, and merry Christmas if you're celebrating. It's Friday, December twenty-fifth, and American markets are closed, so instead of the usual bulletin you're getting the long read. It's about a place you could probably draw from memory at this time of year, tree and all. Rockefeller Center was planned around an opera house that never came, on land its builder didn't own, and sixty years later it broke one of the richest companies in Japan. First, the news, kept short.
 
-Friday closed the best week since April for all three American indexes. The S and P five hundred finished at a record just under seventy-seven sixty. The Nasdaq closed near twenty-six thousand seven hundred, the Dow a shade above fifty-four thousand. The ten-year Treasury sits at about four point six six percent. Europe is at records too, with both the German and French benchmarks at new highs.
+Following up on the chip law. The President says he'll sign it. He told reporters on Thursday he thinks the bill can cause lots of problems, but that there won't be a veto. It tightens limits on selling advanced chips and chipmaking equipment to China, and Beijing is promising countermeasures.
 
-This week is about prices. The July consumer price index lands Wednesday, producer prices Thursday, retail sales Friday. Consensus has headline inflation at roughly three point four percent, down a touch from June, and core at two point five. Both still well above the Federal Reserve's two percent target. After the jobs report, traders pushed the expected timing of the next rate hike out to December from October.
+On Cuba, he told NBC he'll decide in the next couple of weeks whether military action is necessary.
 
-Brent crude rose about one percent to around eighty-four dollars a barrel. Which is worth sitting with. The Strait of Hormuz has been shut for months, and Brent has never come near the hundred and fifty dollars a lot of analysts forecast for exactly this scenario. That's the second deep dive.
+The Christmas truce in Ukraine is mostly holding. Both sides accuse each other of violations along the front, but Volodymyr Zelensky says Russia has held off on long-range strikes. It ends tonight. Two more short truces are planned, for New Year and Orthodox Christmas, and Vladimir Putin says nobody has formally asked him for anything longer.
 
-Berkshire Hathaway's numbers landed Saturday, and I flagged them as the thing to watch this week. They were a real change. Greg Abel ended the second quarter with three hundred sixty-five and a half billion dollars of cash, down eight percent. Ten billion went into Alphabet, four and a half billion into buybacks, better than five billion into other equities. Berkshire was a net buyer of stocks for the first time in three years. Warren Buffett spent his last three years in the job doing precisely the opposite.
+In Kinshasa, days of flooding have killed at least a hundred fifteen people. Officials are still counting.
 
-Before we get to deals, a small thing I liked.
+In northwestern Pakistan, a suicide bomber killed at least twenty-seven people at a funeral in Khyber district. No group has claimed it, and the Pakistani Taliban have distanced themselves.
 
-A four hundred thirty million pound power line in Wales is being rerouted, and part of the reason is a house elf. The original route ran over the beach where Dobby's death was filmed in the Harry Potter films, and where fans have built a shrine out of painted pebbles. The head of the energy project admitted he took some persuading that the pile of rocks mattered. The fans won.
+Following up on the tanker hit off Oman. India says thirteen of its sailors were aboard, and two are missing. A review by the French news agency finds attacks on shipping are now running at about one a day, up from one every three days before October.
 
-Moving to deals and credit.
+And New York now has one of the strictest data center laws in the country. Governor Hochul extended the pause on large ones through the end of twenty twenty-seven, and agreed with lawmakers on a threshold of thirty-six megawatts, down from fifty. That number still needs a vote in January.
 
-Intel announced a fifteen billion dollar public offering of common stock this morning, with a thirty-day option for underwriters to buy up to two and a quarter billion more. The proceeds are for general corporate purposes including capital spending, and the company says it intends to keep its investment-grade rating. It is among the largest equity raises in the history of the semiconductor industry. Shares fell about four percent before the open.
+Now the year to date, Thursday's early close against the last day of twenty twenty-five.
 
-The Wall Street Journal's lead this morning is private credit, and it cuts against the industry's own commentary. Default rates are at recent highs, and the Journal's read of quarterly reports from the most-watched funds finds loan health and investor returns both deteriorating. That's the first deep dive.
+The S and P five hundred, at about seventy-four hundred and thirty, is up roughly eight and a half percent. The Nasdaq, near twenty-five thousand two hundred, is up about the same. The Dow, around fifty thousand five hundred, is up five.
 
-Now real estate.
+The ten-year Treasury started the year near four point one seven percent and is now just above five, up more than eight tenths of a point. Brent crude began near sixty-one dollars and is around ninety, up nearly half. And bitcoin, at about forty-eight thousand, is down about forty-five percent.
 
-The largest American apartment sale since June of twenty twenty-four closed last week. BlackRock paid one point six three billion dollars for eleven properties from Camden Property Trust. Thirty-six hundred and twenty units across Los Angeles, Orange, Riverside and San Diego counties, ninety-six percent occupied. JLL brokered it and arranged five hundred sixty-six million dollars of agency acquisition financing. For Camden it is an exit from California after twenty-eight years.
+Which brings us to the tree.
 
-Now a number that needs context, because on its face it contradicts what I told you yesterday. CRED iQ puts July distress across the commercial mortgage-backed securities universe at ten point nine one percent. The specially serviced share is ten point three eight, up forty-two basis points on the month. Office is the outlier at sixteen point six five percent. Multifamily is eleven point two one.
+On Christmas Eve of nineteen thirty-one, the middle of Manhattan was a hole in the ground. Construction workers there pooled their money and bought a balsam fir, about twenty feet tall. They hung it with paper garlands, cranberries and tin cans, and lined up beside it to be paid. There's a photograph. It was one of the worst winters of the Depression, and the men in that picture had something rare, which was a job.
 
-Yesterday I gave you Trepp's delinquency rate at seven point eight six. Both are correct. CRED iQ counts any loan that is specially serviced or thirty days late, which picks up loans handed to a special servicer while still paying interest. Trepp's headline counts payment delinquency. The gap between them is, roughly, the loans sitting in negotiation rather than default. That group is now the larger of the two.
+To see why the job existed, go back to the land. In the early eighteen hundreds it was a botanical garden, well outside the city. New York State gave it to Columbia University in eighteen fourteen, and the city eventually grew up around it. By the nineteen twenties Columbia had moved uptown and was the landlord of blocks of aging row houses between Fifth and Sixth Avenues, a fair number with speakeasies in them.
 
-And one for the rent roll. The average asking rent in the San Francisco metro is three thousand seven hundred twenty-eight dollars a month, according to CoStar. Up eighteen percent in under two years, and past New York for the most expensive rental market in the country, for the first time since twenty nineteen.
+Then the Metropolitan Opera went looking for a new home. Its architect proposed the Columbia land, with an opera house on a grand square and commercial buildings around it to pay the bills. The project needed a rich sponsor, and it found John D. Rockefeller Junior, son of the man who built Standard Oil. At the end of nineteen twenty-eight he signed a lease with Columbia. It could run, with renewals, for eighty-seven years, at more than three million dollars a year.
 
-Over to technology.
+Look at what he'd agreed to. He didn't own the ground. He rented it, and that rent was due whether or not anything stood on it. This is a ground lease, and it's an old and useful arrangement. The owner keeps the land forever and collects a steady income. The tenant gets to build without paying for the site up front. The catch is that the tenant is making a very long bet, with a fixed bill at the bottom of it.
 
-Mark Zuckerberg published a fourteen-page essay this morning laying out Meta's philosophy on artificial intelligence, and released an open-weight model called Muse Glimmer alongside it. The pitch is that an open model close in ability to Meta's best closed model can run locally on a laptop, which would change the economics of the industry. He argued explicitly against centralizing control of the technology, which is a shot at Anthropic and OpenAI.
+Ten months later the stock market crashed. In December of nineteen twenty-nine the opera, which had never been keen on paying its share, pulled out. Rockefeller was left holding a lease on twelve acres of old houses, with no anchor and no plan.
 
-He also proposed that companies submit models for government review repeatedly during training rather than once at the end. And Meta is setting up a one billion dollar fund for police and fire departments in the towns that host its data centers.
+He decided to build the whole thing himself, as a commercial development, in the worst real estate market anyone alive had seen.
 
-That last one is the tell. Local opposition to data centers has become a real constraint on where they get built. The Journal reports the backlash is pushing developers toward the Permian Basin in West Texas and New Mexico, where a new land rush is under way.
+What replaced opera was radio. In nineteen thirty the Radio Corporation of America and its affiliates agreed to take a million square feet, along with theaters, in a deal valued at a little over four million dollars a year. Opera out, broadcasting in, which tells you a fair amount about where the money was going.
 
-Over to France.
+The financing was just as blunt. Metropolitan Life lent sixty-five million dollars, on the condition that Rockefeller sign for it personally. If the development failed, he owed the money himself. He covered other costs by selling oil stock, at Depression prices.
 
-Following up on yesterday's arithmetic problem. Paris is drafting the twenty twenty-seven budget now, and the shape of it is out. Three billion euros of additional savings, two from the state and one from social security. The framing is openly defensive: hold the line until the next majority arrives. Without correction, the deficit reaches five point nine percent of output by twenty twenty-seven. Debates begin in October.
+Two hundred twenty-eight buildings came down, and about four thousand tenants were moved. Not everybody went. One owner on Fiftieth Street asked for a million dollars, didn't get it, and stayed until nineteen seventy. A bar called Hurley's, on the corner of Forty-ninth and Sixth, had a long lease and no interest in leaving. The skyscraper was simply built around it. Walk past today and you can still see small old buildings pressed against the side of thirty Rock, like somebody who refused to get out of the photograph.
 
-And the Middle East.
+Then he had to fill it. For the first few years leasing stalled at around sixty percent. So his agents went after other landlords' tenants, offering to take over their existing leases if they'd move in. In nineteen thirty-four a rival owner named August Heckscher sued for ten million dollars, claiming Rockefeller was emptying his buildings. The case was dismissed after he died.
 
-The Strait of Hormuz talks have gone backwards. On Saturday, Mohammad Bagher Zolghadr, then the secretary of Iran's Supreme National Security Council, published a list of conditions. The United States must lift the naval blockade, end sanctions, release frozen Iranian assets, end the war, and pay reparations. The strait, he wrote, does not open until America corrects its behavior. Foreign Minister Abbas Araghchi still calls the arrangement with Oman very close, while ruling out direct talks for now. Then yesterday, Iran replaced Zolghadr. More on that shortly.
+The design had failures too. The sunken plaza was meant to draw shoppers down to expensive stores. They didn't come. So in nineteen thirty-six, as a temporary measure, somebody spent two thousand dollars on an ice rink. The most famous thing there after the tree is a fix for a failed shopping mall.
 
-Separately, Prime Minister Netanyahu rejected the fifteen-point Gaza plan backed by the Trump administration's Board of Peace. He told his cabinet the army will not withdraw until Hamas is, in his words, genuinely disarmed. Heavy weapons, less-heavy weapons, all weapons. Nickolay Mladenov, the Board of Peace's representative for Gaza, said the plan remains the only way forward. It is a rare public break between Netanyahu and the president.
+But the plan underneath was very good. Rockefeller's architects, led by Raymond Hood, treated several blocks as one composition. They kept some buildings low to give the towers light, and put a new street through the middle, with shops and passages below ground and gardens on the roofs. By nineteen forty-four the place was more than ninety-nine percent leased. In nineteen fifty the Metropolitan Life loan was paid off.
 
-One other thing, closer to the kitchen. The cyclospora outbreak tied to iceberg lettuce now spans fifteen states, with regulators tracking about twenty-two thousand confirmed and suspected cases. New York State has diagnosed eight hundred thirty-three since May, five hundred fifty-three of them in the city.
+So by mid-century you have a debt-free landmark, full of tenants, with one family in control. Here's how it went bankrupt.
 
-One more small thing before the deep dives.
+It starts with inheritance. Junior's children had children, and by the nineteen eighties the center belonged mostly to family trusts with a growing crowd of beneficiaries. On paper they were very wealthy. In practice their money was locked inside a dozen office buildings, on land that still belonged to Columbia. An heir can't spend a skyscraper.
 
-The Peruvian football club Deportivo Municipal lost its shirt sponsor, so it redesigned the kit as a thousand black and white squares and sold each square as an advertisement for about sixty dollars. Small businesses around Lima bought them, several paid over the asking price, and the club raised roughly seventy-five thousand dollars. The jersey looks like a chessboard. It is also, at the moment, solvent.
+In nineteen eighty-five they solved both problems at once. The first step was to buy the land. Columbia sold for four hundred million dollars, which the Rockefeller archive calls the highest price per acre ever paid for urban land.
 
-One story worth more time this morning. Private markets have a plumbing problem, and it is showing up in two places at once.
+The second step paid for the first. The family set up a new public company, a real estate investment trust, which is a company that holds property or mortgages and passes nearly all its income on to shareholders. It raised seven hundred fifty million dollars selling stock at twenty dollars a share, and the rest by selling bonds. Then it lent the whole amount, one point three billion, back to the partnerships that owned the center, as a mortgage.
 
-Yesterday I walked through the redemption gates in semi-liquid private credit funds. Investors asking for money back, funds prorating, and the word semi doing all the work. Today the Journal reports the layer underneath, which is the loans themselves. Default rates are at recent highs, and its analysis of quarterly filings finds loan health and investor returns both getting worse, even while managers describe the trouble as behind them.
+So the public hadn't bought Rockefeller Center. The public had become its bank. The money bought the land, set aside about half a billion for new investments, and paid the family trusts a sizable dividend.
 
-Now put that next to private equity, which is running its own version of the same problem.
+There was one more clause. In the year two thousand, the new trust could turn its mortgage into ownership of about seventy-one and a half percent of the center. If the buildings soared, the lenders would become the landlords.
 
-The Times reports that as of June thirtieth, private equity firms held thirty-three thousand five hundred seventy-five companies they have not sold. That is double the number a decade ago, and it has grown three years running.
+The weakness was in the arithmetic. From the first day, rents were not expected to cover the interest. The plan assumed a shortfall for years, which the owners would make up out of their own pockets, until a date everyone had circled. That was nineteen ninety-four, when a very large block of the center's leases would expire. According to Fortune, the projections had those spaces renewing at around seventy-five dollars a square foot. At that price everything worked.
 
-Consider what should have fixed it. Stock indexes are at records, and the first half of this year was the second busiest for initial public offerings in more than a decade. And still: since twenty twenty-two, only seventy private equity-backed companies have listed on American exchanges.
+Now bring in Mitsubishi. In the late nineteen eighties Japan had cheap money, a rising yen, and land prices at home that made New York look like a bargain. In nineteen eighty-nine Mitsubishi Estate, which owns much of Tokyo's business district, bought fifty-one percent of the Rockefeller Group, the parent company, for eight hundred forty-six million dollars. Over the next two years it went up to eighty percent. The total came to nearly one point four billion.
 
-Two reasons. Higher rates mean the natural buyer, which is another private equity firm using debt, cannot pay what the seller wants. And these portfolios are heavy in software, where valuations have compressed as investors question what artificial intelligence does to future earnings.
+In America it was treated as proof that Japan was buying the country. That reaction missed what had actually been sold. The mortgage came first. Mitsubishi had bought the owner of buildings that owed one point three billion dollars, along with the duty to cover the shortfall every year until the rents went up.
 
-Here is the number that turns a timing problem into an investor problem. From July first, twenty twenty-two through March thirty-first of this year, American private equity returned six point four percent annualized, according to MSCI. The S and P five hundred returned fifteen point two over the same window. The Nasdaq returned nineteen point three. The asset class was sold on an illiquidity premium: accept that you cannot sell for years, get paid more for the inconvenience. For nearly four years, the premium has been negative.
+They didn't go up. The early nineties brought a recession and a glut of offices. When the big leases expired in nineteen ninety-four, managers actually did well to re-let more than two million square feet. But by Fortune's account, comparable midtown space was going for less than thirty dollars a foot, against that seventy-five. By March of nineteen ninety-five, Mitsubishi had put in six hundred twenty-three million dollars just to cover the gap, and its own property empire in Tokyo was falling in value.
 
-And the two halves feed each other. Pension funds and endowments that cannot get money out of private equity still have capital calls to meet. The semi-liquid credit wrapper is the one place in their private book with a redemption window, so that is where they knock. Which is part of why redemption requests keep running above the caps, and why the gating story and the exit story are one story seen from opposite ends.
+The lender was in trouble as well, and this part gets forgotten. The public trust had one asset, a long, steady mortgage. But starting in nineteen eighty-seven it borrowed short-term money to buy back its own long-term bonds. It saved on interest as long as somebody kept renewing the short-term loans. By nineteen ninety-three it couldn't repay one of them. The stock, sold at twenty dollars, fell as low as four and a quarter.
 
-What breaks the logjam is a real exit market. Either a sustained window where sponsor-backed companies list at prices sellers accept, or firms taking lower prices and clearing inventory. The first has been promised for three years running. The second is what eventually happens, at marks below where the assets are carried today. Watch whether any large sponsor is willing to be the first to sell cheap in public.
+So both ends failed together. On May eleventh, nineteen ninety-five, the partnerships that owned Rockefeller Center filed for bankruptcy. That September Mitsubishi and the family handed over the keys.
 
-The second story. Why the oil market refuses to panic about a closed Strait of Hormuz, and what changed in Tehran this weekend.
+What followed was a fight over the lender, because whoever controlled the mortgage would get the buildings. Sam Zell, the Chicago investor, made several bids. Goldman Sachs had an advantage. The winter before, Goldman and its real estate fund had rescued the trust with two hundred twenty-five million dollars, on tough terms, including a right to block major decisions. In the end shareholders took eight dollars a share from a group led by Goldman, with the New York developer Tishman Speyer running the property.
 
-Start with the price. Roughly a fifth of the world's seaborne oil normally moves through that channel, and before the war the standard scenario for a closure put crude at a hundred and fifty dollars or above. It is eighty-four.
+And in that winning group was David Rockefeller, Junior's youngest son. His family had taken cash out in nineteen eighty-five, sold control in nineteen eighty-nine, and he came back in at the bottom. According to Fortune, he'd been bitterly opposed to the bankruptcy.
 
-The Economist's answer is that China simply stopped buying as much. Chinese imports fell, and because China is the largest importer of crude on earth, its demand is now the variable that clears the market. On this reading, China has displaced OPEC plus as the great oil power. OPEC plus manages supply. China manages demand. Demand turned out to be the stronger lever.
+At the end of two thousand, Tishman Speyer and the Crown family of Chicago bought out their partners, at a value of one point eight five billion dollars. They still own it. In October of twenty twenty-four they refinanced it for three and a half billion, the largest loan of its kind ever made on a single office property. It runs for five years, and it replaced one of one point seven billion that had run for twenty.
 
-There is a second mechanism in China's own numbers this morning. Factory gate prices rose three and a half percent over the year, down from four point one, and consumer prices rose half a percent, the smallest rise since January. The statistics bureau credited part of both to lower domestic oil prices. So the country holding the crude price down is importing disinflation from having done it.
+So what broke it? The popular version is that Mitsubishi overpaid at the top, and it did. But the buildings were never the problem. Through the whole collapse, people went to work there, the rink was open, and the tree went up. What failed was a stack of promises, all resting on one guess about rents in one particular year.
 
-Now the politics, because cheap oil is why everyone could afford to be patient, and patience just got harder.
+Now the honest counterargument, because hindsight makes this too easy. Serious people signed off on that seventy-five dollars. If the recession had come three years later, the same structure might be taught as a clever one. And the family, whatever you think of the result, got its cash, and got the land. Its timing was superb, and somebody else's six hundred million dollars filled the gap.
 
-Saturday's Iranian demands are essentially the June memorandum, which Iran says the United States violated and which Washington has not agreed to restore. President Trump's response, given to Axios by phone, was that the United States is low-keying it. He said Washington is only semi-negotiating, and that he is watching Iranian inflation and the fact that Tehran has no money.
+The other argument is about Columbia. It took four hundred million in nineteen eighty-five and gave up what may be the best piece of ground in the country. Under the original terms, Rockefeller's lease would have run out about eleven years ago, and with a typical ground lease, the buildings would have gone back to the university along with the land. Then again, the rent had been lagging inflation for years, and money invested in nineteen eighty-five has done very well too.
 
-Then yesterday Tehran changed the person who runs the file. Mohsen Rezaei is seventy-two. He ran the Revolutionary Guard for sixteen years, through most of the Iran-Iraq war. He now holds the secretary's job at the Supreme National Security Council while also serving as the Supreme Leader's representative to that same council. That second part is not a small detail. It collapses two separate lines of authority into one person. He is also on record supporting Iranian control of the waterway, which is the precise thing the White House has said it will not sign.
+Rockefeller Junior built most of the center when no sane market would have. It worked partly because he could afford to be wrong for ten years. Everyone who came after him was working to a deadline.
 
-Here is where accounts differ, and it is worth being plain. Everyone agrees on the facts. The appointment happened, the demands were published, nothing is signed, the strait is not open. Outlets disagree on the meaning. Some read the change as a hardening, the old guard taking the file back. Others read it as consolidation that could make a deal easier to deliver, since a fragmented Iranian leadership is part of why nothing has closed.
+This year's tree is a Norway spruce from West Edmeston, New York, seventy-six feet tall. It's up until the middle of January. Then it gets milled into lumber for Habitat for Humanity, which is a tidier exit than most of the owners managed.
 
-What to watch is narrow. Whether ship traffic through the strait moves above a trickle, which is the only measure here that is not a statement. Whether that list of five demands shrinks. And the oil price on a day with no headline attached to it. If Brent can sit at eighty-four with the strait shut, the leverage Tehran believes it holds is worth less than Tehran thinks.
+That's the long read. Now a minute of French, and then the European news in it. All review, six old ones, cold.
 
-One last small thing before the close, and it is an old one.
+It's absolutely freezing out. Useful today.
 
-At Phaleron, near Athens, there is a mass grave of men buried shackled together, roughly twenty-six hundred years old. The assumption for decades was that they were outsiders. A team at Arizona State tested strontium isotopes in tooth enamel from sixty-six of them, plus ninety-seven other adults at the site. Enamel forms in childhood and never renews, so it records where a person grew up. Out of one hundred sixty-three people, seven were not local. The shackled men were Athenians.
+[[PAUSE:3]]
+
+[[FR]]Il fait un froid de canard.[[/FR]]
+
+It costs a fortune.
+
+[[PAUSE:3]]
+
+[[FR]]Ça coûte un bras.[[/FR]]
+
+He came out of it better than everyone else did.
+
+[[PAUSE:3]]
+
+[[FR]]Il a tiré son épingle du jeu.[[/FR]]
+
+That works out nicely. Good timing.
+
+[[PAUSE:3]]
+
+[[FR]]Ça tombe bien.[[/FR]]
+
+Right, I'm off.
+
+[[PAUSE:3]]
+
+[[FR]]Allez, je file.[[/FR]]
+
+And it's over, there's nothing left to be done.
+
+[[PAUSE:3]]
+
+[[FR]]Les carottes sont cuites.[[/FR]]
+
+Good. That last one leads straight into the first story.
+
+[[FR]]À Paris, le BHV Marais ferme définitivement dimanche soir, à dix-neuf heures, deux semaines plus tôt que prévu. Le grand magasin de la rue de Rivoli n'a pas trouvé de repreneur. Il ne s'est jamais remis de la polémique autour de l'arrivée de Shein, ni de ses dettes. Au moins six cent cinquante emplois sont menacés.[[/FR]]
+
+[[FR]]Le ministère de l'Intérieur, lui, a été piraté. L'attaque a visé Hesperis, le système qui gère les téléphones professionnels de ses agents. Le ministère parle de moins de vingt comptes touchés sur quinze mille. Le parquet de Paris a saisi la DGSI. L'enquête porte sur une opération menée pour servir une puissance étrangère, sans dire laquelle.[[/FR]]
+
+[[FR]]Et à Londres, comme chaque année, tout s'arrête : pas un métro, pas un bus le jour de Noël. À Rome, Léon XIV a appelé hier soir à la paix dans le monde entier.[[/FR]]
+
+Back in English. One idea before we finish.
+
+Just after Christmas of nineteen ten, a young German meteorologist named Alfred Wegener came back to his office in Marburg, and his officemate showed him a new atlas. It had up-to-date depth measurements for the Atlantic. Plenty of people had noticed that South America and Africa look as if they fit together. Wegener noticed that they still fit two hundred meters down, along the edge of the continental shelf, so it wasn't an accident of where the sea level happened to be.
+
+He presented the idea in Frankfurt in January of nineteen twelve. The continents had once been joined, and had moved. Geologists mostly hated it, and in nineteen twenty-six a symposium in New York took it apart. He died on the Greenland ice in nineteen thirty, decades before the evidence from the ocean floor came round to him.
+
+The complication is that his critics had a case. The forces he proposed were later estimated to be about a millionth as strong as they'd need to be. He had the continents moving about two and a half meters a year, roughly a hundred times too fast. So he was right about what had happened, and wrong about how and how quickly. Historians still disagree about whether his colleagues were being stubborn, or doing exactly what they should with a claim like that.
 
 And finally, closer to home.
 
-It is another heat advisory day. High around ninety, heat index near a hundred, advisory in effect until seven this evening, and thunderstorms likely later in the afternoon. Low around seventy-five overnight. Alternate-side parking runs all week and is suspended Saturday for the Feast of the Assumption.
+You're in Toronto, and it's a cold, grey Christmas. A high around twenty-eight, a chance of flurries, and gusts close to forty miles an hour, so it'll feel a good deal colder than it reads. Most of the city is shut, but most outdoor rinks are open, and transit is on a Sunday schedule.
 
-For food, Keepers just opened at thirty-four Eighth Avenue in the West Village. It is from the Dandelion team, a bar with proper bar pies, cocktails by Ricky Dolinsky and the pizza built with Louis Tomczak. Walking distance, and the right kind of place for a night this hot.
+Tomorrow you fly to Shanghai. Toronto will be milder, in the low forties. Shanghai looks clear on Sunday, also in the low forties, and around freezing or below at night. Then it's Phuket on Monday, in the mid-eighties, so keep the T-shirts near the top of the bag.
 
-For music, it is Monday, which at the Village Vanguard means the Vanguard Jazz Orchestra, as it has meant every Monday for decades. Ted Nash, Rich Perry, Gary Smulyan and Terell Stafford are in that band. And if you would rather wait, Bill Frisell's trio takes the room tomorrow through Sunday.
+And there's basketball all day. The Knicks host the Spurs at noon, the Finals rematch, and at five the Sixers are in Los Angeles, with LeBron James back to face the Lakers.
 
-That's the morning. Have a good one.
+That's the long read. Merry Christmas, and safe travels tomorrow.
