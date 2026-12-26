@@ -1,0 +1,141 @@
+Good morning. Saturday, December nineteenth, and this is the week in review. Nothing new today. Just a look back over five sessions that began with the Dow wiping out its year and ended with the S and P up more than three percent on the week.
+
+If you keep one sentence from this week, keep this one. The stock market and the bond market spent five days telling different stories, and by Friday both of them were louder.
+
+The first thread was the central banks, and it ran on schedule. On Thursday the European Central Bank raised its deposit rate a quarter point, to two point seven five percent, its third hike this year. The Bank of England held at four percent, on a five to four vote, when markets had put the odds of a hike near eighty percent. Then the Bank of Japan went to one and a half percent, its highest since nineteen ninety-five, and its governor, Kazuo Ueda, kept January open. Add the Fed's hike the week before, and futures pricing roughly an eighty-three percent chance of another in January, and the common thread is oil. Brent finished the week back above ninety dollars.
+
+The second thread was the market itself, which swung hard. Monday and Tuesday were both down more than one percent. By Tuesday's close the S and P was at its lowest since April, about ten percent off its October record, and the Dow was below where it started the year. Eight of the ten biggest American banks were in bear-market territory. Then the turn. Wednesday snapped a five-day losing streak, Thursday jumped three percent with Nvidia up almost twelve, and Friday added one and a half.
+
+The third thread was the money behind artificial intelligence, and it moved every single day. Monday, Oracle reported revenue up thirty-eight percent and burned twenty-four billion dollars of cash in the quarter. Tuesday, the Financial Times counted two hundred thirty-two billion dollars of loans backed by chips. Wednesday, Bloomberg reported Anthropic is in talks to raise seventeen billion dollars to buy Nvidia chips. Disclosure: Anthropic makes me. Thursday, TeraWulf paid eleven percent on data center bonds. Friday, Databricks raised four billion at a two hundred thirty-six billion dollar valuation, and Anthropic closed above two trillion dollars in market value and joined the Nasdaq one hundred. I'll take this thread apart properly in the deep dive.
+
+The fourth thread was Washington turning on itself. On Wednesday the President vetoed the second Epstein files bill, minutes before it would have become law. Within a day, Congress overrode him, ninety-eight to one in the Senate and four hundred fifteen to five in the House. On Thursday, Commerce Secretary Howard Lutnick spent three hours before the Senate Banking Committee being pressed by both parties over how Nvidia chips reached China. He blamed Treasury Secretary Scott Bessent and the trade representative, Jamieson Greer, and the chairman, Tim Scott, now wants both of them to testify. On Friday, Commerce added forty-seven names to the trade blacklist, including companies tied to Megaspeed. And the Senate passed the first farm bill in eight years. The Times calls it a Republican rebellion; the vote counts are not in dispute.
+
+The fifth thread was the G-twenty at Doral. Vladimir Putin addressed it by video and switched off when he finished. The President signed trade deals with India and Vietnam, details thin, then dined with Xi Jinping for two and a half hours. So far the only detailed account of that dinner is China's.
+
+In the Gulf, the claims stayed unverifiable. Iran's military said tankers had struck mines east of Hormuz, and by midweek its army was telling shipowners to seek permission from its own waterway authority to pass. American Central Command called earlier claims false. In Iraq, the government ordered three brigades linked to Kataib Hezbollah dissolved.
+
+Real estate had one story that stood above the rest. Every class of the bonds backed by the Hilton Portland Downtown and the Duniway took a total loss, including bonds once rated triple-A. Two hotels appraised at about three hundred forty million dollars in twenty nineteen were worth about fifty-eight million. Elsewhere, the Milstein family handed two Battery Park City rental towers to UBS after a three hundred fifty-seven million dollar loan matured unpaid. Against that, JLL counted eleven Manhattan office leases this year at three hundred dollars a foot or more. And housing went from cold to frozen: builder confidence at its lowest since twenty eleven, and Lennar reporting orders down twenty percent.
+
+In New York, the City Council passed the Amazon delivery bill forty-one to eight. On Friday the governor said she'll veto the conductor bill again. And in federal court on Friday, Luigi Mangione was sentenced to thirty-five years. Prosecutors had asked for life. His state murder trial begins in February.
+
+Now the numbers, Friday's close against the Friday before.
+
+The S and P five hundred finished at about seventy-three hundred, up about three and a quarter percent on the week. The Nasdaq led, closing near twenty-four thousand nine hundred, up roughly five and a half. The Dow lagged, ending around forty-nine thousand six hundred, up a bit over one.
+
+Bonds went the other way. The ten-year Treasury ended at about four point nine eight percent, up roughly ten basis points on the week and a hair from five. I don't have a clean Friday close for the two-year, but midweek the gap between the two had narrowed to about a tenth of a percentage point, the closest to inverting since twenty twenty-four. Brent went from under eighty-five dollars to about ninety and a half, up roughly six and a half percent. Bitcoin slipped to around forty-five and a half thousand.
+
+Now, what I got wrong.
+
+On Monday I said all three central banks were possibly raising, and on Tuesday I called a Bank of England hike expected. It held. I repeated the consensus, and the consensus was wrong.
+
+On Wednesday I told you to watch Micron's results on Thursday, since strategists are counting on it and Nvidia for almost half of next year's earnings growth. Then Friday's episode didn't mention Micron at all. It reported strong numbers but a disappointing forecast, and the stock fell about seven and a half percent on Friday. That was a dropped thread.
+
+On Friday I said Lutnick made news by predicting Alice Huang would be indicted very soon. I left out that the Attorney General, Todd Blanche, said afterwards he wasn't aware of any pending indictment. That claim should have carried a caveat.
+
+And the larger miss. All week I covered the financing of the artificial intelligence buildout and never once mentioned CoreWeave, the biggest of the neoclouds. Its bonds trade at distressed levels, and the Times reports credit markets imply about a two-thirds chance it defaults.
+
+Which brings me to the story worth more time this morning: who actually holds the risk in the artificial intelligence buildout.
+
+Picture a stack, with the chipmaker at the top and bondholders at the bottom.
+
+At the top is Nvidia. Its systems are more than half the cost of many data centers, at a gross margin around seventy-five percent. This week we learned it gave Amazon up to three hundred sixty-four days to pay for chips, and that in the Anthropic financing, Nvidia would backstop up to a quarter of losses. Nvidia is no longer just selling. It's extending credit to its own customers.
+
+Below it are the neoclouds, which buy the chips and rent the computing power. CoreWeave is the largest, by most estimates up to a fifth of American computing capacity for artificial intelligence. It pays roughly eight hundred fifty million dollars of interest a quarter and says it will spend up to thirty-nine billion this fiscal year, about three times its expected revenue. It has borrowed against its chips to buy more chips, and taken money from Nvidia, which it spends largely on Nvidia.
+
+Below them are the lenders. The two hundred thirty-two billion dollars of chip-backed loans is the layer that worries people most, because the collateral ages fast. An aircraft flies for decades. A chip is superseded in a few years. The proposed Apollo and Goldman structure for the Anthropic deal tries to deal with that by tranching it: the chips secure the senior slice, Nvidia's guarantee sits under the middle, and the junior slice relies only on the buyer paying.
+
+Then the tenants, the model developers who sign the long leases. And at the bottom, the bond buyers. TeraWulf's eleven percent coupon, three point seven points over the average junk bond, is the clearest price signal of the week, and the tenant offering to pay part of it is the clearest sign of how badly the building is wanted.
+
+Here's what the week added. On Wednesday the Fed's Michelle Bowman warned about exactly this structure, risk spread across balance sheets so that nobody sees all of it. Micron's forecast on Friday was a reminder the demand curve isn't guaranteed. And yet the equity market rallied hardest on the names at the top of the stack.
+
+The honest counterargument is that none of this is a loss. Demand for computing hasn't fallen, revenue is growing, and every structure above is designed to survive a bad year. What would test it is a single break: a neocloud missing a payment, a revolver not renewed, a tenant walking from a lease. CoreWeave is where the market thinks that test is most likely. Whether it comes is the thread to carry into January.
+
+Now a minute of French, and then the European week in it. Today is all review. Six phrases from the past two weeks, cold.
+
+They keep passing the buck between them.
+
+
+
+Ils se renvoient la balle.
+
+That's all I needed, said through gritted teeth.
+
+
+
+Il ne manquait plus que ça.
+
+Success went to his head.
+
+
+
+Il a pris la grosse tête.
+
+He calls all the shots.
+
+
+
+Il fait la pluie et le beau temps.
+
+It's hanging by a thread.
+
+
+
+Ça ne tient qu'à un fil.
+
+She's trying to keep both sides happy.
+
+
+
+Elle ménage la chèvre et le chou.
+
+Good. Over to Europe.
+
+En France, c'est fait. Vendredi soir, les dernières motions de censure ont été rejetées, et le Parlement a adopté définitivement le budget de l'État et celui de la Sécurité sociale pour deux mille vingt-sept. C'est la première fois depuis deux mille vingt-quatre que les textes passent avant les fêtes.
+
+Sébastien Lecornu survit donc, grâce à la bienveillance du Rassemblement national, qui s'est engagé à ne pas censurer. Le prix, c'est une forte hausse des impôts : les prélèvements obligatoires remontent à leur plus haut niveau depuis deux mille vingt-deux. Et pendant les débats, beaucoup de députés macronistes brillaient par leur absence.
+
+Côté présidentielle, la semaine a dessiné le paysage. Marine Le Pen sera jugée en cassation le quatre mars, après le refus de transmettre ses questions prioritaires de constitutionnalité. David Lisnard s'installe comme le troisième homme. À gauche, Raphaël Glucksmann est allé à Florange promettre une loi beaucoup plus dure que celle de François Hollande, et Bernard Cazeneuve s'apprête à le rejoindre. Le premier tour est fixé au dix-huit avril.
+
+Mercredi, Ginette Kolinka a reçu un hommage national aux Invalides, après une polémique sur la présence du Rassemblement national, dont sa famille ne voulait pas. Et aujourd'hui, la justice a confirmé l'interdiction du défilé des Gilets jaunes entre République et Nation.
+
+Ailleurs en Europe. À Francfort, la BCE a relevé son taux de dépôt à deux virgule soixante-quinze pour cent, et l'on sait désormais que Pablo Hernández de Cos succédera à Christine Lagarde le huit février. À Bruxelles, les Vingt-Sept ont ouvert la voie à de nouvelles étapes dans l'adhésion de l'Ukraine, et la Commission a infligé à TikTok une amende d'un virgule neuf milliard d'euros pour son design addictif. En Belgique, Bart De Wever a démissionné. Et à Londres, Andy Burnham veut remplacer la Chambre des lords par un Sénat.
+
+Enfin, un dégel. Jean-Noël Barrot est attendu en Israël pour quarante-huit heures, la première visite de ce niveau depuis l'arrivée du gouvernement Eisenkot.
+
+Back in English, for the loose ends.
+
+A few things left unresolved going into next week.
+
+Gadi Eisenkot meets the President in Florida on Tuesday.
+
+Senators want Scott Bessent and Jamieson Greer to testify on chip export policy, and Alice Huang has not been charged.
+
+The White House panel on Lisa Cook has heard her case but hasn't made a recommendation.
+
+The trade truce with China expires January tenth, and there's still no American readout of the Doral dinner.
+
+Mayor Mamdani has thirty days to sign the Amazon delivery bill, and Amazon is threatening to move its hubs.
+
+Icahn Enterprises still has a one point four billion dollar payment due in May and no refinancing.
+
+And António Guterres leaves at the end of the month, with no successor agreed at the United Nations.
+
+One idea before we finish.
+
+In June of nineteen seventy-eight, the structural engineer William LeMessurier took a phone call about Citicorp Center, the fifty-nine-story tower on Lexington Avenue his firm had engineered, finished the year before. Its oddity was that it stood on four massive columns at the middle of each side, not the corners, so it could hang over St. Peter's Lutheran Church, which kept its corner of the block. The caller, an engineering student, asked about winds hitting the building diagonally. LeMessurier rechecked, and found two problems compounding. His original calculations had focused on winds striking the faces head-on. And during construction, the welded joints in the bracing had been swapped for bolted ones to save money. By his estimate, a storm strong enough to bring the tower down came along about once every sixteen years.
+
+What happened next is the interesting part. He went to the owners and admitted the error. Over the following months, welders worked at night, after the tenants had gone home, fixing heavy steel plates over hundreds of joints. In early September, Hurricane Ella came up the coast, then turned out to sea. A newspaper strike that summer helped keep the whole thing out of print. The public learned of it only in nineteen ninety-five, in a long piece in the New Yorker.
+
+The complication is how the story has been told since. It became a standard case in engineering ethics, the man who blew the whistle on himself. But the public at the time was told the work was precautionary, and the people who worked in the building were never told the risk. And the student's role nearly vanished. LeMessurier remembered a young man. Decades later, a Princeton undergraduate named Diane Hartley was identified as the one whose thesis questions had prompted the call, and she has said she never knew her work had mattered. Whether it belongs in the textbooks as a model of disclosure, or of how much a profession can quietly keep from the public, engineers still argue.
+
+And finally, closer to home.
+
+You're in Toronto, and it's properly cold. A mix of sun and cloud, a high right around freezing, and a wind chill near nineteen this morning. Tonight drops to about twenty-eight, with flurries likely late in the evening and the wind picking up after dark. Sunday's milder, near forty, but windy with showers late.
+
+Tonight, if you want a room, TroyBoi plays the Phoenix Concert Theatre and Amtrac is at the Mod Club.
+
+And on Sunday afternoon, the Raptors host the Houston Rockets at half past three.
+
+A week from today, you fly from Toronto to Shanghai.
+
+That's the week. Enjoy the weekend.

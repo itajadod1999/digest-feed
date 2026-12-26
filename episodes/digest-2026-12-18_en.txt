@@ -1,0 +1,171 @@
+Good morning. Friday, December eighteenth. Here's what happened.
+
+Thursday was the kind of session that makes a bad month look like a rounding error. The S and P five hundred jumped a little over three percent, to roughly seventy-two hundred. The Nasdaq rose about four percent, one of its best days of the year, and the Dow gained a bit over two. Going into the day, DealBook noted the S and P was down nearly eleven percent from its October sixth record, so this was a big bounce off a real hole.
+
+Nvidia did most of the lifting, up almost twelve percent, on a day when, as Morning Brew put it, its chief executive's name came up in a Senate hearing and he didn't come off any worse. More on that hearing shortly. Moderna rose nearly ten percent after it and Merck reported promising early results for an experimental messenger R N A vaccine against bladder cancer.
+
+The bond market didn't join the party. The ten-year yield rose about eight basis points and now sits within a whisker of five percent. Brent crude rose nearly four percent, to just under ninety dollars a barrel, and gold gained about two.
+
+And it was central bank day around the world. The European Central Bank raised its deposit rate a quarter point to two point seven five percent, its third hike this year. The Bank of England surprised almost everyone by holding at four percent, on a five to four vote, when markets had put the odds of a hike near eighty percent. And overnight, the Bank of Japan went to one and a half percent, a thirty-one-year high. That last one gets more time later.
+
+On to deals.
+
+Databricks, the data and A I software company, raised four billion dollars at a two hundred thirty-six billion dollar valuation, up from one hundred ninety billion in August. That makes it worth more than Disney or Wells Fargo. It says annualized revenue has hit eight billion. Its chief executive, Ali Ghodsi, told DealBook a major market correction next year wouldn't surprise him, that much of the start-up economy is start-ups selling to other start-ups, and that Databricks won't go public before OpenAI, Anthropic and SpaceX. Two of those three are already public.
+
+Some new detail on the Anthropic chip financing from earlier this week. Disclosure: Anthropic makes me. The Information reports that Apollo and Goldman Sachs are designing a novel structure for it. The chips themselves would secure the safest slice of the debt, Nvidia's backstop of up to a quarter of losses would sit behind a middle slice, and the riskiest piece would rely only on the buyer paying. Matt Levine's math on Nvidia's side: at its margins, seventeen billion of extra chip sales is worth roughly twelve billion in profit, even if it someday pays four billion on the guarantee.
+
+Real estate, briefly. The Times reports that saving up the down payment and closing costs on a home now takes a typical household about twice as long as it did just before the pandemic.
+
+Before technology, a finding from the Times science desk. In the film This Is Spinal Tap, the band's drummers keep dying, one in a bizarre gardening accident. A new study of rock musicians finds the curse isn't real. The members with the highest mortality are the vocalists.
+
+Technology, and following up on yesterday's hearing.
+
+Commerce Secretary Howard Lutnick spent more than three hours before the Senate Banking Committee, and senators from both parties went after him. The question was why his department took about eighteen months to put Megaspeed, the Singapore data center company tied to Nvidia chips reaching China, on the federal trade blacklist, when Nvidia had already put it on its own internal no-sell list. Lutnick argued the two lists did the same job. Republican Senator Katie Britt pointed out that Nvidia's private list doesn't stop anyone else selling to Megaspeed. When Lutnick blamed the Biden administration, Senator John Kennedy asked, "So President Biden ate your homework?"
+
+He also said Treasury Secretary Scott Bessent was wrong to say Commerce had the final word, and made news by saying Alice Huang, the former Megaspeed executive who had an affair with Nvidia's Jensen Huang, would be indicted "very soon."
+
+In Brussels, the European Commission fined TikTok one point nine billion euros, about two billion dollars, for what it called the harmful impact of its addictive design on young people. It's the largest under the Digital Services Act. TikTok has until the end of May to fix infinite scroll, autoplay and the feed, and says it will appeal.
+
+Congress passed a bill banning cars made in China, Russia, Iran and North Korea from American roads until at least twenty forty-two. It goes to the President. China's foreign ministry called it an overstretching of national security.
+
+At Apple, Bloomberg reports the company is scaling back on the Vision Pro. The three thousand seven hundred dollar headset is getting scarce in stores, as attention shifts to A I glasses.
+
+The world.
+
+Following up on the Epstein files. Congress overrode President Trump's veto within a day. The Senate voted ninety-eight to one, and the House four hundred fifteen to five, which NBC calls the chamber's most lopsided vote since at least nineteen thirteen. The law requires the Justice Department to release more files and lets victims and prosecutors sue if it doesn't comply. Attorney General Todd Blanche says he'll fight it in court. The Times reads the week as a Republican rebellion, citing the override, the Lutnick grilling and a derailed nominee, with few Republicans voicing concern about crossing the President.
+
+In the Philippines, Vice President Sara Duterte was removed from office for amassing unexplained wealth. The verdict bars her from running for president in twenty twenty-eight.
+
+On Ukraine, President Trump said Ukraine doesn't want the war to end. Volodymyr Zelensky's reply was one word: nonsense. Overnight, a Ukrainian strike killed three people in Russian-held Luhansk, according to the governor installed by Moscow.
+
+And in Manhattan, Luigi Mangione is sentenced in federal court today, in the same courtroom where the Rosenbergs were sentenced. Prosecutors want life. His lawyers asked for no more than twenty-five years. His state murder trial is set for February ninth.
+
+Now a minute of French, and then the European news in it.
+
+How would you say they keep passing the buck? Not one person dodging, but two sides each pointing at the other.
+
+
+
+Ils se renvoient la balle.
+
+
+
+Ils se renvoient la balle.
+
+The image is a ball going back and forth across a net. The trap is translating the idea literally. Here's the wrong version, so don't say this:
+
+Ils se passent la responsabilité l'un à l'autre.
+
+It's grammatical, but it sounds like a line from an incident report. Nobody says it out loud.
+
+In a sentence. The heat's out, and the landlord and the super each say it's the other one's problem.
+
+Le proprio et le gardien se renvoient la balle, et moi, j'ai toujours pas de chauffage.
+
+Or a meeting nobody booked a room for.
+
+Bon, personne a réservé la salle, et là ils se renvoient la balle.
+
+Now three cold.
+
+That was a close call.
+
+
+
+Il s'en est fallu d'un cheveu.
+
+They're selling like hotcakes.
+
+
+
+Ça part comme des petits pains.
+
+He's well connected.
+
+
+
+Il a le bras long.
+
+Good. Over to Europe.
+
+On commence à Paris, où la France devrait s'endormir ce soir avec un budget pour deux mille vingt-sept. Après trois mois de débats, les dernières motions de censure déposées par la gauche devraient être rejetées, puisque le Rassemblement national et son allié l'UDR ont annoncé qu'ils ne censureraient pas le gouvernement. Le budget de l'État et celui de la Sécurité sociale seront alors définitivement adoptés. L'Express parle d'un soulagement pour l'exécutif, qui doit prouver aux marchés que la France sait encore décider.
+
+Côté présidentielle, le baromètre annuel de Verian pour Le Monde montre, pour la première fois depuis deux mille vingt-deux, un recul de l'image du Rassemblement national, surtout sur sa crédibilité. Mais ça ne se voit pas, pour l'instant, dans les intentions de vote pour Marine Le Pen.
+
+À gauche, Raphaël Glucksmann était hier à Florange, sur le site d'ArcelorMittal, où aucun candidat social-démocrate n'était venu depuis François Hollande en deux mille douze. Il promet une loi Florange deux, beaucoup plus dure que celle de l'ancien président, au moment où Hollande cherche lui-même un chemin vers une candidature. Et Bernard Cazeneuve s'apprête à rallier Glucksmann.
+
+Dans la rue, les Gilets jaunes appellent à l'acte dix du mouvement contre la vie chère, demain samedi, avec des dizaines de milliers de manifestants attendus. Et pour ceux qui voyagent en Île-de-France, la grève sur la ligne L de la SNCF est reconduite jusqu'à lundi.
+
+Ailleurs en Europe. Au Royaume-Uni, le Premier ministre Andy Burnham propose de supprimer la Chambre des lords, vieille de sept siècles, pour la remplacer par un Sénat élu au suffrage indirect. Le président de la chambre craint un blocage à l'américaine entre deux assemblées élues, et le roi Charles a fait savoir qu'il voulait être consulté.
+
+Enfin, à Francfort, la BCE a relevé hier son taux de dépôt de vingt-cinq points de base, à deux virgule soixante-quinze pour cent. C'est sa troisième hausse de l'année.
+
+Back in English, and to the Middle East.
+
+Iran's foreign minister, Abbas Araghchi, says no serious negotiations with Washington are under way, and threatened to harden Tehran's conditions if American pressure increases.
+
+The Times has a detailed look at how Iran's economy has survived sanctions and the American naval blockade. The answer is largely gold. Customs records show the government and wealthy Iranians trading oil products for gold, then using it to pay bills at home and abroad, since the rial is essentially worthless internationally.
+
+Morocco named its first ambassador to Israel, and the President's Board of Peace signed an agreement with Egypt to train a new police force for Gaza.
+
+City planning.
+
+Following up on the Amazon delivery bill. The City Council passed it forty-one to eight, making New York the first American city to regulate Amazon's last-mile deliveries. The final version gives Amazon several options short of hiring its drivers directly. Amazon says it can't keep working with those contractors under the new rules, threatened to move its distribution hubs out of the city, and has warned of costs up to five dollars a package. Mayor Mamdani says Amazon spent more than ten million dollars on lobbying and ads. He has thirty days to sign, and most provisions take effect about a year after that.
+
+And here's the strangest New York story of the week. To celebrate the Sanitation Department expanding its program to move trash bags off sidewalks and into bins, the mayor offered free tattoos. Thirty-one New Yorkers took him up on it, mostly with rats and garbage trucks. Permanently.
+
+Two stories worth more time this morning.
+
+The first is Japan. The Bank of Japan raised its policy rate to one and a half percent, effective Monday, on a seven to two vote, its third hike this year after June and September. That's the highest since the mid-nineteen nineties. The bank now says underlying inflation is basically at its two percent target, and its worry has flipped to overshooting it.
+
+Why it matters beyond Tokyo is the mechanism. For most of three decades, Japan was the world's source of nearly free money. Investors borrowed in yen at close to zero and bought higher-yielding assets elsewhere. Every quarter point the bank adds narrows that gap and makes Japanese bonds a bit more attractive to Japan's own savers, who are among the largest holders of foreign assets in the world.
+
+Now put it next to everything else this week. The Fed hiked earlier this month, and futures were pricing roughly an eighty-three percent chance of another in January. Canada, India and others hiked this month too. The Bank of England was the odd one out, and even it hinted at February. The common cause is energy. The Iran war pushed oil up, and with Hormuz still contested, Brent is back near ninety.
+
+What would change the picture is either oil falling hard or a central bank blinking. Neither looks close. Which is why a ten-year yield near five percent sat alongside a three percent stock rally yesterday: the stock market was pricing Nvidia, the bond market was pricing central banks.
+
+The second story is a small enforcement case with a big idea in it, called empty voting. On Wednesday the Securities and Exchange Commission fined the hedge fund R T W Investments two hundred thousand dollars over the twenty twenty-four proxy fight at Masimo, the medical device maker.
+
+Here's the mechanism. Each share normally carries one vote and one share of the economic risk. But you can separate them. Buy a block of stock, then short the same amount. The short cancels the economics, but the shares you bought still vote. You end up with votes and no exposure.
+
+That's what the regulator says R T W did. It owned about two point eight percent of Masimo and publicly reported only that. Between mid-May and early June of twenty twenty-four, it bought up to nine point nine percent, shorting an equal amount each day, and timed most of the buying before the record date was public. It told Masimo's side it would vote the full stake for management. After the record date, it unwound back to two point eight, then voted the nine point nine for the board's slate, which included the founder, Joe Kiani.
+
+Notice the number. Above ten percent, short-swing profit rules make this kind of rapid trading nearly impossible, so nine point nine is the ceiling. Above five percent, with intent to influence control, you must file a detailed public disclosure. R T W didn't. The regulator's position, as Matt Levine reads the order, is that empty voting itself isn't banned. Hiding it is.
+
+The irony is that it didn't work. The activist Politan Capital spotted a broker voting about nine point nine percent for management, made noise about it, and won anyway. Kiani resigned later that year.
+
+A few things I didn't get to.
+
+The Arkansas Supreme Court suspended its own chief justice over a bar exam rigging scheme that may have benefited her son.
+
+Dodgers owner Mark Walter and TWG Global are in talks to resolve a criminal probe, per the Journal.
+
+Samsung plans a one hundred thirty-three billion dollar chip buildout in Taylor, Texas.
+
+Stellantis denies it needs new capital after its shares fell about seventy percent this year.
+
+Elizabeth Holmes filed a motion to vacate her fraud conviction.
+
+The Food and Drug Administration approved another G L P one weight-loss drug, called Glemway.
+
+And archaeologists say stone points found in Saudi Arabia, about a hundred twenty-five thousand years old, appear to have been dipped in fast-acting poison.
+
+One idea before we finish.
+
+In nineteen sixty-four, Paul Baran, an engineer at the RAND Corporation, published an eleven-volume study called On Distributed Communications. His idea was to chop messages into small blocks, send each one separately across a mesh of many redundant links, and reassemble them at the other end. Lose half the network and the blocks would route around the damage. It's the basic logic of the internet, now called packet switching.
+
+The circumstance is what makes it interesting. Baran was working on Cold War survivability. The Air Force's fear was that a Soviet first strike would cut the centralized telephone network and leave the country unable to command a response, which made deterrence less credible. AT and T's engineers told him it wouldn't work, and the Air Force eventually let it drop.
+
+The complication is the origin story. In Britain, Donald Davies at the National Physical Laboratory arrived at nearly the same idea independently and gave it the name packet. And the people who actually built ARPANET, the internet's predecessor, later insisted it had nothing to do with nuclear war. Bob Taylor, who funded it, said the goal was sharing scarce computers among researchers. Baran's work influenced the designers, but how much his bomb-proof network shaped the real one, versus the popular telling, is still argued over.
+
+And finally, closer to home.
+
+Today you travel to Toronto by way of Minneapolis, landing late in the afternoon.
+
+Pack for a different city. Toronto has snow this morning, a high near thirty-eight and a low around twenty-nine, with a chance of more light snow this evening. Boots, not sneakers.
+
+If you've got the energy after the flight, the Raptors host the Golden State Warriors tonight at seven thirty Eastern.
+
+And for the weekend, Saturday night has TroyBoi at the Phoenix Concert Theatre and Amtrac at the Mod Club.
+
+That's the day. Have a good Friday, and safe travels.

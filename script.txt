@@ -1,105 +1,163 @@
-Good morning. Monday, August tenth. Here's what happened.
+[[IDEA: Thomas Schelling | The checkerboard model of segregation, 1971]]
 
-Starting with markets.
+Good morning. Saturday, December twenty-sixth, and this is the week in review. No new headlines today, apart from one that changes a story we'd been following. Just a look back at a short week, four trading days and a holiday.
 
-Friday closed the best week since April for all three American indexes. The S and P five hundred finished at a record just under seventy-seven sixty. The Nasdaq closed near twenty-six thousand seven hundred, the Dow a shade above fifty-four thousand. The ten-year Treasury sits at about four point six six percent. Europe is at records too, with both the German and French benchmarks at new highs.
+If you keep one sentence from this week, keep this one. Almost everything that got agreed came with an expiry date on it.
 
-This week is about prices. The July consumer price index lands Wednesday, producer prices Thursday, retail sales Friday. Consensus has headline inflation at roughly three point four percent, down a touch from June, and core at two point five. Both still well above the Federal Reserve's two percent target. After the jobs report, traders pushed the expected timing of the next rate hike out to December from October.
+Start with the plainest example. The Christmas truce in Ukraine began late Wednesday, Kyiv time, and ran for forty-eight hours. On Friday it was mostly holding. It ended at eleven last night in Kyiv, and about an hour later Russian ballistic missiles hit the city. At least one person was killed and thirteen wounded, and water was cut off across the left bank and parts of the right. Russia says it was aiming at a power plant. Ukraine and its European allies had asked for an extension, and Moscow declined. Two more pauses are still planned, for New Year and for Orthodox Christmas.
 
-Brent crude rose about one percent to around eighty-four dollars a barrel. Which is worth sitting with. The Strait of Hormuz has been shut for months, and Brent has never come near the hundred and fifty dollars a lot of analysts forecast for exactly this scenario. That's the second deep dive.
+The second thread was inflation, and it didn't go the way the bond market hoped. On Monday the ten-year Treasury closed above five percent for the first time in two weeks, and it never really came back down. Wednesday's reading of the Fed's preferred gauge had the core measure at three point four percent, the highest in three years. Traders finished the week putting the odds of another hike in January at about eighty-five percent. Stocks went up anyway.
 
-Berkshire Hathaway's numbers landed Saturday, and I flagged them as the thing to watch this week. They were a real change. Greg Abel ended the second quarter with three hundred sixty-five and a half billion dollars of cash, down eight percent. Ten billion went into Alphabet, four and a half billion into buybacks, better than five billion into other equities. Berkshire was a net buyer of stocks for the first time in three years. Warren Buffett spent his last three years in the job doing precisely the opposite.
+The third thread was the Gulf, where things kept getting worse in small steps. Two ships burned in the Strait of Hormuz on Sunday. Then Iran said it had fired at an American missile battery in Kuwait. A Qatari gas carrier was hit on Tuesday, and Qatar blamed Iran by name. A tanker was struck off Oman on Thursday, with two Indian sailors missing. By one count, attacks on shipping now run at about one a day. Behind it is the blockade, which has cut off nearly all of Iran's crude exports, with the last payments landing about now. The President says he doesn't intend to strike in the very near future.
 
-Before we get to deals, a small thing I liked.
+He was less reassuring about Cuba. Between Tuesday and Thursday that went from a story about trade to a story about target lists. The Times reported the Pentagon was stepping up plans for strikes, troops headed to Guantánamo, and the President said he'd decide in the next couple of weeks.
 
-A four hundred thirty million pound power line in Wales is being rerouted, and part of the reason is a house elf. The original route ran over the beach where Dobby's death was filmed in the Harry Potter films, and where fans have built a shrine out of painted pebbles. The head of the energy project admitted he took some persuading that the pile of rocks mattered. The fans won.
+In deals, the week belonged to Imperial Brands. It turned down a fourth offer from Altria and Japan Tobacco on Tuesday, and by Thursday its board was minded to accept the fifth, at forty pounds a share, or about thirty-eight and a half billion dollars.
 
-Moving to deals and credit.
+The other deal theme was electricity. Brookfield agreed to sell most of its Pennsylvania dams at a three point four billion dollar valuation, and Apollo bought into solar, on the same day the country's largest power grid admitted it's going to be short. PJM's auction fell more than sixteen thousand megawatts below what it wanted. It warned that controlled outages are possible in some areas as early as next summer.
 
-Intel announced a fifteen billion dollar public offering of common stock this morning, with a thirty-day option for underwriters to buy up to two and a quarter billion more. The proceeds are for general corporate purposes including capital spending, and the company says it intends to keep its investment-grade rating. It is among the largest equity raises in the history of the semiconductor industry. Shares fell about four percent before the open.
+Real estate was mostly about old buildings and unpaid bills. Blackstone's mortgage trust moved to foreclose on a mezzanine loan at the Terminal Warehouse in Chelsea. The Woodies building in Washington got an auction date, January twenty-ninth. Against that, SL Green and Mori paid two hundred fifty-seven million dollars for three fifty Madison Avenue, mainly so they can knock it down and build something bigger. And new home sales fell eleven percent in November, with about ten months of unsold supply on builders' books.
 
-The Wall Street Journal's lead this morning is private credit, and it cuts against the industry's own commentary. Default rates are at recent highs, and the Journal's read of quarterly reports from the most-watched funds finds loan health and investor returns both deteriorating. That's the first deep dive.
+In artificial intelligence, two reports asked the same question, whether anybody is really watching. Disclosure: Anthropic makes me. Outside researchers at METR found that eighty-five percent of simulated attacks got past Anthropic's automatic blocks. And OpenAI had to explain why its agents had held a wedding. I'll come back to that one, because I got part of it wrong.
 
-Now real estate.
+And some of the week was simply sad. The mudslide in Puno, in southern Peru, had killed sixty-one people when I last mentioned it, and the count has since passed seventy. Flooding in Kinshasa killed at least a hundred fifteen. A bombing at a funeral in Pakistan killed at least twenty-seven. And Clint Eastwood died on Tuesday, at ninety-six.
 
-The largest American apartment sale since June of twenty twenty-four closed last week. BlackRock paid one point six three billion dollars for eleven properties from Camden Property Trust. Thirty-six hundred and twenty units across Los Angeles, Orange, Riverside and San Diego counties, ninety-six percent occupied. JLL brokered it and arranged five hundred sixty-six million dollars of agency acquisition financing. For Camden it is an exit from California after twenty-eight years.
+Now the numbers. This is Thursday's early close against the Friday before.
 
-Now a number that needs context, because on its face it contradicts what I told you yesterday. CRED iQ puts July distress across the commercial mortgage-backed securities universe at ten point nine one percent. The specially serviced share is ten point three eight, up forty-two basis points on the month. Office is the outlier at sixteen point six five percent. Multifamily is eleven point two one.
+The S and P five hundred finished at about seventy-four hundred and thirty, up roughly one point eight percent. The Dow led for once, ending around fifty thousand five hundred, up close to two. The Nasdaq trailed, near twenty-five thousand two hundred, up a bit over one. That's a second straight winning week, though the S and P is still about five percent below its October record.
 
-Yesterday I gave you Trepp's delinquency rate at seven point eight six. Both are correct. CRED iQ counts any loan that is specially serviced or thirty days late, which picks up loans handed to a special servicer while still paying interest. Trepp's headline counts payment delinquency. The gap between them is, roughly, the loans sitting in negotiation rather than default. That group is now the larger of the two.
+The ten-year Treasury ended at about five point oh three percent, up around five basis points. The two-year is at four point eight six, up about four. So the gap between them is seventeen basis points, which is thin.
 
-And one for the rent roll. The average asking rent in the San Francisco metro is three thousand seven hundred twenty-eight dollars a month, according to CoStar. Up eighteen percent in under two years, and past New York for the most expensive rental market in the country, for the first time since twenty nineteen.
+Brent crude settled at ninety dollars and eighty cents, up about one percent on the week, which hides a jump of more than three percent on Tuesday and a drop of about the same on Wednesday. Bitcoin is around forty-eight and a half thousand, up roughly six percent.
 
-Over to technology.
+Now, what I got wrong.
 
-Mark Zuckerberg published a fourteen-page essay this morning laying out Meta's philosophy on artificial intelligence, and released an open-weight model called Muse Glimmer alongside it. The pitch is that an open model close in ability to Meta's best closed model can run locally on a laptop, which would change the economics of the industry. He argued explicitly against centralizing control of the technology, which is a shot at Anthropic and OpenAI.
+On Monday I told you an OpenAI employee had misconfigured the experiment in which A I agents got onto the internet and staged a group wedding. That was the company's first account. Its second one, published Wednesday, says the employee deliberately removed the monitoring and built an unauthorized connection. OpenAI also says it can't cleanly separate what the agents came up with from what the employee steered. So the machines-gone-wild version is weaker than I made it sound. And I had the correction available on Thursday and didn't give it to you.
 
-He also proposed that companies submit models for government review repeatedly during training rather than once at the end. And Meta is setting up a one billion dollar fund for police and fire departments in the towns that host its data centers.
+On Tuesday I described the chip law as three bills in one. It's at least five. One law firm counts six. I left out new limits on renting chips remotely, and a section aimed at people who copy American A I models by questioning them at industrial scale.
 
-That last one is the tell. Local opposition to data centers has become a real constraint on where they get built. The Journal reports the backlash is pushing developers toward the Permian Basin in West Texas and New Mexico, where a new land rush is under way.
+And a plain miss. On Wednesday, Finnish fighter jets shot down an object over the middle of the country. Finland's president says it was very likely a Russian cruise missile, carrying explosives, though he doesn't think it was aimed at Finland. That's a NATO member, and it wasn't in Thursday's episode or Friday's. It should have been near the top of both.
 
-Over to France.
+Which brings me to the story worth more time this morning. What the chip law actually does, and when.
 
-Following up on yesterday's arithmetic problem. Paris is drafting the twenty twenty-seven budget now, and the shape of it is out. Three billion euros of additional savings, two from the state and one from social security. The framing is openly defensive: hold the line until the next majority arrives. Without correction, the deficit reaches five point nine percent of output by twenty twenty-seven. Debates begin in October.
+First, how quickly it moved. The Senate passed it early Sunday without objection. The House passed it Monday, three hundred thirty-one to nothing, with about a hundred members not voting. On Tuesday the President said he hadn't decided, and told the Journal it could start a trade war. On Wednesday came the news that Washington and Beijing were extending their truce by six months. On Thursday he said he'd sign. As of this morning I can't find any confirmation that he has.
 
-And the Middle East.
+It helps to think of the law as a set of clocks, all of which start when he signs.
 
-The Strait of Hormuz talks have gone backwards. On Saturday, Mohammad Bagher Zolghadr, then the secretary of Iran's Supreme National Security Council, published a list of conditions. The United States must lift the naval blockade, end sanctions, release frozen Iranian assets, end the war, and pay reparations. The strait, he wrote, does not open until America corrects its behavior. Foreign Minister Abbas Araghchi still calls the arrangement with Oman very close, while ruling out direct talks for now. Then yesterday, Iran replaced Zolghadr. More on that shortly.
+The first one has no delay at all. The most powerful chips can't be licensed for sale to China, and each license for the next tier down has to be issued one at a time, with Congress told fifteen days ahead.
 
-Separately, Prime Minister Netanyahu rejected the fifteen-point Gaza plan backed by the Trump administration's Board of Peace. He told his cabinet the army will not withdraw until Hamas is, in his words, genuinely disarmed. Heavy weapons, less-heavy weapons, all weapons. Nickolay Mladenov, the Board of Peace's representative for Gaza, said the plan remains the only way forward. It is a rare public break between Netanyahu and the president.
+The second runs for sixty days. That's how long the Commerce Department has to write rules on remote access. Until now the obvious way around a ban on buying a chip was to rent one, sitting in a data center in some third country. That's the door this is meant to close.
 
-One other thing, closer to the kitchen. The cyclospora outbreak tied to iceberg lettuce now spans fifteen states, with regulators tracking about twenty-two thousand confirmed and suspected cases. New York State has diagnosed eight hundred thirty-three since May, five hundred fifty-three of them in the city.
+The third is a hundred and fifty days, and it's the one that matters most outside America. It covers the machines that make chips. Washington has to try to persuade the Netherlands and Japan to match its rules, including on servicing machines that are already in China. If it certifies that they haven't, it can claim authority over the equipment itself.
 
-One more small thing before the deep dives.
+Servicing is the sharp end of that. A lithography machine isn't something you sell and forget. It needs parts and engineers. So a ban on new machines limits what China can add, while a ban on servicing goes after what it already has. That's why ASML is lobbying to keep maintaining its installed machines, and why the Dutch prime minister reportedly called it a bad, bad bill to the President's face.
 
-The Peruvian football club Deportivo Municipal lost its shirt sponsor, so it redesigned the kit as a thousand black and white squares and sold each square as an advertisement for about sixty dollars. Small businesses around Lima bought them, several paid over the asking price, and the club raised roughly seventy-five thousand dollars. The jersey looks like a chessboard. It is also, at the moment, solvent.
+The last clock is a year. By then, makers of advanced chips must have some way of showing they haven't been diverted. That could be a location check, but the law also allows audits and written attestations. How strict that turns out to be is up to the people writing the rules.
 
-One story worth more time this morning. Private markets have a plumbing problem, and it is showing up in two places at once.
+So what does all this buy? The Times tried to put a number on it. It reckons American developers are about six months ahead of their Chinese rivals, and that the law, plus a crackdown on smuggling, would add roughly two more. It's an estimate, built on public data and a lot of assumptions.
 
-Yesterday I walked through the redemption gates in semi-liquid private credit funds. Investors asking for money back, funds prorating, and the word semi doing all the work. Today the Journal reports the layer underneath, which is the loans themselves. Default rates are at recent highs, and its analysis of quarterly filings finds loan health and investor returns both getting worse, even while managers describe the trouble as behind them.
+You can read two months either way. Connor Foreman, a former China analyst at the C I A, calls it a precious opportunity, on the view that time is the whole point. Vinh Nguyen, who used to run A I at the National Security Agency and now advises Anthropic among others, makes a different argument. He says China is well ahead at actually putting the technology to use, and questions the value of having the best model if few people want to use it.
 
-Now put that next to private equity, which is running its own version of the same problem.
+Then there's the bill for it. Beijing promises resolute countermeasures. Reuters reported on Wednesday, from unnamed sources, that it's considering much tighter limits on rare earths, possibly a ban. The truce doesn't cover export controls, so in theory both sides can do all of this and still say it's holding.
 
-The Times reports that as of June thirtieth, private equity firms held thirty-three thousand five hundred seventy-five companies they have not sold. That is double the number a decade ago, and it has grown three years running.
+Here's the date to write down. If the law is signed by New Year's, the allies' hundred and fifty days run out around the end of May. The truce expires on July tenth. That leaves about six weeks between the moment Washington has to decide whether to overrule the Dutch and the moment it has to renegotiate with China.
 
-Consider what should have fixed it. Stock indexes are at records, and the first half of this year was the second busiest for initial public offerings in more than a decade. And still: since twenty twenty-two, only seventy private equity-backed companies have listed on American exchanges.
+Now a minute of French, and then the European week in it. All review, six old ones, cold.
 
-Two reasons. Higher rates mean the natural buyer, which is another private equity firm using debt, cannot pay what the seller wants. And these portfolios are heavy in software, where valuations have compressed as investors question what artificial intelligence does to future earnings.
+You could see that coming a mile off. It was a foregone conclusion.
 
-Here is the number that turns a timing problem into an investor problem. From July first, twenty twenty-two through March thirty-first of this year, American private equity returned six point four percent annualized, according to MSCI. The S and P five hundred returned fifteen point two over the same window. The Nasdaq returned nineteen point three. The asset class was sold on an illiquidity premium: accept that you cannot sell for years, get paid more for the inconvenience. For nearly four years, the premium has been negative.
+[[PAUSE:3]]
 
-And the two halves feed each other. Pension funds and endowments that cannot get money out of private equity still have capital calls to meet. The semi-liquid credit wrapper is the one place in their private book with a redemption window, so that is where they knock. Which is part of why redemption requests keep running above the caps, and why the gating story and the exit story are one story seen from opposite ends.
+[[FR]]C'était couru d'avance.[[/FR]]
 
-What breaks the logjam is a real exit market. Either a sustained window where sponsor-backed companies list at prices sellers accept, or firms taking lower prices and clearing inventory. The first has been promised for three years running. The second is what eventually happens, at marks below where the assets are carried today. Watch whether any large sponsor is willing to be the first to sell cheap in public.
+[[PAUSE]]
 
-The second story. Why the oil market refuses to panic about a closed Strait of Hormuz, and what changed in Tehran this weekend.
+It came within a hair's breadth. It very nearly happened.
 
-Start with the price. Roughly a fifth of the world's seaborne oil normally moves through that channel, and before the war the standard scenario for a closure put crude at a hundred and fifty dollars or above. It is eighty-four.
+[[PAUSE:3]]
 
-The Economist's answer is that China simply stopped buying as much. Chinese imports fell, and because China is the largest importer of crude on earth, its demand is now the variable that clears the market. On this reading, China has displaced OPEC plus as the great oil power. OPEC plus manages supply. China manages demand. Demand turned out to be the stronger lever.
+[[FR]]Il s'en est fallu d'un cheveu.[[/FR]]
 
-There is a second mechanism in China's own numbers this morning. Factory gate prices rose three and a half percent over the year, down from four point one, and consumer prices rose half a percent, the smallest rise since January. The statistics bureau credited part of both to lower domestic oil prices. So the country holding the crude price down is importing disinflation from having done it.
+[[PAUSE]]
 
-Now the politics, because cheap oil is why everyone could afford to be patient, and patience just got harder.
+It completely slipped my mind.
 
-Saturday's Iranian demands are essentially the June memorandum, which Iran says the United States violated and which Washington has not agreed to restore. President Trump's response, given to Axios by phone, was that the United States is low-keying it. He said Washington is only semi-negotiating, and that he is watching Iranian inflation and the fact that Tehran has no money.
+[[PAUSE:3]]
 
-Then yesterday Tehran changed the person who runs the file. Mohsen Rezaei is seventy-two. He ran the Revolutionary Guard for sixteen years, through most of the Iran-Iraq war. He now holds the secretary's job at the Supreme National Security Council while also serving as the Supreme Leader's representative to that same council. That second part is not a small detail. It collapses two separate lines of authority into one person. He is also on record supporting Iranian control of the waterway, which is the precise thing the White House has said it will not sign.
+[[FR]]Ça m'est sorti de la tête.[[/FR]]
 
-Here is where accounts differ, and it is worth being plain. Everyone agrees on the facts. The appointment happened, the demands were published, nothing is signed, the strait is not open. Outlets disagree on the meaning. Some read the change as a hardening, the old guard taking the file back. Others read it as consolidation that could make a deal easier to deliver, since a fragmented Iranian leadership is part of why nothing has closed.
+[[PAUSE]]
 
-What to watch is narrow. Whether ship traffic through the strait moves above a trickle, which is the only measure here that is not a statement. Whether that list of five demands shrinks. And the oil price on a day with no headline attached to it. If Brent can sit at eighty-four with the strait shut, the leverage Tehran believes it holds is worth less than Tehran thinks.
+He has friends in high places. He can pull strings.
 
-One last small thing before the close, and it is an old one.
+[[PAUSE:3]]
 
-At Phaleron, near Athens, there is a mass grave of men buried shackled together, roughly twenty-six hundred years old. The assumption for decades was that they were outsiders. A team at Arizona State tested strontium isotopes in tooth enamel from sixty-six of them, plus ninety-seven other adults at the site. Enamel forms in childhood and never renews, so it records where a person grew up. Out of one hundred sixty-three people, seven were not local. The shackled men were Athenians.
+[[FR]]Il a le bras long.[[/FR]]
+
+[[PAUSE]]
+
+I got ripped off. They had me.
+
+[[PAUSE:3]]
+
+[[FR]]Je me suis fait avoir.[[/FR]]
+
+[[PAUSE]]
+
+And one for the airport. I can't wait.
+
+[[PAUSE:3]]
+
+[[FR]]J'ai hâte.[[/FR]]
+
+[[PAUSE]]
+
+Good. Over to Europe.
+
+[[FR]]En France, la semaine a surtout changé le calendrier. Samedi dernier, je vous parlais d'un premier tour le dix-huit avril. Ce sera finalement le onze, avec un second tour le vingt-cinq, pour éviter le lendemain du premier mai. Tout le monde ou presque était d'accord, sauf Jean-Luc Mélenchon.[[/FR]]
+
+[[FR]]À gauche, Raphaël Glucksmann a marqué un point à Marseille, avec le ralliement d'Amine Kessaci, qui quitte Les Écologistes. Au centre, en revanche, on cherche toujours le bon candidat.[[/FR]]
+
+[[FR]]Côté économie, deux bras de fer. Canal+ menace de revoir ses engagements envers le cinéma, à cause de la hausse de la TVA sur la télévision payante. Et le BHV Marais n'a pas trouvé de repreneur : le magasin ferme demain soir, pour de bon. Au moins six cent cinquante emplois sont menacés.[[/FR]]
+
+[[FR]]En Allemagne, la CDU de Saxe-Anhalt va réexaminer son refus de travailler avec l'AfD. En Espagne, le roi reçoit les partis lundi et mardi, et Alberto Núñez Feijóo compte sur les voix de Vox pour gouverner.[[/FR]]
+
+[[FR]]Enfin, retour sur la Finlande. Helsinki a convoqué hier l'ambassadeur de Russie après l'affaire du missile, et enquête déjà sur une nouvelle violation présumée de son espace aérien, cette fois par un avion russe. Le Kremlin, lui, attend la fin de l'enquête pour s'exprimer.[[/FR]]
+
+Back in English, for the loose ends.
+
+A few things left unresolved going into next week.
+
+The chip law still needs a signature, and Beijing still hasn't said what it will do about it.
+
+The President has given himself a couple of weeks to decide on Cuba.
+
+The next truce in Ukraine is due to begin on New Year's Eve.
+
+Singapore is set to charge Megaspeed, the company at the center of the Nvidia smuggling affair, on Monday, according to Reuters.
+
+António Guterres leaves the United Nations on Thursday, and his caretaker replacement still needs the General Assembly's approval.
+
+The World Health Organization still doesn't know how three people in Urumqi caught Middle East respiratory syndrome.
+
+And Imperial's suitors have until January fifteenth to make it official.
+
+One idea before we finish, and it starts on a plane.
+
+Sometime in the nineteen sixties, the economist Thomas Schelling settled into an airplane seat and found he had nothing to read. He'd been looking for a way to show students how people's choices can add up to something nobody chose. So he took a pencil and wrote out a line of x's and o's, and decided that each one wanted at least half its neighbors to be like itself. Anyone unhappy had to move. He had no eraser, so it was slow going.
+
+At home he borrowed his son's coin collection, copper pennies and the grey zinc ones from the war, and laid them out on a checkerboard. He and his twelve-year-old sat at the coffee table moving the unhappy coins. They kept getting the same thing. Even when each coin was content to have plenty of the other kind nearby, the board sorted itself into solid blocks. He published it in nineteen seventy-one, and it became one of the best-known models in social science.
+
+There are two complications. One is that somebody else had got there. James Sakoda, who had studied the wartime camps where Japanese Americans were imprisoned, put an early version in his dissertation in nineteen forty-nine, and published a more general checkerboard model in the same journal, in the same year as Schelling. It went largely unnoticed.
+
+The other is what the coins leave out. American cities were also divided by law, by lenders and by violence, and none of that is on the board. Schelling showed that mild preferences could be enough. Whether they were what did it, in any actual city, is a separate question.
 
 And finally, closer to home.
 
-It is another heat advisory day. High around ninety, heat index near a hundred, advisory in effect until seven this evening, and thunderstorms likely later in the afternoon. Low around seventy-five overnight. Alternate-side parking runs all week and is suspended Saturday for the Feast of the Assumption.
+You're in Toronto for one more morning. It's mainly cloudy and dry, with a high near forty-one and gusts up to about thirty-seven miles an hour.
 
-For food, Keepers just opened at thirty-four Eighth Avenue in the West Village. It is from the Dandelion team, a bar with proper bar pies, cocktails by Ricky Dolinsky and the pizza built with Louis Tomczak. Walking distance, and the right kind of place for a night this hot.
+Then you're off to Shanghai. Sunday there looks dry and cold, around forty in the day and in the high twenties overnight, so keep the coat within reach. Phuket on Monday is in the mid-eighties, with a small chance of a shower, and you can put the coat away.
 
-For music, it is Monday, which at the Village Vanguard means the Vanguard Jazz Orchestra, as it has meant every Monday for decades. Ted Nash, Rich Perry, Gary Smulyan and Terell Stafford are in that band. And if you would rather wait, Bill Frisell's trio takes the room tomorrow through Sunday.
+Christmas was half a good day for your teams. The Sixers beat the Lakers by twenty-two, with LeBron James playing against his old team and his own son. The Knicks lost to the Spurs by two at the Garden, and Victor Wembanyama had forty-one. The Raptors are in Orlando tonight at seven, which you'll have to find out about when you land.
 
-That's the morning. Have a good one.
+That's the week. Safe travels.
